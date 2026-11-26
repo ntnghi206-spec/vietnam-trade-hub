@@ -1,0 +1,27 @@
+name: Cap nhat tin tuc XNK tu dong
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lay ma nguon
+        uses: actions/checkout@v4
+
+      - name: Chay script lay tin XNK
+        run: python3 fetch_news.py
+
+      - name: Luu tin moi vao data.json
+        run: |
+          git config --local user.email "bot@github.com"
+          git config --local user.name "Trade News Bot"
+          git add data.json
+          git diff --quiet && git diff --staged --quiet || git commit -m "Auto-update XNK news"
+          git push

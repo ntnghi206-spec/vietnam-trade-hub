@@ -1,34 +1,15 @@
 {
-  "updated_at": "27/11/2026 • 08:08 GMT+7",
+  "updated_at": "27/11/2026 • 14:09 GMT+7",
   "policy_updated_at": "27/11/2026",
-  "policy_timestamp": 1795741687,
-  "macro": [
+  "policy_timestamp": 1795763398,
+  "macro": [],
+  "agri": [
     {
-      "title": "Đối thoại Hải quan - Doanh nghiệp FDI, thúc đẩy đầu tư nước ngoài tại tỉnh Lạng Sơn năm 2026",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNjN2VkhGVk1sUXlMbFFJYVJVb29fVlphTUx4ektVSkVSVWgxVWI5Wkt2R1lKczRSbGptSGxlR1QtcFRpSEtZOUo2Z3h4dWtGTDlTMHZpejN4NkFuR0VUaXhRNHRVMjFFY200Rmo5RE5IbnRsVTZRVVV6MF9MdkZjdG5zRklOZzhoQjFMbmlDVl8xUlJGT0Nvc2xNZkJ1cTNyWUQxcmdjLW1tZEwxcWVTZDhXRjA2MmNTRW55Nk5rdFBEdw?oc=5",
-      "source": "Baolangson.vn",
-      "time": "Thu, 26 Nov 2026"
-    },
-    {
-      "title": "Việt Nam nhập siêu 6,78 tỉ USD từ Malaysia sau 10 tháng",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdFgtb0ZMWnZ0Mk1kMUg3eVFpVS1ueU05SUx0eERyLVlSaE9TeHE5U3pIWmo3VE1VMGlMampoZEpQWEZ1TElnX2Rnend5ZF8xUnBqZmg1ay1EUXgxd0dkMGxhQkZMRzNyQWRsNVB5TFZIZlJnT1VJRlotX0JBWWdOaHk3alBrb1Jf?oc=5",
-      "source": "Báo Văn Hóa",
+      "title": "Giá nông sản hôm nay 27/11: Cà phê giảm nhẹ 300 đồng/kg, giá tiêu điều chỉnh",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdTZBYmczZ0JnUlh3dlg3Z3J4TUNOUTZFdVVkZ1VBTmNFX2tyanNPcjh0cTlUQ2J6aU9ucDc2Tld3MGl2Vy0yS1FaU1c3TmpIYUtnczZSWk9jejFWU2lHcWdkVG5taVlxbXRWOUZCTnNEdGRXQUx5WEJqMzIxOVMwWUwtcFhDNXVzNU04MUI5VE9hMHNFZWVINVgwZ2NZNks0bkhubl9MallnT1hZajMwUzA2YkFpcmc3?oc=5",
+      "source": "Báo Dân Việt",
       "time": "Fri, 27 Nov 2026"
     },
-    {
-      "title": "Hải quan khu vực VII: Hoạt động buôn lậu, gian lận thương mại vẫn diễn biến phức tạp",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjBnaldqb2p5Mkljbl8yTEFUck5uZVpYd0FFekZuTlpZcFNPR0VLOHFKMlZxRFJJeGR3clZYSmNQT0J4Q1FwSEUtaUh6TjZQSDVhZzRheXYtRWtsRmdSNXZ3cmNWVkZqSFQwNXhrMzJHZVNpU2pXaFFCX3JmT0JHNzM3Q3FjN0ZjSnhVZTNBS3pYcy1XZnNEa0I2al9TeFV6cVhldkdFMk1SX0U1YVJXVF94ajZ5ZGdlX2tDN0gwNFRDbjAyQlkxWg?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "time": "Thu, 26 Nov 2026"
-    },
-    {
-      "title": "Chính sách xuất nhập khẩu mới: Doanh nghiệp cần chủ động nắm bắt thủ tục hải quan",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObml2M0xJR2tuVFdJaEpOUEZXZGRqS1lBM2ZKTFNUNUlsTE5OQ081eGZ4SWxudjVjTkk1T3RObEF2VFZIelRDSy1qcXVrQU04eE5nd3JzM3RtaTd1bDZueUVSVGZ0eG5SaTBvQmVtdGN6UFdfZU50MWFVTUt5S3hDZVp3VU41ZTBreVFnUUpXN3dwV2NXdFRaNTd0UUNTUmxSaXlQSW90Tk5TVEJOTkFyaUNScHhJTUUwYXV0Q0RvbzlZenpE?oc=5",
-      "source": "Thời báo Tài chính Việt Nam",
-      "time": "Wed, 25 Nov 2026"
-    }
-  ],
-  "agri": [
     {
       "title": "Giá nông sản hôm nay 24/11: Cà phê tiếp tục giảm, gạo xuất khẩu Việt Nam tăng giá",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQVlUODBvNmdBSkdXa1BIWlVTSGNraFlVWWViWFBRbkhBcWJaLWE0SVNnWjl2OE8tSVprWU0yT0hWTXBUX1dScDlKUE10dWJZZmk1S1VLR0dybXA1emZOcVZxX0VOd2NSMF9RZFBJRW1zV3NIYWRYekxFMXBXczBHb043SkhaVUg2S3RrbmdQZEFCSnJ6dGdkWm5uTXo1TmNiNlEwcWJpdF9oQXZ5bFBBbFktRWxDRE9iX29ja3haZTY?oc=5",
@@ -36,22 +17,16 @@
       "time": "Tue, 24 Nov 2026"
     },
     {
-      "title": "Thị trường nông sản: Giá càphê lao dốc, gạo Việt Nam chịu áp lực",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTk50WWg3QXp3dWJwMGJZNTZEOWJ3VjIzY3RTQkFiVDVqdkdkRm9hM1hJOXhfYXRrTG5NRVh2UzF5ckdSSTRsTjJWVnR6TlEyeTVhUVZFMzBIdHpfOTQwZ0wtWDVBWTBkc1VWbnMwNkNaTXR3MXRrRFltQi10cGd1Z05sYWhTTnpYTWc5NUVDcnhET2FvdlQ0Tk1oNFVuOXFkVENLdzhVS0c?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "time": "Sun, 22 Nov 2026"
-    },
-    {
-      "title": "Giá nông sản hôm nay 25/11: Cà phê giảm thêm tới 600 đồng/kg, giá tiêu điều chỉnh",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGNQSmdlcllnQXpFVVNzMUxNN014Z1VVSnlQWWxxTVExNkJsUUlMTGhXQzlqODlTeWUwOUhPMGp4ZTJvLWt3UExRYlZvM3R5UnBuS0NrZk5zSzhDa2txTlVubE5YMnNoOTNrMzRaak5CZC1haXZZNW9vcDA4aG5Zb1dtWHVYQS0wbW16T0gxMHQ5elp5MVJGejFoT2NjaUJPLVVoMTlLSFZfSlhPdFV4R0ZBZndEMFU0QWkzeFdubw?oc=5",
-      "source": "Báo Dân Việt",
-      "time": "Wed, 25 Nov 2026"
-    },
-    {
       "title": "Xuất khẩu nông sản: Rau quả bứt tốc, cà phê và gạo giảm kim ngạch",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQk5SbVJ2ejRhX1hSbk1hQTFoUnhMRE9aTDdyRnBkMS1mcmNSajZuS3ZXbnNxZXpGcS1GVDJfZ3B3cVo1Q3M3TkRvTjR1dGhCRURnd2ZhOWd4TUtxWC1xU3BGVG9xWTBFNTBfR1FaR3RicjlfLXdXbE9JMHRFSDRlWkx3WlRwa2lOeEpaeFZqVmRRSEJGd0VSMUZHWjk?oc=5",
       "source": "Báo Công Lý",
       "time": "Mon, 16 Nov 2026"
+    },
+    {
+      "title": "Gạo Việt tăng giá mạnh tại thị trường châu Á",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BdWx6d1lnQmhGUXhsR0ZDWW5hRHJVQWZoQXdlY0hXaW9RWkhmYzRjZmVURmtaMnFBVGFxYl93cVFzcWNqX0h5LQ?oc=5",
+      "source": "VTVgo",
+      "time": "Sat, 21 Nov 2026"
     }
   ],
   "textile": [
@@ -108,18 +83,25 @@
   ],
   "policies": [
     {
+      "code": "Thuonghieucongluan.com.vn",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Tận dụng ưu đãi thuế quan EVFTA: Doanh nghiệp cần nắm rõ quy tắc xuất xứ mới",
+      "effective": "Fri, 27 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGhuRTVrOW1vM2ZjVWc2N0c5T0xPYlc1SFVrN1VCUkJ3Mm5jN0VSalZrcUx6RDgzMVptV3ZOWDBLQjBzUHozUHNmcjVudFVRMmpqWHZJOXBUS3E3bExlTmVNZlcwNVp3Qm03blRNZ0pvRTRBcHR3STZidzBMOTJDVXBrS2hfaC1uT2h4Z2tQTUxseDN0eDJtR1ozbDBVdXV2ck5GRjcwemMzMVVVNFBBa0VfRkI2LUwtU3ZBdnhfdw?oc=5"
+    },
+    {
+      "code": "Tạp chí Công Thương",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Bộ Công Thương hợp nhất một số quy định về phân cấp thực hiện thủ tục hành chính trong các lĩnh vực thuộc phạm vi quản lý",
+      "effective": "Fri, 27 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYmZrbzV4RjJ1bm03SFZrZ2U4eDd3Tmx1Q2hlNlBfeFpuYmZuNXdpLWtTLXpmeU1MV1JZZlREVEs1cUlJdlJWYm5FUG9PTGVKMW5LZzY1UDBxS1UwaVNVMFRkNk80Y1NPUGRFenBoR0JuYWNQNHgyMmhkOThEY1ZZMU15NjNLbGVvMFVnLVM5a0Zva1h0a2o1RGthZnAySjhsVXVHYWgwc1N4SG5YWUJnamQ0YnZzcE4tSkQ0dzVGMENOUmRtRUlZY1hydmFFejBiNm42S0stN0dQdXF1aUV2UVAyUVFFU0hXakxNbDh3R0VMUQ?oc=5"
+    },
+    {
       "code": "moit.gov.vn",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Cục Xuất nhập khẩu thông tin quy định mới của Trung Quốc đối với đăng ký doanh nghiệp xuất khẩu, ...",
       "effective": "Thu, 12 Nov 2026",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQkhGQkFFeDQxalZFTHd3T3MxVDAyWHA1T0xvMDhVLXByamJrcUEwTmpmMEotUHVqTFlIbEZCemJyRXVlYjZpcXdvY0RGTnMxMmNTS1hYZTV6R3Fob1diZ1g3TTVKdFl1aERvU0duZEN1RndYN1hCMVlkZXFhTkdwc2FKclk1Nl9qTC1KMzdPOERVNzNlQk9VaFZNeXdLTGt3WHpLNU9ZSmRvdzNOLUNpSmsyNTRtSFNkUlhUZ1BiQmNGaWVOcUlvMnRXeXh5ZnU2UE1LSGJ3S3BMMFR0eGJEb1I3ZDB6Z0tBMHBHMkNPdkJLdktLV0E?oc=5"
-    },
-    {
-      "code": "Thuonghieucongluan.com.vn",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Mỹ đề xuất mức thuế bổ sung tối đa 35% với hàng hóa Việt Nam nhưng có thể giảm còn 20% nếu đạt thỏa thuận thương mại",
-      "effective": "Thu, 26 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeFN3akNJdnNZTXphelhfaXl3MVdQdTBFQXV4eFBZTFJmbF9ab2tVU3ZFWTZPMHhFNzN6Z0NnZDUxN1pDN0p3U3VOaVQtMGRlMGE4NFlzc3NTUTFmWFZWUlpvQ3RPLWNVZGdxcUt6NWg2YTdoODNTXzZXeDA2QWhJQW1DWlVqU3VLalotbEp3UmhGa0p5MVZHanl2OWlDTUpMM1p3eVhmR0lIRTA3YU5GQ3l1MUpGeVVFVWU4MXM5cnFpVmpRTjl4LTdPR244bS1CSkNveW9fSjZNUWVMNVRHNlpPNHNlYTdpWktwUVJDTkhHMHc?oc=5"
     },
     {
       "code": "Laodong.vn",
@@ -129,18 +111,11 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1NqblpuM0pQY3Y1ek1xeGd2b0ZRSFo3RzFYdkYtMW1XdG96VVZUNWw5Wncwdm85bkFMSTg5M3RwSVE4V1BGaDZXOG1XU1ZfUWhSQ1lNdC0xNjhmeW1EMUNQWmxjeTJqcmE4akNfODNSSXpiQ3dyX1RfVjZLaEN5cUZ3YkZvUTZDVnNjbFBQX2RCeThjSnY1VXNLeDFyY2hLWEdGQlIweVZjd3VaTkZPTlZDMA?oc=5"
     },
     {
-      "code": "Tạp chí Công Thương",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Quy định quản lý hải quan đối với hàng hóa xuất, nhập khẩu tại cửa khẩu thông minh áp dụng từ ngày 15/10/2026",
-      "effective": "Thu, 15 Oct 2026",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRklBMXVOU1NzRVRJV1plalgyY1dqOE1nM3dVOUx0ZE1VeV9iRnNFUHpseUlNaGVzRjJjZEVRZVNpRlZnXzFaVmZYdWVVQUxXYTdjQlNlVUJwMWxjejRsSnpaeFA3eVNRZUw5cW5kNEp2V2lNV05ZUk9JbnZmY0ZYV3h3ZkRGNXJyWG5KUEcyRW43Uk9pdUtFZHFrU1RvemRiSGNRRTBNU0NBc0VWcURBalp0NGhpTEFycTdyaUZXQnlIY204SEJoOFlYVU5MQk1uaVlHekpvSnVMZ2hHZ0FIcjZ3?oc=5"
-    },
-    {
       "code": "LuatVietnam",
       "scope": "Quy định XNK & Hải quan",
-      "summary": "Chính sách mới về xuất nhập khẩu có hiệu lực tháng 10/2026",
-      "effective": "Fri, 25 Sep 2026",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2xiOVJyVVEtTFpJT3VXYkpGTzFXMFNXZ2FEa0g4OEh6aWJUamZLeTV2eDlfS2pWRWtlLTdsbmNpa3Z4MWtBSkpQTzF1bVpoaVVhZFNkRXpmTW1pMVhQNjdhYXdXTFd6NkF4dWdMZlZUbFZZXzEydk10OUo1ck15S2o2T1B2VHU4WTA3MUFPUHNhb2FZZTlvUTZ5dGh0Y3lxMmlPZDBjaU9Bd0lYeGFSWTc3MHFmSW8?oc=5"
+      "summary": "Công văn 9867/BCT-CN 2026 chính sách quản lý khoáng sản xuất khẩu",
+      "effective": "Fri, 20 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPanUxMTJBaWIzWWhzQ2YzeUJDVGdOQWJfenh0OFIydWxXNnAyRUUtTEs0TldDQURmNWkzUlUxdVV5Y01jUHdYZDlsTDZKY1lFX0lxU3VwWklPLTdFUmNUWG1xa19OTWN6YnpNRkk4ZlNmOTIyN2w3U2VubWR4b04xS0NpVlVkX05SUXJRRlVmSEh1WENtc2llWW9MZV9BemhNaHhmeFA0SXhZbk9DNkZvTHlVemlPcHAyeVE?oc=5"
     }
   ]
 }

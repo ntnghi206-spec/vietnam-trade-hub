@@ -1,5 +1,51 @@
 import json
 import urllib.request
+
+def fetch_live_exchange_rates():
+    """
+    Lấy tỷ giá tham chiếu USD/VND, EUR/VND, CNY/VND tự động mỗi sáng
+    từ API mở miễn phí (không cần API key, dùng thư viện chuẩn Python).
+    """
+    url = "https://open.er-api.com/v6/latest/USD"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=15) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+            rates = payload.get("rates", {})
+            vnd_per_usd = float(rates.get("VND", 25450))
+            vnd_per_eur = vnd_per_usd / float(rates.get("EUR", 0.936))
+            vnd_per_cny = vnd_per_usd / float(rates.get("CNY", 7.22))
+
+            return {
+                "usd_vnd": round(vnd_per_usd),
+                "eur_vnd": round(vnd_per_eur),
+                "cny_vnd": round(vnd_per_cny)
+            }
+    except Exception as e:
+        print(f"Cảnh báo lỗi lấy tỷ giá tự động: {e}")
+        return {
+            "usd_vnd": 25450,
+            "eur_vnd": 27180,
+            "cny_vnd": 3525
+        }
+
+# =========================================================================
+# CÁCH GẮN VÀO FILE fetch_news.py CỦA BẠN:
+# Tìm chỗ tạo dictionary `output_data = { ... }` trước khi ghi ra `data.json`,
+# và thêm dòng `"rates": fetch_live_exchange_rates(),` vào bên trong:
+#
+# output_data = {
+#     "updated_at": ...,
+#     "rates": fetch_live_exchange_rates(),
+#     "macro": ...,
+#     "agri": ...,
+#     "textile": ...,
+#     "machinery": ...,
+#     "policies": ...
+# }
+# =========================================================================
+import json
+import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
@@ -126,6 +172,7 @@ if (NOW.timestamp() - last_policy_ts) >= (15 * 86400) or not policies:
 
 data = {
     "updated_at": NOW.strftime("%d/%m/%Y • %H:%M GMT+7"),
+    "rates": fetch_live_exchange_rates(),
     "policy_updated_at": policy_updated_at,
     "policy_timestamp": last_policy_ts,
     "macro": get_rss_news(QUERIES["macro"]),

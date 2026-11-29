@@ -1,12 +1,12 @@
 {
-  "updated_at": "29/11/2026 • 01:43 GMT+7",
+  "updated_at": "29/11/2026 • 07:57 GMT+7",
   "rates": {
-    "usd_vnd": 25840,
-    "eur_vnd": 28283,
-    "cny_vnd": 3873
+    "usd_vnd": 25831,
+    "eur_vnd": 28273,
+    "cny_vnd": 3870
   },
   "policy_updated_at": "29/11/2026",
-  "policy_timestamp": 1795891394,
+  "policy_timestamp": 1795913844,
   "macro": [
     {
       "title": "Hải quan khu vực XII: Làm thủ tục cho 40.234 tờ khai xuất nhập khẩu",
@@ -21,16 +21,16 @@
       "time": "Fri, 27 Nov 2026"
     },
     {
+      "title": "Xuất khẩu Việt Nam tăng trưởng mạnh, nhưng động lực vẫn tập trung ở một số ngành hàng chủ lực",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZjN1LXRWbTVZSFFtbkVIb0MtbFY2eXdITHFrWlJ6VGRnSWsxc3pzRm1Uc1psWlZnS0VjSWRnMlJKSVBoM2JBeVZWVDN4akdPUFA0V1FuSDVqeTBvNFNLQWJHTEJXZ1JHUHZFTU9CcFpLa3NRc0RGUVZ5V2liOW9SWldkSDA3Q1Vrb1lDS3c0UHNRRndLSnV6QXRqbng4aTh6dW91cjFESC1jeGRuUnhWMmRHV0pwQXVOT2FlZXJ4WU55Sk55dV9SVUtyVC13aXdSam4w?oc=5",
+      "source": "Tạp chí Doanh nghiệp & Kinh tế xanh",
+      "time": "Sat, 28 Nov 2026"
+    },
+    {
       "title": "Chính sách xuất nhập khẩu mới: Doanh nghiệp cần chủ động nắm bắt thủ tục hải quan",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObml2M0xJR2tuVFdJaEpOUEZXZGRqS1lBM2ZKTFNUNUlsTE5OQ081eGZ4SWxudjVjTkk1T3RObEF2VFZIelRDSy1qcXVrQU04eE5nd3JzM3RtaTd1bDZueUVSVGZ0eG5SaTBvQmVtdGN6UFdfZU50MWFVTUt5S3hDZVp3VU41ZTBreVFnUUpXN3dwV2NXdFRaNTd0UUNTUmxSaXlQSW90Tk5TVEJOTkFyaUNScHhJTUUwYXV0Q0RvbzlZenpE?oc=5",
       "source": "Thời báo Tài chính Việt Nam",
       "time": "Wed, 25 Nov 2026"
-    },
-    {
-      "title": "Quản lý hải quan đối với hàng hóa xuất, nhập khẩu qua thương mại điện tử",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNektoYncxNDI0VXN2NU5KbW82aHppNVMySjdGVXBZVkJqN05VdHdIdzhjY1k0NU9JdkRfRU5fNm45bWFuZHJFa0pRVnVhRkZaeE16SU8yQzB3OXJWTm9FRzJBZG85RUdOOGJQNVJPLUNNMWxQdFFGZFFidEhabzRiVXJoZUtfSWNQTzB6NVZRV25fWDZWUzNLaXlRWGt5cXI4Y2cxQlE3N3RtLXM?oc=5",
-      "source": "Báo Nhân Dân điện tử",
-      "time": "Fri, 27 Nov 2026"
     }
   ],
   "agri": [
@@ -47,16 +47,16 @@
       "time": "Fri, 27 Nov 2026"
     },
     {
-      "title": "Thị trường nông sản: Giá càphê lao dốc, gạo Việt Nam chịu áp lực",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTk50WWg3QXp3dWJwMGJZNTZEOWJ3VjIzY3RTQkFiVDVqdkdkRm9hM1hJOXhfYXRrTG5NRVh2UzF5ckdSSTRsTjJWVnR6TlEyeTVhUVZFMzBIdHpfOTQwZ0wtWDVBWTBkc1VWbnMwNkNaTXR3MXRrRFltQi10cGd1Z05sYWhTTnpYTWc5NUVDcnhET2FvdlQ0Tk1oNFVuOXFkVENLdzhVS0c?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "time": "Sun, 22 Nov 2026"
-    },
-    {
       "title": "Xuất khẩu nông sản: Rau quả bứt tốc, cà phê và gạo giảm kim ngạch",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQk5SbVJ2ejRhX1hSbk1hQTFoUnhMRE9aTDdyRnBkMS1mcmNSajZuS3ZXbnNxZXpGcS1GVDJfZ3B3cVo1Q3M3TkRvTjR1dGhCRURnd2ZhOWd4TUtxWC1xU3BGVG9xWTBFNTBfR1FaR3RicjlfLXdXbE9JMHRFSDRlWkx3WlRwa2lOeEpaeFZqVmRRSEJGd0VSMUZHWjk?oc=5",
       "source": "Báo Công Lý",
       "time": "Mon, 16 Nov 2026"
+    },
+    {
+      "title": "Giá cà phê hôm nay 27/11/2026 bật tăng mạnh mẽ, điều gì đã xảy ra? Mỹ đề xuất miễn thuế bổ sung hơn 2.000 mặt hàng Thái Lan",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc1A0dHUwMUVMclJNS3ZacE1jREVXRzFlaTNaZWMtVU40YTE1WlVUaUcwY1hKMjBrdi11d01YeEhVQms2VnJoTFE0VVRlVjJwOGc5ckNLVnF0QjVMV1ZfZ1ROaFljU253Ny1ObktRY2J0b1d3YVF6ZzFRdjktNEp2WlY3Uk51c3VJQndFaWhpWV93Y3Q4V1h2YnJKQWk5TWgxaE1FR3dfYnlPSjYwOXFWUkFWR2c1Z1prXzRGdWhwZXJZVTVuQTlmSWdsWDhjSnpHYTZPTjdob3RzOUxY?oc=5",
+      "source": "Vietnam.vn",
+      "time": "Fri, 27 Nov 2026"
     }
   ],
   "textile": [
@@ -67,16 +67,16 @@
       "time": "Mon, 03 Aug 2026"
     },
     {
-      "title": "Dệt may Việt Nam: Gỡ điểm nghẽn nguyên liệu để khai thác lợi thế FTA",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMzJVRlRfTzJ3SUhuV2hvU1A5anA3NkJPMnQzdUtkOTBOYjdTeHRpU2paWmd0d1p1X0diQUJyeWtfSHdUajhKNjVUXzhiX0NfZlQ5NzNQWHRRN096dC1iNjFQaWFSME9oZDl1Z0tqT0VjTC1XdEtkWHJLZ0RKV0FVV0FWUEFrc2MzbTlrZnBDT2VOMVI0d2VDQWNhejhJU1dBVkVXeTVyd1R0dFc0N3NyWHRHeG0?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "time": "Sun, 15 Nov 2026"
-    },
-    {
       "title": "Ngành dệt may tái cấu trúc nguồn cung, bảo đảm yêu cầu xuất xứ",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2RVTVRnRW4zQjNRamh1VVJiVEtrMG5QQ0o5UGRXb0w2ZE1vazE5d2FkMTRZRTAtVWp4RmJxdkpiVENrdnc3V09VVUd3cWNMUjJGcWJidVBBSG0yUUxINVpsMlNJT09BYlJMX3phQzhmb3FjdHA4SVhVSHhtSGdwNVhuN3dVYkJrY2JKSm1WMFhLMV9yMUN0NUtfVlpzWS1yTzRzODJR?oc=5",
       "source": "Thông tấn xã Việt Nam",
       "time": "Tue, 03 Nov 2026"
+    },
+    {
+      "title": "Dệt may Việt Nam: Gỡ điểm nghẽn nguyên liệu để khai thác lợi thế FTA",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMzJVRlRfTzJ3SUhuV2hvU1A5anA3NkJPMnQzdUtkOTBOYjdTeHRpU2paWmd0d1p1X0diQUJyeWtfSHdUajhKNjVUXzhiX0NfZlQ5NzNQWHRRN096dC1iNjFQaWFSME9oZDl1Z0tqT0VjTC1XdEtkWHJLZ0RKV0FVV0FWUEFrc2MzbTlrZnBDT2VOMVI0d2VDQWNhejhJU1dBVkVXeTVyd1R0dFc0N3NyWHRHeG0?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "time": "Sun, 15 Nov 2026"
     },
     {
       "title": "Xuất khẩu dệt may 7 tháng đạt trên 27 tỷ USD, duy trì đà tăng trưởng",
@@ -99,16 +99,16 @@
       "time": "Wed, 16 Sep 2026"
     },
     {
-      "title": "Khảo sát, kết nối doanh nghiệp logistics Việt Nam - Trung Quốc: Khơi thông triển vọng và nhiều cơ hội hợp tác",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOckRyQjBtTWxqVE5VaVR6VWFiNTlqcGtpT2laUHYwUWFFaVpOVi13MzRvQVp6QUNxLTM5WkJVS3VycURxU0pDdm9fLVFWQ284MEFKQ0Jmd3RtcEdPbk1MTktNSFBlUzNxYUl2WWpCa21BNnpmUmJYdUVaVUJOd0RodnFhWFd0djY3V2pPcDZjNmliS1JNRS1nUERsZUdRYXN3RVRhQS1zZHA5cTR0R1h6YXlrMno3TjlJRGxaY29pbDRiYjVMcG5fMHRJZXNKSV9YSlEwb3VFTlZyVXJsQU9J?oc=5",
-      "source": "Tạp chí Công Thương",
-      "time": "Sun, 13 Sep 2026"
-    },
-    {
       "title": "TP. Đồng Nai: Tăng tốc phát triển logistics, hướng tới trung tâm cảng biển hiện đại",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZXA2Z2NEcDhueXJveEszMFlYN1FtTl9PM2JVM29pbzUya2VXVWYwTVpjMTNCeEdkaGhoOTdoTkg1ZThSeDY2WWphRWN2eHlpc2JYenZDUF9qcDRIOWpyLTNPOU9qRzF3WkpoNlV3M0dGVHJKY09hNXM1elFPOEtmX0hpSDNrd1kwckZTZGo1amVpTl81SThXU3pOZTlIZFZCT0t5U2tlaTVwY21xeGEzTEtJaGhfa0tlWmdaLQ?oc=5",
       "source": "Báo Đại biểu Nhân dân",
       "time": "Sat, 23 May 2026"
+    },
+    {
+      "title": "Khảo sát, kết nối doanh nghiệp logistics Việt Nam - Trung Quốc: Khơi thông triển vọng và nhiều cơ hội hợp tác",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOckRyQjBtTWxqVE5VaVR6VWFiNTlqcGtpT2laUHYwUWFFaVpOVi13MzRvQVp6QUNxLTM5WkJVS3VycURxU0pDdm9fLVFWQ284MEFKQ0Jmd3RtcEdPbk1MTktNSFBlUzNxYUl2WWpCa21BNnpmUmJYdUVaVUJOd0RodnFhWFd0djY3V2pPcDZjNmliS1JNRS1nUERsZUdRYXN3RVRhQS1zZHA5cTR0R1h6YXlrMno3TjlJRGxaY29pbDRiYjVMcG5fMHRJZXNKSV9YSlEwb3VFTlZyVXJsQU9J?oc=5",
+      "source": "Tạp chí Công Thương",
+      "time": "Sun, 13 Sep 2026"
     }
   ],
   "policies": [
@@ -127,13 +127,6 @@
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMUFnODRodU9VRXRoOGJPN3lqLUM0QVdiT0lvaWpqVjcyYUMyQ1dPZUpuU2lwejd3Qy12ZEJyTUFoTTBJT2N2UHk3ZnlzanA2MXpDX3cxQzRnNVNjOG5UbWZ0d0FIbXdjLUZNblo4WlBwNFZzdTN4V0JnRmd4d29oV1BkVjhNQTZPZ1c1OVprc1o2QTJtSlhsbVVVQW9rU2RpWHljXzFsTVVlVUx4YzhkYU5Vel9NaGdLRHV0Q3kzeUFaSnBlbE5DY3Mtb2VzcGZjQjR3eFVxWGVRWHdaQk9XLUttRQ?oc=5"
     },
     {
-      "code": "Tạp chí Công Thương",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "[eMagazine] Quy định xanh EU: Từ áp lực tuân thủ đến lợi thế cạnh tranh mới cho hàng Việt",
-      "effective": "Sat, 28 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZUNRNW1Jd1ByRE9wYjNCTjctX0otc05EbHFmNnQ0RVpfblV5ajhlMmxlWmstcVdxbnllTlpMd2laZl9RcWlpTXJGWGpJSHFHSUk0OU1XWW5ReHZlRXlUdDNpdEw0U3FzZ3BtUjQ1V1VxR3R0Rzh6dnQwOHBKZmc2U2szU1lhTnVXc29tVF9QMmpDMTNNdVRwNDA3ZXRjelFmdHNuU0NrWVNiblFTLVU5UWVBaFh3dmJXWG90X21WT1hvb1FjT1BiVjRwQ3FDeWFSN0E?oc=5"
-    },
-    {
       "code": "Báo Nhân Dân điện tử",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Giảm rủi ro trước biến động thuế quan: Thông tư 14/2026/TT- BCT và bài toán đa dạng hóa thị trường",
@@ -146,6 +139,13 @@
       "summary": "Tận dụng ưu đãi thuế quan EVFTA: Doanh nghiệp cần nắm rõ quy tắc xuất xứ mới",
       "effective": "Fri, 27 Nov 2026",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGhuRTVrOW1vM2ZjVWc2N0c5T0xPYlc1SFVrN1VCUkJ3Mm5jN0VSalZrcUx6RDgzMVptV3ZOWDBLQjBzUHozUHNmcjVudFVRMmpqWHZJOXBUS3E3bExlTmVNZlcwNVp3Qm03blRNZ0pvRTRBcHR3STZidzBMOTJDVXBrS2hfaC1uT2h4Z2tQTUxseDN0eDJtR1ozbDBVdXV2ck5GRjcwemMzMVVVNFBBa0VfRkI2LUwtU3ZBdnhfdw?oc=5"
+    },
+    {
+      "code": "Tạp chí Công Thương",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "[eMagazine] Quy định xanh EU: Từ áp lực tuân thủ đến lợi thế cạnh tranh mới cho hàng Việt",
+      "effective": "Sat, 28 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZUNRNW1Jd1ByRE9wYjNCTjctX0otc05EbHFmNnQ0RVpfblV5ajhlMmxlWmstcVdxbnllTlpMd2laZl9RcWlpTXJGWGpJSHFHSUk0OU1XWW5ReHZlRXlUdDNpdEw0U3FzZ3BtUjQ1V1VxR3R0Rzh6dnQwOHBKZmc2U2szU1lhTnVXc29tVF9QMmpDMTNNdVRwNDA3ZXRjelFmdHNuU0NrWVNiblFTLVU5UWVBaFh3dmJXWG90X21WT1hvb1FjT1BiVjRwQ3FDeWFSN0E?oc=5"
     }
   ]
 }

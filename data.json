@@ -1,13 +1,19 @@
 {
-  "updated_at": "29/11/2026 • 14:00 GMT+7",
+  "updated_at": "29/11/2026 • 19:54 GMT+7",
   "rates": {
     "usd_vnd": 25831,
     "eur_vnd": 28273,
     "cny_vnd": 3870
   },
   "policy_updated_at": "29/11/2026",
-  "policy_timestamp": 1795935635,
+  "policy_timestamp": 1795956852,
   "macro": [
+    {
+      "title": "Xuất nhập khẩu qua Hải quan khu vực IV năm 2026 ước đạt gần 113 tỷ USD - Tạp chí Kinh tế",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1ZuUTVTVzlldU5RYjdPSC0tTFB0MXd4emhzOXBQUFpxZ2RGQ201bjZseVhZc1dpclhKdm43ZmhxemZ4WUNPMHNoMnhrSm9CYTkzeW1xREJ3d0pXdElzY0hXd3FPTGFfbTQ4YlJXbGJrVzUxZHJCcEozS1pzcmUtTkV2eTlmVnYxdEpWbmhHWDNQeGVxT0JaMG4yQ2UxbWhyMzdGUnlzZ1lqTW9hVFVyV04tbXpNWmhleC0yalBUZGl5M2d2?oc=5",
+      "source": "Tạp chí Kinh tế - Tài chính Online",
+      "time": "Fri, 27 Nov 2026"
+    },
     {
       "title": "Hải quan khu vực XII: Làm thủ tục cho 40.234 tờ khai xuất nhập khẩu",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSWE5MXBLd1lLYU50SFFJX2RHZXNrMW5CMUQzdWJoaE9RMTZTU0tHMnF3WndndXF1UnBUV3BieEh4d2dfWk5LUDl2Nm9jNmxPajF6elB2ZTBjYUJtX0l1aWNNbzIyMFZiaVM0bTRkaXNMLUVOM21mRVVocVhpWXQ5by1ZcnV0ZC1scVd3dmdaVkVWODZxblgxZTFyc2wxemE0b2lVS2kwUVpoSnZ2cFdYazRkTQ?oc=5",
@@ -21,16 +27,10 @@
       "time": "Sun, 29 Nov 2026"
     },
     {
-      "title": "Xuất nhập khẩu qua Hải quan khu vực IV năm 2026 ước đạt gần 113 tỷ USD - Tạp chí Kinh tế",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1ZuUTVTVzlldU5RYjdPSC0tTFB0MXd4emhzOXBQUFpxZ2RGQ201bjZseVhZc1dpclhKdm43ZmhxemZ4WUNPMHNoMnhrSm9CYTkzeW1xREJ3d0pXdElzY0hXd3FPTGFfbTQ4YlJXbGJrVzUxZHJCcEozS1pzcmUtTkV2eTlmVnYxdEpWbmhHWDNQeGVxT0JaMG4yQ2UxbWhyMzdGUnlzZ1lqTW9hVFVyV04tbXpNWmhleC0yalBUZGl5M2d2?oc=5",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "time": "Fri, 27 Nov 2026"
-    },
-    {
-      "title": "Quản lý hải quan đối với hàng hóa xuất, nhập khẩu qua thương mại điện tử",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNektoYncxNDI0VXN2NU5KbW82aHppNVMySjdGVXBZVkJqN05VdHdIdzhjY1k0NU9JdkRfRU5fNm45bWFuZHJFa0pRVnVhRkZaeE16SU8yQzB3OXJWTm9FRzJBZG85RUdOOGJQNVJPLUNNMWxQdFFGZFFidEhabzRiVXJoZUtfSWNQTzB6NVZRV25fWDZWUzNLaXlRWGt5cXI4Y2cxQlE3N3RtLXM?oc=5",
-      "source": "Báo Nhân Dân điện tử",
-      "time": "Fri, 27 Nov 2026"
+      "title": "Chính sách xuất nhập khẩu mới: Doanh nghiệp cần chủ động nắm bắt thủ tục hải quan",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObml2M0xJR2tuVFdJaEpOUEZXZGRqS1lBM2ZKTFNUNUlsTE5OQ081eGZ4SWxudjVjTkk1T3RObEF2VFZIelRDSy1qcXVrQU04eE5nd3JzM3RtaTd1bDZueUVSVGZ0eG5SaTBvQmVtdGN6UFdfZU50MWFVTUt5S3hDZVp3VU41ZTBreVFnUUpXN3dwV2NXdFRaNTd0UUNTUmxSaXlQSW90Tk5TVEJOTkFyaUNScHhJTUUwYXV0Q0RvbzlZenpE?oc=5",
+      "source": "Thời báo Tài chính Việt Nam",
+      "time": "Wed, 25 Nov 2026"
     }
   ],
   "agri": [
@@ -53,9 +53,9 @@
       "time": "Mon, 16 Nov 2026"
     },
     {
-      "title": "Giá nông sản hôm nay (27/11): Giá cà phê tiếp tục chịu áp lực điều chỉnh, thịt lợn hơi có xu hướng giảm",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNnNsTGxKZ2o2bm5oanJzck9DcGVFbzhQRzlwQ092all6empUN3FHVmhtVE9pUXJuOXZ1eTN1Y25ORC01bEduZHMxSTZEY0JMcmZadVNpeVlwU1pqbURsWlZuYS1LTjNfTmt5aWdaTXpOZGx5dUV3dHRyQWdZSHJZVGJrcXluTmIteW9vRTZqTjJNelM1THdGY0p4QUpScGVkeDlUbHJCM2pMRUZhZlh6OGdpblpnWGFmT05kaFJyMk1ub3BtazhLX3Vjam1GbHdMeFVJWXhnV2nSAdcBQVVfeXFMT2ZFVmtpTEFHY3pFdXNCOFFpS19LazEyMmZKQVNWT3dkNGJQbWhqaWk2Vkt2TEVoRkFJblQzRW11eUtoUl9PLVBLVWFlQTh2ejNpR3BjSS1nYzI2eW5QOHhIODhVUG5aSFB6WDhURGVnbEt1RWR1dUxubGVMS0F6Q2tXNnJEME1Ecm82SzFCZzVCSzI1UDRvWnlpcUhfalFybGdvNFpYd2h3aEY5U3dsaDJLeXlyZEpHV21EUmpZOTFZX0d6b1l0bVJ5ODg3aHBaWWpNYUhJS1k?oc=5",
-      "source": "Thương gia",
+      "title": "Giá cà phê hôm nay 27/11/2026 bật tăng mạnh mẽ, điều gì đã xảy ra? Mỹ đề xuất miễn thuế bổ sung hơn 2.000 mặt hàng Thái Lan",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc1A0dHUwMUVMclJNS3ZacE1jREVXRzFlaTNaZWMtVU40YTE1WlVUaUcwY1hKMjBrdi11d01YeEhVQms2VnJoTFE0VVRlVjJwOGc5ckNLVnF0QjVMV1ZfZ1ROaFljU253Ny1ObktRY2J0b1d3YVF6ZzFRdjktNEp2WlY3Uk51c3VJQndFaWhpWV93Y3Q4V1h2YnJKQWk5TWgxaE1FR3dfYnlPSjYwOXFWUkFWR2c1Z1prXzRGdWhwZXJZVTVuQTlmSWdsWDhjSnpHYTZPTjdob3RzOUxY?oc=5",
+      "source": "Vietnam.vn",
       "time": "Fri, 27 Nov 2026"
     }
   ],
@@ -65,12 +65,6 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb3hXT1czQjk3bGxNWWNteGxTd2dyMHVrcW5XZGs3ZnIxX0IzOEdsMnhtM2luWVhZYkJ3U0hCbWRTak9PRDl6RkJpRF9JdWM4cTY2aTFJSUI2aWl2OG9lc2tIWmhUVDV4YzNlajdtMnZzZ3MxVXJZcmFzRjZ3OWs5TWxlSW52TFpYekV6aVdFbmROdFJsTW9jYkJXa2ZXdjFjOGJUQzhSc2FOeFR2bnhqM1RqR1dhRVpzOXFzZ0xXaEh1T0F0UnhF?oc=5",
       "source": "Tạp chí Công Thương",
       "time": "Mon, 03 Aug 2026"
-    },
-    {
-      "title": "Dệt may Việt Nam: Gỡ điểm nghẽn nguyên liệu để khai thác lợi thế FTA",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMzJVRlRfTzJ3SUhuV2hvU1A5anA3NkJPMnQzdUtkOTBOYjdTeHRpU2paWmd0d1p1X0diQUJyeWtfSHdUajhKNjVUXzhiX0NfZlQ5NzNQWHRRN096dC1iNjFQaWFSME9oZDl1Z0tqT0VjTC1XdEtkWHJLZ0RKV0FVV0FWUEFrc2MzbTlrZnBDT2VOMVI0d2VDQWNhejhJU1dBVkVXeTVyd1R0dFc0N3NyWHRHeG0?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "time": "Sun, 15 Nov 2026"
     },
     {
       "title": "Ngành dệt may tái cấu trúc nguồn cung, bảo đảm yêu cầu xuất xứ",
@@ -83,6 +77,12 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWgySzBtM0liNE56RzUwN1FBQU1ydnRQdjJPWERFZGVuVEY3emotNHFVV1JfQXcxamJrbjZ3MmQyblRFQWRaa3FBZWpVMVhCZDE3STBwTElWVlBlVUZPb3Z1dG84ZjdRcFo5RFZ5NEl4RTdqRl9DTXZhM00xcmoxNEpuYk1RZDJDQmdtWVBEM29tN21ESUdfc3V1OFF3Z0l3R2VRb0pIejFNaElQOWdz?oc=5",
       "source": "Vietnam+ (VietnamPlus)",
       "time": "Sun, 09 Aug 2026"
+    },
+    {
+      "title": "Tái cấu trúc nguồn cung, thỏa mãn quy tắc xuất xứ CPTPP",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdi1hQ3lKRGs2QXZpNFJzWDVPeUtsLTdrYl9NU3hsWk5FanVNbWp0a3pRRUdPeVRoSXRqUHRLbldpRHFTLWFSLWNiamFTZkk5RWlqbW9Ka3FzaHl5YU5zSnlWUk56TGt0RVkxRGJoVkxaSWl6VHZfbF9MSmtiQmdWcHdkU1Q0bHVFYThUSnd0aWo?oc=5",
+      "source": "baodautu",
+      "time": "Mon, 05 Oct 2026"
     }
   ],
   "machinery": [
@@ -93,16 +93,16 @@
       "time": "Wed, 18 Nov 2026"
     },
     {
-      "title": "Xuất siêu quay trở lại",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CZTVLdDNYT1U5YmZwYXQ2T2E3MUZkVnJ4STNKWk5qZ3RYMy1fM1lBQXZlVTk4Z1R1U0FRaEtpM0N3bXd1cHhCYjJBams0VWlZNHd5Vl9sX0hUYndUa3R5R3BhZWZzZXct?oc=5",
-      "source": "Báo Nhân Dân điện tử",
-      "time": "Fri, 09 Oct 2026"
-    },
-    {
       "title": "Bộ Công Thương gợi ý 5 giải pháp chiến lược để Cần Thơ trở thành trung tâm kết nối và logistics của ĐBSCL",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2s3aWdzQVNXWXVjNjdIbG12TjZWNnNrblNJcFVzY256eUM3LWFXVXdzT0wtX090QVhxT0h5YU5uRHk1bTUzU3RUVVBLYWRDQ2c2UTU2TzFhWFdGMVg0aU0zZFFXcDJJNkNvOHRQUFJWSHFFXzA0T2FwX0JsTDlJZVlNdUdUNUVweERkZ0N5UTBKSXRneDgtbGUxYTlBQnRYcXk5cE01UVJNMk9qUDJRMUtfWU14UkVNaDFOREliVjlJcXo3eC1IWEtkZ3o5aHVWV010X01EVHhRTS15?oc=5",
       "source": "VOH",
       "time": "Wed, 18 Nov 2026"
+    },
+    {
+      "title": "Xuất siêu quay trở lại",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CZTVLdDNYT1U5YmZwYXQ2T2E3MUZkVnJ4STNKWk5qZ3RYMy1fM1lBQXZlVTk4Z1R1U0FRaEtpM0N3bXd1cHhCYjJBams0VWlZNHd5Vl9sX0hUYndUa3R5R3BhZWZzZXct?oc=5",
+      "source": "Báo Nhân Dân điện tử",
+      "time": "Fri, 09 Oct 2026"
     },
     {
       "title": "Xuất nhập khẩu của TP. Hải Phòng tiếp tục đà tăng trưởng hai con số - Tạp chí Kinh tế",
@@ -141,11 +141,11 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGhuRTVrOW1vM2ZjVWc2N0c5T0xPYlc1SFVrN1VCUkJ3Mm5jN0VSalZrcUx6RDgzMVptV3ZOWDBLQjBzUHozUHNmcjVudFVRMmpqWHZJOXBUS3E3bExlTmVNZlcwNVp3Qm03blRNZ0pvRTRBcHR3STZidzBMOTJDVXBrS2hfaC1uT2h4Z2tQTUxseDN0eDJtR1ozbDBVdXV2ck5GRjcwemMzMVVVNFBBa0VfRkI2LUwtU3ZBdnhfdw?oc=5"
     },
     {
-      "code": "moit.gov.vn",
+      "code": "Tạp chí Công Thương",
       "scope": "Quy định XNK & Hải quan",
-      "summary": "Cục Xuất nhập khẩu thông tin quy định mới của Trung Quốc đối với đăng ký doanh nghiệp xuất khẩu, ...",
-      "effective": "Thu, 12 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQkhGQkFFeDQxalZFTHd3T3MxVDAyWHA1T0xvMDhVLXByamJrcUEwTmpmMEotUHVqTFlIbEZCemJyRXVlYjZpcXdvY0RGTnMxMmNTS1hYZTV6R3Fob1diZ1g3TTVKdFl1aERvU0duZEN1RndYN1hCMVlkZXFhTkdwc2FKclk1Nl9qTC1KMzdPOERVNzNlQk9VaFZNeXdLTGt3WHpLNU9ZSmRvdzNOLUNpSmsyNTRtSFNkUlhUZ1BiQmNGaWVOcUlvMnRXeXh5ZnU2UE1LSGJ3S3BMMFR0eGJEb1I3ZDB6Z0tBMHBHMkNPdkJLdktLV0E?oc=5"
+      "summary": "Bộ Công Thương hợp nhất một số quy định về phân cấp thực hiện thủ tục hành chính trong các lĩnh vực thuộc phạm vi quản lý",
+      "effective": "Fri, 27 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYmZrbzV4RjJ1bm03SFZrZ2U4eDd3Tmx1Q2hlNlBfeFpuYmZuNXdpLWtTLXpmeU1MV1JZZlREVEs1cUlJdlJWYm5FUG9PTGVKMW5LZzY1UDBxS1UwaVNVMFRkNk80Y1NPUGRFenBoR0JuYWNQNHgyMmhkOThEY1ZZMU15NjNLbGVvMFVnLVM5a0Zva1h0a2o1RGthZnAySjhsVXVHYWgwc1N4SG5YWUJnamQ0YnZzcE4tSkQ0dzVGMENOUmRtRUlZY1hydmFFejBiNm42S0stN0dQdXF1aUV2UVAyUVFFU0hXakxNbDh3R0VMUQ?oc=5"
     }
   ]
 }

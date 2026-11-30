@@ -1,19 +1,13 @@
 {
-  "updated_at": "30/11/2026 • 01:45 GMT+7",
+  "updated_at": "30/11/2026 • 08:03 GMT+7",
   "rates": {
-    "usd_vnd": 25831,
-    "eur_vnd": 28273,
-    "cny_vnd": 3870
+    "usd_vnd": 25829,
+    "eur_vnd": 28249,
+    "cny_vnd": 3876
   },
   "policy_updated_at": "30/11/2026",
-  "policy_timestamp": 1795977914,
+  "policy_timestamp": 1796000613,
   "macro": [
-    {
-      "title": "Xuất nhập khẩu qua Hải quan khu vực IV năm 2026 ước đạt gần 113 tỷ USD - Tạp chí Kinh tế",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1ZuUTVTVzlldU5RYjdPSC0tTFB0MXd4emhzOXBQUFpxZ2RGQ201bjZseVhZc1dpclhKdm43ZmhxemZ4WUNPMHNoMnhrSm9CYTkzeW1xREJ3d0pXdElzY0hXd3FPTGFfbTQ4YlJXbGJrVzUxZHJCcEozS1pzcmUtTkV2eTlmVnYxdEpWbmhHWDNQeGVxT0JaMG4yQ2UxbWhyMzdGUnlzZ1lqTW9hVFVyV04tbXpNWmhleC0yalBUZGl5M2d2?oc=5",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "time": "Fri, 27 Nov 2026"
-    },
     {
       "title": "Hải quan khu vực XII: Làm thủ tục cho 40.234 tờ khai xuất nhập khẩu",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSWE5MXBLd1lLYU50SFFJX2RHZXNrMW5CMUQzdWJoaE9RMTZTU0tHMnF3WndndXF1UnBUV3BieEh4d2dfWk5LUDl2Nm9jNmxPajF6elB2ZTBjYUJtX0l1aWNNbzIyMFZiaVM0bTRkaXNMLUVOM21mRVVocVhpWXQ5by1ZcnV0ZC1scVd3dmdaVkVWODZxblgxZTFyc2wxemE0b2lVS2kwUVpoSnZ2cFdYazRkTQ?oc=5",
@@ -21,16 +15,22 @@
       "time": "Sat, 28 Nov 2026"
     },
     {
-      "title": "Tăng cảnh báo sớm, ứng phó rủi ro thương mại",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOekxpelV3aTgxWjRsOGg3N0VQSm9PaWdLZG54dEhISkczSlZQNlNfT29UZWxMSTBON0I5WVFGOW9hSXFENzdwdkkyZkoxR3B2RGJYLWZ3S0Q5OHB4SS1Tc2kwMllmencxeldaZUl0VW8zc3BJYUtVbndOaTMzODZTNXZ3?oc=5",
-      "source": "baodautu",
-      "time": "Sun, 29 Nov 2026"
+      "title": "Xuất nhập khẩu qua Hải quan khu vực IV năm 2026 ước đạt gần 113 tỷ USD - Tạp chí Kinh tế",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1ZuUTVTVzlldU5RYjdPSC0tTFB0MXd4emhzOXBQUFpxZ2RGQ201bjZseVhZc1dpclhKdm43ZmhxemZ4WUNPMHNoMnhrSm9CYTkzeW1xREJ3d0pXdElzY0hXd3FPTGFfbTQ4YlJXbGJrVzUxZHJCcEozS1pzcmUtTkV2eTlmVnYxdEpWbmhHWDNQeGVxT0JaMG4yQ2UxbWhyMzdGUnlzZ1lqTW9hVFVyV04tbXpNWmhleC0yalBUZGl5M2d2?oc=5",
+      "source": "Tạp chí Kinh tế - Tài chính Online",
+      "time": "Fri, 27 Nov 2026"
     },
     {
       "title": "Quản lý hải quan đối với hàng hóa xuất, nhập khẩu qua thương mại điện tử",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNektoYncxNDI0VXN2NU5KbW82aHppNVMySjdGVXBZVkJqN05VdHdIdzhjY1k0NU9JdkRfRU5fNm45bWFuZHJFa0pRVnVhRkZaeE16SU8yQzB3OXJWTm9FRzJBZG85RUdOOGJQNVJPLUNNMWxQdFFGZFFidEhabzRiVXJoZUtfSWNQTzB6NVZRV25fWDZWUzNLaXlRWGt5cXI4Y2cxQlE3N3RtLXM?oc=5",
       "source": "Báo Nhân Dân điện tử",
       "time": "Fri, 27 Nov 2026"
+    },
+    {
+      "title": "Chính sách xuất nhập khẩu mới: Doanh nghiệp cần chủ động nắm bắt thủ tục hải quan",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObml2M0xJR2tuVFdJaEpOUEZXZGRqS1lBM2ZKTFNUNUlsTE5OQ081eGZ4SWxudjVjTkk1T3RObEF2VFZIelRDSy1qcXVrQU04eE5nd3JzM3RtaTd1bDZueUVSVGZ0eG5SaTBvQmVtdGN6UFdfZU50MWFVTUt5S3hDZVp3VU41ZTBreVFnUUpXN3dwV2NXdFRaNTd0UUNTUmxSaXlQSW90Tk5TVEJOTkFyaUNScHhJTUUwYXV0Q0RvbzlZenpE?oc=5",
+      "source": "Thời báo Tài chính Việt Nam",
+      "time": "Wed, 25 Nov 2026"
     }
   ],
   "agri": [

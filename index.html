@@ -11,10 +11,10 @@
   <meta property="og:title" content="Ryan Nguyen | Vietnam Trade & Maritime Logistics Intelligence 2026" />
   <meta property="og:description" content="Dữ liệu XNK Việt Nam 2026, Chính sách Hải quan, Bản đồ Tuyến vận tải Quốc tế & Giải pháp Logistics chuyên sâu." />
 
-  <!-- Google Fonts: Option 01 - Global Maritime & Enterprise (Manrope + IBM Plex Sans + IBM Plex Mono) -->
+  <!-- Google Fonts: Plus Jakarta Sans + Inter (Crisp Vietnamese Diacritics & International Enterprise) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS, ApexCharts, Leaflet Map & Lucide Icons -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -29,9 +29,9 @@
       theme: {
         extend: {
           fontFamily: {
-            heading: ['"Manrope"', 'system-ui', 'sans-serif'],
-            sans: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
-            mono: ['"IBM Plex Mono"', 'monospace'],
+            heading: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+            mono: ['"Inter"', 'system-ui', 'sans-serif'],
           },
           colors: {
             hcargo: {
@@ -55,15 +55,37 @@
 
   <style>
     body {
-      font-family: 'IBM Plex Sans', system-ui, sans-serif;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
       -webkit-font-smoothing: antialiased;
+      background-color: #E5ECF4;
+      background-image:
+        radial-gradient(at 0% 0%, rgba(4, 40, 65, 0.08) 0px, transparent 50%),
+        radial-gradient(at 100% 25%, rgba(218, 33, 40, 0.05) 0px, transparent 45%),
+        radial-gradient(at 50% 100%, rgba(10, 46, 74, 0.07) 0px, transparent 55%);
+    }
+    html.dark body {
+      background-color: #021526;
+      background-image: none;
     }
     h1, h2, h3, h4, .font-heading {
-      font-family: 'Manrope', system-ui, sans-serif;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      letter-spacing: -0.015em;
     }
     .font-mono-num {
-      font-family: 'IBM Plex Mono', monospace;
+      font-family: 'Inter', system-ui, sans-serif;
       font-variant-numeric: tabular-nums;
+      letter-spacing: -0.01em;
+    }
+
+    /* Cohesive Enterprise Surface Cards */
+    .enterprise-card {
+      background-color: #F8FAFC;
+      border-color: #CBD6E2;
+      box-shadow: 0 2px 10px -2px rgba(4, 33, 56, 0.07), 0 1px 3px -1px rgba(4, 33, 56, 0.05);
+    }
+    html.dark .enterprise-card {
+      background-color: #042138;
+      border-color: #1E293B;
     }
 
     /* Executive Deep Navy Header with Subtle Container Terminal Backdrop */
@@ -71,6 +93,14 @@
       background: linear-gradient(110deg, #042138 0%, #021526 60%, #042841 100%);
       position: relative;
       overflow: hidden;
+    }
+
+    /* Cohesive Architectural Bridge Band below Header */
+    .workspace-bridge-band {
+      background: linear-gradient(180deg, #042138 0%, #0a2e4a 45%, rgba(229, 236, 244, 0) 100%);
+    }
+    html.dark .workspace-bridge-band {
+      background: linear-gradient(180deg, #042138 0%, rgba(2, 21, 38, 0) 100%);
     }
 
     @keyframes maritimePan {
@@ -97,7 +127,7 @@
       border: 1px solid rgba(56, 189, 248, 0.5) !important;
       border-radius: 4px !important;
       padding: 2px 8px !important;
-      font-family: 'IBM Plex Sans', sans-serif !important;
+      font-family: 'Inter', sans-serif !important;
       font-size: 11px !important;
       font-weight: 600 !important;
       box-shadow: 0 4px 12px rgba(0,0,0,0.35) !important;
@@ -112,6 +142,7 @@
       color: #94a3b8;
       border-bottom: 2px solid transparent;
       transition: all 0.2s ease;
+      text-align: center;
     }
     .exec-tab-btn:hover {
       color: #f8fafc;
@@ -124,7 +155,7 @@
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     .apexcharts-tooltip, .apexcharts-legend-text {
-      font-family: 'IBM Plex Sans', sans-serif !important;
+      font-family: 'Inter', sans-serif !important;
     }
     .apexcharts-tooltip {
       border-radius: 6px !important;
@@ -146,7 +177,7 @@
   </style>
 </head>
 
-<body class="bg-[#F4F6F9] text-slate-800 dark:bg-navy-950 dark:text-slate-100 transition-colors duration-200">
+<body class="text-slate-800 dark:text-slate-100 transition-colors duration-200">
 
   <!-- Toast Notification Banner -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
@@ -157,20 +188,22 @@
   </div>
 
   <!-- EXECUTIVE B2B HEADER -->
-  <header class="sticky top-0 z-40 executive-header-bg border-b border-white/10 text-white shadow-lg">
+  <header class="sticky top-0 z-40 executive-header-bg border-b border-white/15 text-white shadow-xl">
     <!-- Subtle Animated Maritime & Container Ship Backdrop Layer -->
     <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1920&q=85" onerror="this.style.display='none'" alt="" aria-hidden="true" class="maritime-backdrop-anim absolute inset-0 w-full h-full object-cover object-center opacity-25 mix-blend-luminosity pointer-events-none" />
-    <div class="absolute inset-0 bg-gradient-to-r from-[#021526]/95 via-[#042138]/80 to-[#042841]/65 pointer-events-none"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-[#021526]/95 via-[#042138]/82 to-[#042841]/70 pointer-events-none"></div>
 
-    <!-- Right-Side Architectural H-CARGO Watermark -->
-    <div class="pointer-events-none select-none hidden lg:flex items-center gap-3 absolute right-10 top-3 opacity-[0.08]" aria-hidden="true">
-      <svg class="w-16 h-14 text-white" viewBox="0 0 46 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M9 5H20L15.5 14H11.5L14 9H7.5L9 5Z" fill="white"/>
-        <path d="M5 14H17L12.5 23H8.5L11 18H3.5L5 14Z" fill="white"/>
-        <path d="M13 23H25L20.5 32H16.5L19 27H11.5L13 23Z" fill="white"/>
-        <path d="M23.5 5H27.5L19.5 32H15.5L23.5 5Z" fill="#da2128"/>
+    <!-- Right-Side Architectural H-CARGO Watermark (Matching Official Brand Logo) -->
+    <div class="pointer-events-none select-none hidden lg:flex items-center gap-3 absolute right-10 top-2.5 opacity-[0.1]" aria-hidden="true">
+      <svg class="w-16 h-16" viewBox="0 0 120 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Upper-Left Double Chevron / Arrowhead (Pointing Up-Right) -->
+        <path d="M18 32 H48 L36 62 L24 48 H35 L18 32 Z" fill="#da2128"/>
+        <path d="M50 12 H80 L68 42 L56 28 H67 L50 12 Z" fill="#da2128"/>
+        <!-- Lower-Right Symmetrical Double Chevron / Arrowhead (Pointing Down-Left) -->
+        <path d="M102 78 H72 L84 48 L96 62 H85 L102 78 Z" fill="#da2128"/>
+        <path d="M70 98 H40 L52 68 L64 82 H53 L70 98 Z" fill="#da2128"/>
       </svg>
-      <span class="font-heading font-extrabold italic text-5xl tracking-wider uppercase text-white">H-CARGO</span>
+      <span class="font-heading font-extrabold italic text-4xl tracking-wider uppercase text-white">H-CARGO</span>
     </div>
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -197,14 +230,15 @@
             <div class="flex items-center gap-2 text-xs text-slate-300 mt-0.5">
               <span>Sales Executive</span>
               <span class="text-slate-500">•</span>
-              <span class="inline-flex items-center gap-1.5 font-semibold text-white">
-                <svg class="w-3.5 h-3.5" viewBox="0 0 46 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M9 5H20L15.5 14H11.5L14 9H7.5L9 5Z" fill="white"/>
-                  <path d="M5 14H17L12.5 23H8.5L11 18H3.5L5 14Z" fill="white"/>
-                  <path d="M13 23H25L20.5 32H16.5L19 27H11.5L13 23Z" fill="white"/>
-                  <path d="M23.5 5H27.5L19.5 32H15.5L23.5 5Z" fill="#da2128"/>
+              <!-- Official H-CARGO Brand Badge -->
+              <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-xs bg-white text-[#042138] font-heading font-extrabold text-[11px] tracking-wide shadow-xs">
+                <svg class="w-4 h-3.5 shrink-0" viewBox="0 0 120 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 32 H48 L36 62 L24 48 H35 L18 32 Z" fill="#da2128"/>
+                  <path d="M50 12 H80 L68 42 L56 28 H67 L50 12 Z" fill="#da2128"/>
+                  <path d="M102 78 H72 L84 48 L96 62 H85 L102 78 Z" fill="#da2128"/>
+                  <path d="M70 98 H40 L52 68 L64 82 H53 L70 98 Z" fill="#da2128"/>
                 </svg>
-                H-Cargo International Logistics
+                <span class="italic tracking-wider">H-CARGO</span>
               </span>
             </div>
           </div>
@@ -212,10 +246,11 @@
 
         <!-- Right Controls: Sharp Executive Buttons -->
         <div class="flex items-center gap-2">
-          <button onclick="toggleLang()" class="px-3 py-1.5 rounded-md bg-white/[0.07] hover:bg-white/15 border border-white/15 text-xs font-semibold tracking-wide flex items-center gap-1.5 transition">
+          <button onclick="toggleLang()" class="px-3 py-1.5 rounded-md bg-white/[0.08] hover:bg-white/15 border border-white/20 text-xs font-semibold tracking-wide flex items-center gap-1.5 transition" title="Switch Language VI / EN">
+            <i data-lucide="globe" class="w-3.5 h-3.5 text-sky-300"></i>
             <span id="langLabel">VI</span>
           </button>
-          <button onclick="toggleDarkMode()" aria-label="Toggle theme" class="p-2 rounded-md bg-white/[0.07] hover:bg-white/15 border border-white/15 text-slate-200 transition">
+          <button onclick="toggleDarkMode()" aria-label="Toggle theme" class="p-2 rounded-md bg-white/[0.08] hover:bg-white/15 border border-white/20 text-slate-200 transition">
             <i data-lucide="moon" id="themeIcon" class="w-3.5 h-3.5"></i>
           </button>
           <button onclick="switchTab('contact')" class="px-4 py-2 rounded-md bg-hcargo-red hover:bg-hcargo-redHover text-white text-xs sm:text-sm font-semibold flex items-center gap-2 shadow-md transition">
@@ -225,21 +260,21 @@
         </div>
       </div>
 
-      <!-- 5 CLEAN TYPOGRAPHY-ONLY NAVIGATION TABS -->
-      <nav class="flex items-center gap-6 sm:gap-8 overflow-x-auto border-t border-white/10 pt-2.5 no-scrollbar" id="sectorTabs">
-        <button onclick="switchTab('macro')" data-tab="macro" class="exec-tab-btn active pb-2.5 text-xs sm:text-sm font-semibold whitespace-nowrap tracking-wide" data-i18n="tabMacro">
-          XNK Việt Nam 2026
+      <!-- 5 CLEAN TYPOGRAPHY-ONLY NAVIGATION TABS (EVENLY SPREAD) -->
+      <nav class="flex items-center justify-between gap-2 sm:gap-4 overflow-x-auto border-t border-white/15 pt-2.5 no-scrollbar" id="sectorTabs">
+        <button onclick="switchTab('macro')" data-tab="macro" class="exec-tab-btn active flex-1 min-w-[130px] pb-2.5 text-xs sm:text-sm font-semibold whitespace-nowrap tracking-wide" data-i18n="tabMacro">
+          Tin tức thị trường
         </button>
-        <button onclick="switchTab('sectors')" data-tab="sectors" class="exec-tab-btn pb-2.5 text-xs sm:text-sm font-semibold whitespace-nowrap tracking-wide" data-i18n="tabSectors">
+        <button onclick="switchTab('sectors')" data-tab="sectors" class="exec-tab-btn flex-1 min-w-[115px] pb-2.5 text-xs sm:text-sm font-semibold whitespace-nowrap tracking-wide" data-i18n="tabSectors">
           Ngành hàng
         </button>
-        <button onclick="switchTab('routes')" data-tab="routes" class="exec-tab-btn pb-2.5 text-xs sm:text-sm font-semibold whitespace-nowrap tracking-wide" data-i18n="tabRoutes">
+        <button onclick="switchTab('routes')" data-tab="routes" class="exec-tab-btn flex-1 min-w-[120px] pb-2.5 text-xs sm:text-sm font-semibold whitespace-nowrap tracking-wide" data-i18n="tabRoutes">
           Tuyến vận tải
         </button>
-        <button onclick="switchTab('solutions')" data-tab="solutions" class="exec-tab-btn pb-2.5 text-xs sm:text-sm font-semibold whitespace-nowrap tracking-wide" data-i18n="tabSolutions">
+        <button onclick="switchTab('solutions')" data-tab="solutions" class="exec-tab-btn flex-1 min-w-[140px] pb-2.5 text-xs sm:text-sm font-semibold whitespace-nowrap tracking-wide" data-i18n="tabSolutions">
           Giải pháp Logistics
         </button>
-        <button onclick="switchTab('contact')" data-tab="contact" class="exec-tab-btn pb-2.5 text-xs sm:text-sm font-semibold whitespace-nowrap tracking-wide" data-i18n="tabContact">
+        <button onclick="switchTab('contact')" data-tab="contact" class="exec-tab-btn flex-1 min-w-[100px] pb-2.5 text-xs sm:text-sm font-semibold whitespace-nowrap tracking-wide" data-i18n="tabContact">
           Liên hệ
         </button>
       </nav>
@@ -271,35 +306,60 @@
     </div>
   </header>
 
+  <!-- ARCHITECTURAL BRIDGE BAND CONNECTING HEADER TO WORKSPACE -->
+  <div class="workspace-bridge-band h-12 -mb-7 pointer-events-none"></div>
+
   <!-- MAIN CONTENT WORKSPACE -->
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+  <main class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
 
     <!-- ===================================================================== -->
     <!-- VIEW A: MARKET INTELLIGENCE (MACRO + UNIFIED SECTORS TAB)             -->
     <!-- ===================================================================== -->
     <div id="marketViewContainer" class="space-y-6">
 
-      <!-- SECTOR SUB-NAVIGATION BAR -->
-      <div id="sectorSubNav" class="hidden bg-white dark:bg-navy-900 rounded-md border border-slate-200 dark:border-slate-800 p-3 flex flex-wrap items-center justify-between gap-3 shadow-xs">
-        <div class="flex items-center gap-2.5">
-          <span class="w-1 h-4 bg-hcargo-red inline-block"></span>
-          <span class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300">Chọn nhóm ngành hàng chuyên sâu:</span>
+      <!-- SECTOR SUB-NAVIGATION BAR (COHESIVE ENTERPRISE CONTROL PANEL) -->
+      <div id="sectorSubNav" class="hidden enterprise-card rounded-lg border overflow-hidden">
+        <div class="bg-[#042841] text-white px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="w-1.5 h-3.5 bg-hcargo-red inline-block"></span>
+            <span class="text-xs font-bold uppercase tracking-wider">BẢNG ĐIỀU KHIỂN PHÂN TÍCH NGÀNH HÀNG</span>
+          </div>
+          <span class="text-[11px] text-slate-300 font-mono-num">Chọn ngành & chiều Xuất / Nhập khẩu</span>
         </div>
-        <div class="flex flex-wrap items-center gap-2">
-          <button onclick="selectSectorSub('agri')" data-sub="agri" class="sector-sub-btn px-4 py-1.5 rounded-md text-xs font-bold bg-hcargo-navy text-white transition">
-            01. Ngành Nông Sản
-          </button>
-          <button onclick="selectSectorSub('textile')" data-sub="textile" class="sector-sub-btn px-4 py-1.5 rounded-md text-xs font-bold bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 transition">
-            02. Ngành Dệt May
-          </button>
-          <button onclick="selectSectorSub('machinery')" data-sub="machinery" class="sector-sub-btn px-4 py-1.5 rounded-md text-xs font-bold bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 transition">
-            03. Ngành Máy Móc
-          </button>
+
+        <div class="p-4 space-y-3.5">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300 shrink-0">Nhóm ngành hàng:</span>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 flex-1">
+              <button onclick="selectSectorSub('agri')" data-sub="agri" class="sector-sub-btn w-full px-4 py-2.5 rounded-md text-xs font-bold bg-hcargo-navy text-white shadow-xs transition text-center">
+                01. Nông sản
+              </button>
+              <button onclick="selectSectorSub('textile')" data-sub="textile" class="sector-sub-btn w-full px-4 py-2.5 rounded-md text-xs font-bold bg-[#E5ECF4] dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-[#CBD6E2] dark:border-slate-700 hover:bg-slate-200 transition text-center">
+                02. Dệt may
+              </button>
+              <button onclick="selectSectorSub('machinery')" data-sub="machinery" class="sector-sub-btn w-full px-4 py-2.5 rounded-md text-xs font-bold bg-[#E5ECF4] dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-[#CBD6E2] dark:border-slate-700 hover:bg-slate-200 transition text-center">
+                03. Máy móc & Linh kiện
+              </button>
+            </div>
+          </div>
+
+          <!-- Trade Direction Sub-Switch: Xuất khẩu / Nhập khẩu -->
+          <div class="pt-3 border-t border-slate-200/80 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300">Chiều giao dịch chuyên sâu:</span>
+            <div class="grid grid-cols-2 gap-2.5 sm:w-88">
+              <button onclick="selectTradeDirection('export')" id="btnTradeExport" class="px-4 py-2 rounded-md text-xs font-bold bg-hcargo-red text-white shadow-xs transition">
+                Xuất khẩu (Export)
+              </button>
+              <button onclick="selectTradeDirection('import')" id="btnTradeImport" class="px-4 py-2 rounded-md text-xs font-bold bg-[#E5ECF4] dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-[#CBD6E2] dark:border-slate-700 hover:bg-slate-200 transition">
+                Nhập khẩu (Import)
+              </button>
+            </div>
+          </div>
         </div>
       </div>
 
       <!-- EXECUTIVE HERO BANNER -->
-      <section class="relative overflow-hidden rounded-lg bg-hcargo-navyDeep text-white shadow-md border border-slate-800">
+      <section class="relative overflow-hidden rounded-lg bg-hcargo-navyDeep text-white shadow-lg border border-[#1a3c58]">
         <img id="heroBgImg" src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=85" onerror="this.style.display='none'" alt="Global Trade" class="absolute inset-0 w-full h-full object-cover opacity-25 transition-all duration-500" />
         <div class="absolute inset-0 bg-gradient-to-r from-[#021526] via-[#042138]/92 to-[#042841]/70"></div>
 
@@ -340,9 +400,9 @@
       <!-- MAIN 2-COLUMN ANALYTICS & REAL-TIME NEWS -->
       <section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
         <!-- LEFT (7/12): MULTI-AXIS CHART -->
-        <div class="lg:col-span-7 bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 shadow-xs p-5 sm:p-6 flex flex-col justify-between space-y-5">
+        <div class="lg:col-span-7 enterprise-card rounded-lg border p-5 sm:p-6 flex flex-col justify-between space-y-5">
           <div class="space-y-4">
-            <div class="flex flex-wrap items-start justify-between gap-3 border-b border-slate-100 dark:border-slate-800 pb-4">
+            <div class="flex flex-wrap items-start justify-between gap-3 border-b border-slate-200/80 dark:border-slate-800 pb-4">
               <div>
                 <span class="text-[11px] font-bold uppercase tracking-wider text-hcargo-red">PHÂN TÍCH ĐỊNH LƯỢNG</span>
                 <h2 id="chartTitle" class="font-heading text-lg sm:text-xl font-bold text-slate-900 dark:text-white mt-0.5">
@@ -350,7 +410,7 @@
                 </h2>
               </div>
 
-              <div class="inline-flex rounded-md bg-slate-100 dark:bg-navy-800 p-1 border border-slate-200 dark:border-slate-700">
+              <div class="inline-flex rounded-md bg-[#E5ECF4] dark:bg-navy-800 p-1 border border-[#CBD6E2] dark:border-slate-700">
                 <button onclick="switchChartMode('primary')" id="btnChartPrimary" class="px-3 py-1.5 rounded-xs text-xs font-semibold bg-white dark:bg-hcargo-navy text-slate-900 dark:text-white shadow-xs transition">
                   Xu hướng chính
                 </button>
@@ -364,7 +424,7 @@
           </div>
 
           <div class="space-y-4">
-            <div class="rounded-md bg-slate-50 dark:bg-navy-800/70 border border-slate-200 dark:border-slate-700 p-3.5 flex items-start gap-2.5">
+            <div class="rounded-md bg-[#EDF2F7] dark:bg-navy-800/70 border border-[#CBD6E2] dark:border-slate-700 p-3.5 flex items-start gap-2.5">
               <i data-lucide="info" class="w-4 h-4 text-hcargo-navy dark:text-sky-400 shrink-0 mt-0.5"></i>
               <p id="chartCaption" class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed"></p>
             </div>
@@ -374,14 +434,14 @@
         </div>
 
         <!-- RIGHT (5/12): REAL-TIME NEWS FEED + ADVISORY -->
-        <div class="lg:col-span-5 bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 shadow-xs p-5 sm:p-6 flex flex-col justify-between space-y-4">
+        <div class="lg:col-span-5 enterprise-card rounded-lg border p-5 sm:p-6 flex flex-col justify-between space-y-4">
           <div class="space-y-4">
-            <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-4">
+            <div class="flex items-center justify-between border-b border-slate-200/80 dark:border-slate-800 pb-4">
               <div>
-                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">TÍN HIỆU THỊ TRƯỜNG</span>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">TÍN HIỆU THỊ TRƯỜNG</span>
                 <h2 class="font-heading text-lg font-bold text-slate-900 dark:text-white mt-0.5">Tin mới nhất & Lưu ý Vận hành</h2>
               </div>
-              <span class="text-[11px] font-mono-num px-2.5 py-1 rounded-xs bg-slate-100 dark:bg-navy-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700" id="newsSourceBadge">
+              <span class="text-[11px] font-mono-num px-2.5 py-1 rounded-xs bg-[#E5ECF4] dark:bg-navy-800 text-slate-700 dark:text-slate-300 border border-[#CBD6E2] dark:border-slate-700" id="newsSourceBadge">
                 Market Desk
               </span>
             </div>
@@ -395,26 +455,26 @@
 
       <!-- MACRO-ONLY SECTION: TOP COMMODITIES CHART + 15-DAY POLICY TABLE -->
       <section id="macroDeepSection" class="space-y-6">
-        <div id="topCommoditiesAnchor" class="bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 shadow-xs p-6 space-y-4 transition-all">
-          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 dark:border-slate-800 pb-4">
+        <div id="topCommoditiesAnchor" class="enterprise-card rounded-lg border p-6 space-y-4 transition-all">
+          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200/80 dark:border-slate-800 pb-4">
             <div>
               <span class="text-[11px] font-bold uppercase tracking-wider text-hcargo-red">CƠ CẤU MẶT HÀNG CHỦ LỰC 2026</span>
               <h2 class="font-heading text-xl font-bold text-slate-900 dark:text-white mt-0.5">Top Nhóm Hàng Xuất Khẩu & Nhập Khẩu Chủ Lực Việt Nam</h2>
             </div>
-            <span class="text-xs font-mono-num px-3 py-1 rounded-xs bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
+            <span class="text-xs font-mono-num px-3 py-1 rounded-xs bg-[#E5ECF4] dark:bg-navy-800 text-slate-700 dark:text-slate-300 border border-[#CBD6E2] dark:border-slate-700">
               Đơn vị: Tỷ USD • Nguồn: Tổng cục Hải quan
             </span>
           </div>
           <div id="topCommoditiesChart" class="w-full min-h-[320px]"></div>
         </div>
 
-        <div id="policiesAnchor" class="bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 shadow-xs p-6 space-y-4 transition-all">
-          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 dark:border-slate-800 pb-4">
+        <div id="policiesAnchor" class="enterprise-card rounded-lg border p-6 space-y-4 transition-all">
+          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200/80 dark:border-slate-800 pb-4">
             <div>
-              <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">CẬP NHẬT PHÁP LÝ HẢI QUAN (CHU KỲ 15 NGÀY)</span>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400">CẬP NHẬT PHÁP LÝ HẢI QUAN (CHU KỲ 15 NGÀY)</span>
               <h2 class="font-heading text-xl font-bold text-slate-900 dark:text-white mt-0.5">Chính sách & Quy định Quan trọng trong Xuất Nhập Khẩu Hàng hóa</h2>
             </div>
-            <span id="policySyncBadge" class="text-xs font-mono-num px-3 py-1 rounded-xs bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800">
+            <span id="policySyncBadge" class="text-xs font-mono-num px-3 py-1 rounded-xs bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-800">
               Rà soát định kỳ: 15 ngày/lần
             </span>
           </div>
@@ -422,7 +482,7 @@
           <div class="overflow-x-auto">
             <table class="w-full text-left border-collapse">
               <thead>
-                <tr class="border-b border-slate-200 dark:border-slate-700 text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 bg-slate-50 dark:bg-navy-800/70">
+                <tr class="border-b border-slate-200 dark:border-slate-700 text-[11px] font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 bg-[#EDF2F7] dark:bg-navy-800/70">
                   <th class="py-3 px-4">Văn bản / Nguồn</th>
                   <th class="py-3 px-4">Phạm vi áp dụng</th>
                   <th class="py-3 px-4">Nội dung cốt lõi & Tác động doanh nghiệp</th>
@@ -430,7 +490,7 @@
                   <th class="py-3 px-4 text-right">Tra cứu</th>
                 </tr>
               </thead>
-              <tbody id="policyTableBody" class="divide-y divide-slate-100 dark:divide-slate-800 text-xs sm:text-sm"></tbody>
+              <tbody id="policyTableBody" class="divide-y divide-slate-200/70 dark:divide-slate-800 text-xs sm:text-sm"></tbody>
             </table>
           </div>
         </div>
@@ -438,17 +498,38 @@
 
       <!-- SECTOR DEEP-DIVE KNOWLEDGE SECTION -->
       <section id="sectorKnowledgeSection" class="hidden space-y-6">
+        <!-- BXH TOP MẶT HÀNG & THỊ TRƯỜNG XNK CHUYÊN BIỆT CHO XUẤT / NHẬP -->
+        <div class="enterprise-card rounded-lg border p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200/80 dark:border-slate-800 pb-4">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-hcargo-red">BẢNG XẾP HẠNG (BXH) TOP MẶT HÀNG & THỊ TRƯỜNG</span>
+              <h2 id="sectorRankingTitle" class="font-heading text-xl font-bold text-slate-900 dark:text-white mt-0.5">
+                BXH Top Nông sản Xuất khẩu & Thị trường Tiêu thụ (2024–2026)
+              </h2>
+            </div>
+            <span id="sectorRankingBadge" class="text-xs font-mono-num px-3 py-1 rounded-xs bg-[#E5ECF4] dark:bg-navy-800 text-slate-700 dark:text-slate-300 border border-[#CBD6E2] dark:border-slate-700">
+              Đơn vị: Tỷ USD • Số liệu tham chiếu 2024–2026
+            </span>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-7">
+              <div id="sectorRankingChart" class="w-full min-h-[290px]"></div>
+            </div>
+            <div id="sectorTopMarketsList" class="lg:col-span-5 space-y-2.5"></div>
+          </div>
+        </div>
+
         <div class="space-y-4">
-          <div>
+          <div class="border-l-4 border-hcargo-red pl-3">
             <span class="text-[11px] font-bold uppercase tracking-wider text-hcargo-red">CẨM NANG NGHIỆP VỤ CHUYÊN SÂU</span>
-            <h2 class="font-heading text-xl font-bold text-slate-900 dark:text-white">Tiêu chuẩn Đóng gói, Chứng từ & Quy trình Vận hành Ngành</h2>
+            <h2 id="sectorKnowledgeHeading" class="font-heading text-xl font-bold text-slate-900 dark:text-white">Tiêu chuẩn Đóng gói, Chứng từ & Quy trình Vận hành Ngành</h2>
           </div>
           <div id="sectorKnowledgeCards" class="grid grid-cols-1 md:grid-cols-3 gap-5"></div>
         </div>
 
         <!-- SECTOR-SPECIFIC H-CARGO CASE STUDY -->
-        <div id="sectorCaseStudyWrapper" class="bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 p-6 shadow-xs space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-3">
+        <div id="sectorCaseStudyWrapper" class="enterprise-card rounded-lg border p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200/80 dark:border-slate-800 pb-3">
             <div>
               <span class="text-[11px] font-bold uppercase tracking-wider text-hcargo-red">HỒ SƠ NĂNG LỰC THỰC TẾ TẠI H-CARGO</span>
               <h3 class="font-heading text-lg font-bold text-slate-900 dark:text-white">Lô hàng Tiêu biểu Đã Triển khai trong Ngành</h3>
@@ -467,8 +548,8 @@
     <!-- VIEW B: GLOBAL MARITIME SHIPPING ROUTES ("TUYẾN VẬN TẢI")             -->
     <!-- ===================================================================== -->
     <div id="routesViewContainer" class="hidden space-y-6">
-      <section class="bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 shadow-xs p-6 sm:p-8 space-y-6">
-        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-5">
+      <section class="enterprise-card rounded-lg border p-6 sm:p-8 space-y-6">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-slate-200/80 dark:border-slate-800 pb-5">
           <div>
             <span class="text-[11px] font-bold uppercase tracking-wider text-hcargo-red">GLOBAL SEA LANES • MẠNG LƯỚI HÀNG HẢI</span>
             <h1 class="font-heading text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1" data-i18n="routesTitle">
@@ -479,23 +560,23 @@
             </p>
           </div>
 
-          <div class="flex flex-wrap items-center gap-1.5 bg-slate-100 dark:bg-navy-800 p-1.5 rounded-md border border-slate-200 dark:border-slate-700" id="regionSelectorBar">
+          <div class="flex flex-wrap items-center gap-1.5 bg-[#E5ECF4] dark:bg-navy-800 p-1.5 rounded-md border border-[#CBD6E2] dark:border-slate-700" id="regionSelectorBar">
             <button onclick="selectShippingRegion('americas')" data-region="americas" class="region-btn px-3.5 py-1.5 rounded-xs text-xs font-bold bg-hcargo-navy text-white transition">Châu Mỹ (6 tuyến)</button>
-            <button onclick="selectShippingRegion('europe')" data-region="europe" class="region-btn px-3.5 py-1.5 rounded-xs text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 transition">Châu Âu (5 tuyến)</button>
-            <button onclick="selectShippingRegion('middleeast')" data-region="middleeast" class="region-btn px-3.5 py-1.5 rounded-xs text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 transition">Trung Đông (4 tuyến)</button>
-            <button onclick="selectShippingRegion('asia')" data-region="asia" class="region-btn px-3.5 py-1.5 rounded-xs text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 transition">Asia (6 tuyến)</button>
-            <button onclick="selectShippingRegion('china')" data-region="china" class="region-btn px-3.5 py-1.5 rounded-xs text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 transition">Trung Quốc (5 tuyến)</button>
-            <button onclick="selectShippingRegion('oceania')" data-region="oceania" class="region-btn px-3.5 py-1.5 rounded-xs text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 transition">Châu Úc (4 tuyến)</button>
+            <button onclick="selectShippingRegion('europe')" data-region="europe" class="region-btn px-3.5 py-1.5 rounded-xs text-xs font-bold text-slate-700 dark:text-slate-300 hover:text-slate-900 transition">Châu Âu (5 tuyến)</button>
+            <button onclick="selectShippingRegion('middleeast')" data-region="middleeast" class="region-btn px-3.5 py-1.5 rounded-xs text-xs font-bold text-slate-700 dark:text-slate-300 hover:text-slate-900 transition">Trung Đông (4 tuyến)</button>
+            <button onclick="selectShippingRegion('asia')" data-region="asia" class="region-btn px-3.5 py-1.5 rounded-xs text-xs font-bold text-slate-700 dark:text-slate-300 hover:text-slate-900 transition">Asia (6 tuyến)</button>
+            <button onclick="selectShippingRegion('china')" data-region="china" class="region-btn px-3.5 py-1.5 rounded-xs text-xs font-bold text-slate-700 dark:text-slate-300 hover:text-slate-900 transition">Trung Quốc (5 tuyến)</button>
+            <button onclick="selectShippingRegion('oceania')" data-region="oceania" class="region-btn px-3.5 py-1.5 rounded-xs text-xs font-bold text-slate-700 dark:text-slate-300 hover:text-slate-900 transition">Châu Úc (4 tuyến)</button>
           </div>
         </div>
 
-        <div id="regionSummaryBanner" class="rounded-md bg-hcargo-navyDeep text-white p-5 flex flex-col md:flex-row md:items-center justify-between gap-4 border border-slate-800"></div>
+        <div id="regionSummaryBanner" class="rounded-md bg-hcargo-navyDeep text-white p-5 flex flex-col md:flex-row md:items-center justify-between gap-4 border border-[#1a3c58]"></div>
 
         <!-- INTERACTIVE WORLD MARITIME MAP + FLOATING ROUTE QUICK-CARD -->
-        <div class="relative rounded-md overflow-hidden border border-slate-200 dark:border-slate-700 shadow-sm">
+        <div class="relative rounded-md overflow-hidden border border-[#CBD6E2] dark:border-slate-700 shadow-sm">
           <div id="worldMaritimeMap" class="w-full h-[460px] sm:h-[520px] z-10"></div>
 
-          <!-- Floating Route Quick-Card (Updates dynamically on port/route click) -->
+          <!-- Floating Route Quick-Card -->
           <div id="routeQuickCard" class="z-20 md:absolute md:bottom-12 md:right-4 bg-[#021526]/95 backdrop-blur-md text-white border border-white/20 rounded-md p-4 md:w-88 shadow-2xl space-y-3">
             <div class="flex items-start justify-between gap-2 border-b border-white/10 pb-2">
               <div>
@@ -523,7 +604,7 @@
                 </div>
               </div>
               <p id="rqcCommodityNote" class="text-[11px] text-slate-300 pt-1 border-t border-white/10 leading-relaxed">
-                Phù hợp: Hàng dệt may, cà phê, hạt điều, máy móc thiết bị FCL/LCL.
+                Mặt hàng chủ đạo: Hàng dệt may, cà phê, hạt điều, máy móc thiết bị FCL/LCL.
               </p>
             </div>
             <button id="rqcQuoteBtn" onclick="prefillQuoteFromRoute('Cái Mép', 'Los Angeles (USA)', 'Hàng xuất khẩu FCL/LCL')" class="w-full py-2 px-3 rounded-md bg-hcargo-red hover:bg-hcargo-redHover text-white text-xs font-bold flex items-center justify-center gap-1.5 transition">
@@ -532,7 +613,7 @@
             </button>
           </div>
 
-          <div class="bg-slate-50 dark:bg-navy-800 px-4 py-2.5 border-t border-slate-200 dark:border-slate-700 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 dark:text-slate-300">
+          <div class="bg-[#EDF2F7] dark:bg-navy-800 px-4 py-2.5 border-t border-[#CBD6E2] dark:border-slate-700 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-700 dark:text-slate-300">
             <span class="flex items-center gap-2">
               <span class="w-3 h-0.5 bg-blue-700 inline-block"></span> Tuyến tàu mẹ trực tiếp (Direct Mother Vessel)
               <span class="w-3 h-0.5 border-b-2 border-dashed border-amber-500 inline-block ml-3"></span> Tuyến chuyển tải / Liên vận
@@ -542,7 +623,7 @@
         </div>
 
         <!-- QUICK PORT DIRECTORY TABLE FOR SELECTED REGION -->
-        <div class="bg-slate-50 dark:bg-navy-800/50 rounded-md border border-slate-200 dark:border-slate-700 p-4 space-y-3">
+        <div class="bg-[#EDF2F7] dark:bg-navy-800/50 rounded-md border border-[#CBD6E2] dark:border-slate-700 p-4 space-y-3">
           <div class="flex items-center justify-between">
             <span class="text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-200">Danh sách Tuyến & Lịch tàu Khu vực (Bấm để xem trên bản đồ)</span>
             <span id="regionRouteCountBadge" class="text-[11px] font-mono-num text-slate-500 dark:text-slate-400">6 tuyến hoạt động</span>
@@ -551,7 +632,7 @@
         </div>
 
         <div class="space-y-4 pt-2">
-          <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
+          <div class="flex items-center justify-between border-b border-slate-200/80 dark:border-slate-800 pb-3">
             <div>
               <span class="text-[11px] font-bold uppercase tracking-wider text-hcargo-red">H-CARGO ROUTE KNOWLEDGE</span>
               <h2 id="routeArticlesHeading" class="font-heading text-xl font-bold text-slate-900 dark:text-white mt-0.5">
@@ -572,7 +653,7 @@
     <!-- VIEW C: LOGISTICS SOLUTIONS ("GIẢI PHÁP LOGISTICS" + 5-STEP PROCESS)  -->
     <!-- ===================================================================== -->
     <div id="solutionsViewContainer" class="hidden space-y-8">
-      <section class="relative overflow-hidden rounded-lg executive-header-bg text-white p-8 sm:p-10 shadow-md border border-slate-800">
+      <section class="relative overflow-hidden rounded-lg executive-header-bg text-white p-8 sm:p-10 shadow-lg border border-[#1a3c58]">
         <div class="relative z-10 max-w-3xl space-y-4">
           <div class="flex items-center gap-2.5 text-xs font-bold uppercase tracking-wider text-red-400">
             <span class="w-5 h-0.5 bg-hcargo-red inline-block"></span>
@@ -600,7 +681,7 @@
       <!-- 6 Core Logistics Solutions Visual Cards Grid -->
       <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         <!-- Card 1 -->
-        <div class="group bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xs hover:shadow-md hover:border-hcargo-navy transition-all flex flex-col justify-between">
+        <div class="group enterprise-card rounded-lg border overflow-hidden hover:shadow-md hover:border-hcargo-navy transition-all flex flex-col justify-between">
           <div>
             <div class="relative h-44 overflow-hidden bg-navy-950">
               <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=85" onerror="this.style.display='none'" alt="Vận tải Đường biển FCL/LCL" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500" />
@@ -621,14 +702,14 @@
               </ul>
             </div>
           </div>
-          <div class="px-5 py-3 bg-slate-50 dark:bg-navy-800/60 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs">
+          <div class="px-5 py-3 bg-[#EDF2F7] dark:bg-navy-800/60 border-t border-[#CBD6E2] dark:border-slate-800 flex items-center justify-between text-xs">
             <span class="font-semibold text-slate-600 dark:text-slate-300">Free DEM/DET linh hoạt</span>
             <button onclick="switchTab('contact')" class="font-bold text-hcargo-red hover:underline">Nhận báo giá →</button>
           </div>
         </div>
 
         <!-- Card 2 -->
-        <div class="group bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xs hover:shadow-md hover:border-hcargo-navy transition-all flex flex-col justify-between">
+        <div class="group enterprise-card rounded-lg border overflow-hidden hover:shadow-md hover:border-hcargo-navy transition-all flex flex-col justify-between">
           <div>
             <div class="relative h-44 overflow-hidden bg-navy-950">
               <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=900&q=85" onerror="this.style.display='none'" alt="Logistics Nông sản" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500" />
@@ -649,14 +730,14 @@
               </ul>
             </div>
           </div>
-          <div class="px-5 py-3 bg-slate-50 dark:bg-navy-800/60 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs">
+          <div class="px-5 py-3 bg-[#EDF2F7] dark:bg-navy-800/60 border-t border-[#CBD6E2] dark:border-slate-800 flex items-center justify-between text-xs">
             <span class="font-semibold text-slate-600 dark:text-slate-300">Chuẩn xuất Mỹ / EU / TQ</span>
             <button onclick="switchTab('contact')" class="font-bold text-hcargo-red hover:underline">Nhận báo giá →</button>
           </div>
         </div>
 
         <!-- Card 3 -->
-        <div class="group bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xs hover:shadow-md hover:border-hcargo-navy transition-all flex flex-col justify-between">
+        <div class="group enterprise-card rounded-lg border overflow-hidden hover:shadow-md hover:border-hcargo-navy transition-all flex flex-col justify-between">
           <div>
             <div class="relative h-44 overflow-hidden bg-navy-950">
               <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=85" onerror="this.style.display='none'" alt="Hàng Dự án OOG" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500" />
@@ -677,14 +758,14 @@
               </ul>
             </div>
           </div>
-          <div class="px-5 py-3 bg-slate-50 dark:bg-navy-800/60 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs">
+          <div class="px-5 py-3 bg-[#EDF2F7] dark:bg-navy-800/60 border-t border-[#CBD6E2] dark:border-slate-800 flex items-center justify-between text-xs">
             <span class="font-semibold text-slate-600 dark:text-slate-300">Thế mạnh cốt lõi H-Cargo</span>
             <button onclick="switchTab('contact')" class="font-bold text-hcargo-red hover:underline">Nhận báo giá →</button>
           </div>
         </div>
 
         <!-- Card 4 -->
-        <div class="group bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xs hover:shadow-md hover:border-hcargo-navy transition-all flex flex-col justify-between">
+        <div class="group enterprise-card rounded-lg border overflow-hidden hover:shadow-md hover:border-hcargo-navy transition-all flex flex-col justify-between">
           <div>
             <div class="relative h-44 overflow-hidden bg-navy-950">
               <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=900&q=85" onerror="this.style.display='none'" alt="Hải quan & C/O" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500" />
@@ -705,14 +786,14 @@
               </ul>
             </div>
           </div>
-          <div class="px-5 py-3 bg-slate-50 dark:bg-navy-800/60 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs">
+          <div class="px-5 py-3 bg-[#EDF2F7] dark:bg-navy-800/60 border-t border-[#CBD6E2] dark:border-slate-800 flex items-center justify-between text-xs">
             <span class="font-semibold text-slate-600 dark:text-slate-300">Thông quan trong ngày</span>
             <button onclick="switchTab('contact')" class="font-bold text-hcargo-red hover:underline">Tư vấn thủ tục →</button>
           </div>
         </div>
 
         <!-- Card 5 -->
-        <div class="group bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xs hover:shadow-md hover:border-hcargo-navy transition-all flex flex-col justify-between">
+        <div class="group enterprise-card rounded-lg border overflow-hidden hover:shadow-md hover:border-hcargo-navy transition-all flex flex-col justify-between">
           <div>
             <div class="relative h-44 overflow-hidden bg-navy-950">
               <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=85" onerror="this.style.display='none'" alt="Air Freight" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500" />
@@ -733,14 +814,14 @@
               </ul>
             </div>
           </div>
-          <div class="px-5 py-3 bg-slate-50 dark:bg-navy-800/60 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs">
+          <div class="px-5 py-3 bg-[#EDF2F7] dark:bg-navy-800/60 border-t border-[#CBD6E2] dark:border-slate-800 flex items-center justify-between text-xs">
             <span class="font-semibold text-slate-600 dark:text-slate-300">Lịch bay hàng ngày</span>
             <button onclick="switchTab('contact')" class="font-bold text-hcargo-red hover:underline">Nhận báo giá →</button>
           </div>
         </div>
 
         <!-- Card 6 -->
-        <div class="group bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xs hover:shadow-md hover:border-hcargo-navy transition-all flex flex-col justify-between">
+        <div class="group enterprise-card rounded-lg border overflow-hidden hover:shadow-md hover:border-hcargo-navy transition-all flex flex-col justify-between">
           <div>
             <div class="relative h-44 overflow-hidden bg-navy-950">
               <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=900&q=85" onerror="this.style.display='none'" alt="Inland Trucking" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500" />
@@ -761,7 +842,7 @@
               </ul>
             </div>
           </div>
-          <div class="px-5 py-3 bg-slate-50 dark:bg-navy-800/60 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs">
+          <div class="px-5 py-3 bg-[#EDF2F7] dark:bg-navy-800/60 border-t border-[#CBD6E2] dark:border-slate-800 flex items-center justify-between text-xs">
             <span class="font-semibold text-slate-600 dark:text-slate-300">Giám sát GPS 24/7</span>
             <button onclick="switchTab('contact')" class="font-bold text-hcargo-red hover:underline">Đặt xe ngay →</button>
           </div>
@@ -769,8 +850,8 @@
       </section>
 
       <!-- H-CARGO REAL-WORLD CASE STUDIES SECTION (PRIORITIZED BY TARGET SECTORS) -->
-      <section id="hcargoCaseStudiesSection" class="bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-xs space-y-6">
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-5">
+      <section id="hcargoCaseStudiesSection" class="enterprise-card rounded-lg border p-6 sm:p-8 space-y-6">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 border-b border-slate-200/80 dark:border-slate-800 pb-5">
           <div>
             <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-hcargo-red mb-1.5">
               <span class="w-4 h-0.5 bg-hcargo-red inline-block"></span>
@@ -779,18 +860,18 @@
             <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
               Case Study Lô hàng Thực tế tại H-Cargo
             </h2>
-            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1 max-w-2xl">
-              Tổng hợp các lô hàng tiêu biểu H-Cargo đã trực tiếp điều phối thông quan, đóng gói và vận chuyển quốc tế — ưu tiên nhóm ngành Máy móc thiết bị, Nông sản và Dệt may.
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1 max-w-2xl">
+              Tổng hợp các lô hàng tiêu biểu H-Cargo đã trực tiếp điều phối thông quan, đóng gói và vận chuyển quốc tế — ưu tiên nhóm ngành Nông sản, Dệt may và Máy móc thiết bị.
             </p>
           </div>
 
           <!-- Sector Filter Buttons -->
-          <div class="flex flex-wrap items-center gap-1.5 bg-slate-100 dark:bg-navy-800 p-1.5 rounded-md border border-slate-200 dark:border-slate-700">
+          <div class="flex flex-wrap items-center gap-1.5 bg-[#E5ECF4] dark:bg-navy-800 p-1.5 rounded-md border border-[#CBD6E2] dark:border-slate-700">
             <button onclick="filterCaseStudies('all')" data-csfilter="all" class="cs-filter-btn px-3 py-1.5 rounded-xs text-xs font-bold bg-hcargo-navy text-white transition">Tất cả (6)</button>
-            <button onclick="filterCaseStudies('machinery')" data-csfilter="machinery" class="cs-filter-btn px-3 py-1.5 rounded-xs text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 transition">Máy móc & Thiết bị</button>
-            <button onclick="filterCaseStudies('agri')" data-csfilter="agri" class="cs-filter-btn px-3 py-1.5 rounded-xs text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 transition">Nông sản</button>
-            <button onclick="filterCaseStudies('textile')" data-csfilter="textile" class="cs-filter-btn px-3 py-1.5 rounded-xs text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 transition">Dệt may</button>
-            <button onclick="filterCaseStudies('project')" data-csfilter="project" class="cs-filter-btn px-3 py-1.5 rounded-xs text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 transition">Hàng Dự án lớn</button>
+            <button onclick="filterCaseStudies('agri')" data-csfilter="agri" class="cs-filter-btn px-3 py-1.5 rounded-xs text-xs font-bold text-slate-700 dark:text-slate-300 hover:text-slate-900 transition">Nông sản</button>
+            <button onclick="filterCaseStudies('textile')" data-csfilter="textile" class="cs-filter-btn px-3 py-1.5 rounded-xs text-xs font-bold text-slate-700 dark:text-slate-300 hover:text-slate-900 transition">Dệt may</button>
+            <button onclick="filterCaseStudies('machinery')" data-csfilter="machinery" class="cs-filter-btn px-3 py-1.5 rounded-xs text-xs font-bold text-slate-700 dark:text-slate-300 hover:text-slate-900 transition">Máy móc & Thiết bị</button>
+            <button onclick="filterCaseStudies('project')" data-csfilter="project" class="cs-filter-btn px-3 py-1.5 rounded-xs text-xs font-bold text-slate-700 dark:text-slate-300 hover:text-slate-900 transition">Hàng Dự án lớn</button>
           </div>
         </div>
 
@@ -798,8 +879,8 @@
       </section>
 
       <!-- EXECUTIVE 5-STEP STANDARDIZED EXECUTION PROCESS -->
-      <section class="bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-xs space-y-6">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-5">
+      <section class="enterprise-card rounded-lg border p-6 sm:p-8 space-y-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200/80 dark:border-slate-800 pb-5">
           <div>
             <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-hcargo-red mb-1.5">
               <span class="w-4 h-0.5 bg-hcargo-red inline-block"></span>
@@ -809,44 +890,44 @@
               5 Bước Triển khai Minh bạch & Chính xác
             </h2>
           </div>
-          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 max-w-md">
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 max-w-md">
             Kiểm soát chặt chẽ từng điểm chạm chứng từ và hiện trường giúp doanh nghiệp chủ động kế hoạch sản xuất – giao nhận.
           </p>
         </div>
 
         <div class="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-          <div class="hidden lg:block absolute top-6 left-8 right-8 h-0.5 bg-slate-200 dark:bg-slate-700 z-0"></div>
+          <div class="hidden lg:block absolute top-6 left-8 right-8 h-0.5 bg-slate-300 dark:bg-slate-700 z-0"></div>
 
           <!-- Step 1 -->
-          <div class="relative z-10 bg-slate-50 dark:bg-navy-800/70 rounded-md p-5 border border-slate-200 dark:border-slate-700 hover:border-hcargo-navy transition">
+          <div class="relative z-10 bg-[#EDF2F7] dark:bg-navy-800/70 rounded-md p-5 border border-[#CBD6E2] dark:border-slate-700 hover:border-hcargo-navy transition">
             <div class="w-10 h-10 rounded-md bg-hcargo-navy text-white font-mono-num font-bold text-xs flex items-center justify-center mb-3.5 shadow-xs">01</div>
             <h4 class="font-heading font-bold text-sm text-slate-900 dark:text-white mb-1.5">Tiếp nhận & Tư vấn</h4>
             <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">Phân tích đặc tính hàng hóa, mã HS, điều kiện Incoterms và yêu cầu cảng đi – cảng đến.</p>
           </div>
 
           <!-- Step 2 -->
-          <div class="relative z-10 bg-slate-50 dark:bg-navy-800/70 rounded-md p-5 border border-slate-200 dark:border-slate-700 hover:border-hcargo-navy transition">
+          <div class="relative z-10 bg-[#EDF2F7] dark:bg-navy-800/70 rounded-md p-5 border border-[#CBD6E2] dark:border-slate-700 hover:border-hcargo-navy transition">
             <div class="w-10 h-10 rounded-md bg-hcargo-navy text-white font-mono-num font-bold text-xs flex items-center justify-center mb-3.5 shadow-xs">02</div>
             <h4 class="font-heading font-bold text-sm text-slate-900 dark:text-white mb-1.5">Báo giá & Lịch tàu</h4>
             <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">Đề xuất 2–3 phương án hãng tàu tối ưu cước biển, Local Charges và miễn lưu DEM/DET.</p>
           </div>
 
           <!-- Step 3 -->
-          <div class="relative z-10 bg-slate-50 dark:bg-navy-800/70 rounded-md p-5 border border-slate-200 dark:border-slate-700 hover:border-hcargo-navy transition">
+          <div class="relative z-10 bg-[#EDF2F7] dark:bg-navy-800/70 rounded-md p-5 border border-[#CBD6E2] dark:border-slate-700 hover:border-hcargo-navy transition">
             <div class="w-10 h-10 rounded-md bg-hcargo-navy text-white font-mono-num font-bold text-xs flex items-center justify-center mb-3.5 shadow-xs">03</div>
             <h4 class="font-heading font-bold text-sm text-slate-900 dark:text-white mb-1.5">Đóng hàng & Hải quan</h4>
             <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">Giám sát đóng cont/chằng buộc, khai báo hải quan điện tử và xin C/O, kiểm dịch.</p>
           </div>
 
           <!-- Step 4 -->
-          <div class="relative z-10 bg-slate-50 dark:bg-navy-800/70 rounded-md p-5 border border-slate-200 dark:border-slate-700 hover:border-hcargo-navy transition">
+          <div class="relative z-10 bg-[#EDF2F7] dark:bg-navy-800/70 rounded-md p-5 border border-[#CBD6E2] dark:border-slate-700 hover:border-hcargo-navy transition">
             <div class="w-10 h-10 rounded-md bg-hcargo-navy text-white font-mono-num font-bold text-xs flex items-center justify-center mb-3.5 shadow-xs">04</div>
             <h4 class="font-heading font-bold text-sm text-slate-900 dark:text-white mb-1.5">Tracking Hành trình</h4>
             <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">Phát hành Bill of Lading chính xác, theo dõi ETD/ETA và xử lý kịp thời tại cảng chuyển tải.</p>
           </div>
 
           <!-- Step 5 -->
-          <div class="relative z-10 bg-slate-50 dark:bg-navy-800/70 rounded-md p-5 border border-slate-200 dark:border-slate-700 hover:border-hcargo-red transition">
+          <div class="relative z-10 bg-[#EDF2F7] dark:bg-navy-800/70 rounded-md p-5 border border-[#CBD6E2] dark:border-slate-700 hover:border-hcargo-red transition">
             <div class="w-10 h-10 rounded-md bg-hcargo-red text-white font-mono-num font-bold text-xs flex items-center justify-center mb-3.5 shadow-xs">05</div>
             <h4 class="font-heading font-bold text-sm text-slate-900 dark:text-white mb-1.5">Giao hàng & Quyết toán</h4>
             <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">Phối hợp đại lý quốc tế giao Door-to-Door và bàn giao đầy đủ hồ sơ thanh quyết toán.</p>
@@ -859,118 +940,138 @@
     <!-- VIEW D: CONTACT & SHIPMENT QUOTE ("LIÊN HỆ" TAB)                      -->
     <!-- ===================================================================== -->
     <div id="contactViewContainer" class="hidden space-y-6">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
 
         <!-- LEFT (5/12): EXECUTIVE DIGITAL BUSINESS CARD -->
-        <div class="lg:col-span-5 bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xs">
-          <div class="executive-header-bg p-6 text-white">
-            <div class="relative z-10 flex items-center gap-4">
-              <img src="./avatar.jpg" onerror="this.onerror=null; this.style.display='none'; if(this.nextElementSibling) this.nextElementSibling.style.display='flex';" alt="Ryan Nguyen" class="w-16 h-16 rounded-md object-cover border border-white/25 shadow-md" />
-              <div style="display:none;" class="w-16 h-16 rounded-md bg-[#0a3656] border border-white/25 items-center justify-center font-heading font-extrabold text-xl shadow-md">
-                RN
+        <div class="lg:col-span-5 enterprise-card rounded-lg border overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="executive-header-bg p-6 text-white">
+              <div class="relative z-10 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-4">
+                  <img src="./avatar.jpg" onerror="this.onerror=null; this.style.display='none'; if(this.nextElementSibling) this.nextElementSibling.style.display='flex';" alt="Ryan Nguyen" class="w-16 h-16 rounded-md object-cover border border-white/25 shadow-md" />
+                  <div style="display:none;" class="w-16 h-16 rounded-md bg-[#0a3656] border border-white/25 items-center justify-center font-heading font-extrabold text-xl shadow-md">
+                    RN
+                  </div>
+                  <div>
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-red-400">H-CARGO INTERNATIONAL LOGISTICS</span>
+                    <h2 class="font-heading text-xl font-extrabold text-white mt-0.5">Ryan Nguyen</h2>
+                    <p class="text-xs text-slate-300">Nguyễn Trung Nghị • Sales Executive</p>
+                  </div>
+                </div>
+                <!-- Official H-CARGO Emblem Card -->
+                <div class="hidden sm:flex flex-col items-center bg-white rounded-md px-2.5 py-2 shadow-md">
+                  <svg class="w-8 h-7" viewBox="0 0 120 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 32 H48 L36 62 L24 48 H35 L18 32 Z" fill="#da2128"/>
+                    <path d="M50 12 H80 L68 42 L56 28 H67 L50 12 Z" fill="#da2128"/>
+                    <path d="M102 78 H72 L84 48 L96 62 H85 L102 78 Z" fill="#da2128"/>
+                    <path d="M70 98 H40 L52 68 L64 82 H53 L70 98 Z" fill="#da2128"/>
+                  </svg>
+                  <span class="font-heading font-extrabold italic text-[10px] tracking-wider text-[#042138] mt-0.5">H-CARGO</span>
+                </div>
               </div>
-              <div>
-                <span class="text-[10px] font-bold uppercase tracking-widest text-red-400">H-CARGO INTERNATIONAL LOGISTICS</span>
-                <h2 class="font-heading text-xl font-extrabold text-white mt-0.5">Ryan Nguyen</h2>
-                <p class="text-xs text-slate-300">Nguyễn Trung Nghị • Sales Executive</p>
+            </div>
+
+            <div class="p-6 space-y-4">
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="contactBio">
+                Chuyên trách tư vấn giải pháp vận tải biển FCL/LCL, hàng nông sản xuất khẩu, nguyên phụ liệu dệt may và thiết bị công nghiệp tuyến Mỹ, Trung Quốc, EU, Nhật Bản, Hàn Quốc & Nội Á.
+              </p>
+
+              <!-- Direct Contact Rows (Clean Direct Links, No Copy Buttons) -->
+              <div class="space-y-3 pt-1">
+                <a href="tel:0937925607" class="group flex items-center justify-between p-3.5 rounded-md bg-[#EDF2F7] dark:bg-navy-800/70 border border-[#CBD6E2] dark:border-slate-700 hover:border-hcargo-navy transition">
+                  <div>
+                    <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 block" data-i18n="contactDirectLabel">Hotline / Zalo / WhatsApp</span>
+                    <span class="text-sm sm:text-base font-bold text-slate-900 dark:text-white group-hover:text-hcargo-red transition">0937 925 607</span>
+                  </div>
+                  <i data-lucide="phone-call" class="w-4 h-4 text-slate-400 group-hover:text-hcargo-red transition"></i>
+                </a>
+
+                <a href="mailto:ryan.nguyen@hcargovn.com" class="group flex items-center justify-between p-3.5 rounded-md bg-[#EDF2F7] dark:bg-navy-800/70 border border-[#CBD6E2] dark:border-slate-700 hover:border-hcargo-navy transition">
+                  <div>
+                    <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 block" data-i18n="contactEmailLabel">Email Công việc</span>
+                    <span class="text-sm sm:text-base font-bold text-slate-900 dark:text-white group-hover:text-hcargo-red transition">ryan.nguyen@hcargovn.com</span>
+                  </div>
+                  <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-hcargo-red transition"></i>
+                </a>
+
+                <div class="p-3.5 rounded-md bg-[#EDF2F7] dark:bg-navy-800/70 border border-[#CBD6E2] dark:border-slate-700 space-y-1.5">
+                  <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 block" data-i18n="companyInfoLabel">Thông tin Công ty • H-Cargo International Logistics</span>
+                  <div class="space-y-1">
+                    <a href="https://www.hcargovn.com" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-sm sm:text-base font-bold text-hcargo-navy dark:text-sky-400 hover:text-hcargo-red transition">
+                      <span>www.hcargovn.com</span>
+                      <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                    </a>
+                    <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="companyAddress">
+                      113–115 Ung Văn Khiêm, P. Thạnh Mỹ Tây, TP. Hồ Chí Minh
+                    </p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
 
-          <div class="p-6 space-y-4">
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-              Chuyên trách tư vấn giải pháp vận tải biển FCL/LCL, hàng nông sản xuất khẩu, nguyên phụ liệu dệt may và thiết bị công nghiệp tuyến Mỹ, Trung Quốc, EU, Nhật Bản, Hàn Quốc & Nội Á.
-            </p>
-
-            <!-- Direct Contact Rows -->
-            <div class="space-y-2.5 pt-1">
-              <div class="flex items-center justify-between p-3 rounded-md bg-slate-50 dark:bg-navy-800/70 border border-slate-200 dark:border-slate-700">
-                <div>
-                  <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Hotline / Zalo Trực tiếp</span>
-                  <a href="tel:0937925607" class="font-mono-num text-sm font-bold text-slate-900 dark:text-white hover:text-hcargo-red">0937 925 607</a>
-                </div>
-                <button onclick="copyText('0937925607', 'Đã sao chép SĐT: 0937 925 607')" class="px-2.5 py-1.5 rounded-xs bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-700 text-xs font-semibold hover:border-hcargo-navy transition">
-                  Sao chép
-                </button>
-              </div>
-
-              <div class="flex items-center justify-between p-3 rounded-md bg-slate-50 dark:bg-navy-800/70 border border-slate-200 dark:border-slate-700">
-                <div>
-                  <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Email Công việc</span>
-                  <a href="mailto:ryan.nguyen@hcargovn.com" class="font-mono-num text-sm font-bold text-slate-900 dark:text-white hover:text-hcargo-red">ryan.nguyen@hcargovn.com</a>
-                </div>
-                <button onclick="copyText('ryan.nguyen@hcargovn.com', 'Đã sao chép Email!')" class="px-2.5 py-1.5 rounded-xs bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-700 text-xs font-semibold hover:border-hcargo-navy transition">
-                  Sao chép
-                </button>
-              </div>
-
-              <div class="p-3 rounded-md bg-slate-50 dark:bg-navy-800/70 border border-slate-200 dark:border-slate-700">
-                <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Văn phòng Điều hành</span>
-                <p class="text-xs sm:text-sm font-medium text-slate-800 dark:text-slate-200 mt-0.5">TP. Hồ Chí Minh • Hệ thống cảng Cát Lái, Cái Mép – Thị Vải & Hải Phòng</p>
-              </div>
-            </div>
-
-            <!-- Action Buttons -->
-            <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-              <button onclick="downloadVCard()" class="py-2.5 px-4 rounded-md bg-hcargo-navy hover:bg-[#06385a] text-white text-xs font-bold flex items-center justify-center gap-2 transition">
-                <i data-lucide="contact" class="w-4 h-4"></i>
-                <span>Lưu danh bạ (.vcf)</span>
-              </button>
-              <a href="https://zalo.me/0937925607" target="_blank" rel="noopener" class="py-2.5 px-4 rounded-md bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold flex items-center justify-center gap-2 transition">
-                <i data-lucide="message-square" class="w-4 h-4"></i>
-                <span>Chat Zalo Ngay</span>
-              </a>
-            </div>
+          <!-- Action Buttons -->
+          <div class="px-6 pb-6 pt-1 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <button onclick="downloadVCard()" class="py-2.5 px-4 rounded-md bg-hcargo-navy hover:bg-[#06385a] text-white text-xs font-bold flex items-center justify-center gap-2 transition">
+              <i data-lucide="contact" class="w-4 h-4"></i>
+              <span data-i18n="btnSaveVcard">Lưu danh bạ (.vcf)</span>
+            </button>
+            <a href="https://zalo.me/0937925607" target="_blank" rel="noopener" class="py-2.5 px-4 rounded-md bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold flex items-center justify-center gap-2 transition">
+              <i data-lucide="message-square" class="w-4 h-4"></i>
+              <span data-i18n="btnChatZalo">Chat Zalo Ngay</span>
+            </a>
           </div>
         </div>
 
         <!-- RIGHT (7/12): QUICK SHIPMENT RFQ GENERATOR -->
-        <div class="lg:col-span-7 bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-xs space-y-5">
-          <div class="border-b border-slate-100 dark:border-slate-800 pb-4">
-            <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-hcargo-red mb-1">
-              <span class="w-4 h-0.5 bg-hcargo-red inline-block"></span>
-              <span>QUICK SHIPMENT RFQ</span>
+        <div class="lg:col-span-7 enterprise-card rounded-lg border p-6 sm:p-8 flex flex-col justify-between space-y-5">
+          <div class="space-y-5">
+            <div class="border-b border-slate-200/80 dark:border-slate-800 pb-4">
+              <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-hcargo-red mb-1">
+                <span class="w-4 h-0.5 bg-hcargo-red inline-block"></span>
+                <span>QUICK SHIPMENT RFQ</span>
+              </div>
+              <h2 class="font-heading text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
+                Gửi Thông tin Lô hàng Nhận Báo giá Nhanh
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">
+                Điền thông số cơ bản bên dưới để xuất nhanh yêu cầu báo giá gửi trực tiếp qua Zalo, WhatsApp hoặc Email của Ryan Nguyen.
+              </p>
             </div>
-            <h2 class="font-heading text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
-              Gửi Thông tin Lô hàng Nhận Báo giá Nhanh
-            </h2>
-            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
-              Điền thông số cơ bản bên dưới để xuất nhanh yêu cầu báo giá gửi trực tiếp qua Zalo, WhatsApp hoặc Email của Ryan Nguyen.
-            </p>
-          </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div>
-              <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Cảng đi (POL)</label>
-              <input id="inpPol" type="text" placeholder="VD: Cát Lái / Hải Phòng / Ningbo" class="w-full px-3.5 py-2.5 rounded-md border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-navy-800 text-sm focus:outline-none focus:border-hcargo-navy" />
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Cảng đi (POL)</label>
+                <input id="inpPol" type="text" placeholder="VD: Cát Lái / Hải Phòng / Ningbo" class="w-full px-3.5 py-2.5 rounded-md border border-[#CBD6E2] dark:border-slate-700 bg-white dark:bg-navy-800 text-sm focus:outline-none focus:border-hcargo-navy" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Cảng đến (POD)</label>
+                <input id="inpPod" type="text" placeholder="VD: Los Angeles / Rotterdam / Busan" class="w-full px-3.5 py-2.5 rounded-md border border-[#CBD6E2] dark:border-slate-700 bg-white dark:bg-navy-800 text-sm focus:outline-none focus:border-hcargo-navy" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Tên hàng hóa (Commodity)</label>
+                <input id="inpCommodity" type="text" placeholder="VD: Cà phê nhân / Vải cuộn / Máy CNC" class="w-full px-3.5 py-2.5 rounded-md border border-[#CBD6E2] dark:border-slate-700 bg-white dark:bg-navy-800 text-sm focus:outline-none focus:border-hcargo-navy" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Phương thức / Số lượng</label>
+                <select id="inpVolume" class="w-full px-3.5 py-2.5 rounded-md border border-[#CBD6E2] dark:border-slate-700 bg-white dark:bg-navy-800 text-sm focus:outline-none focus:border-hcargo-navy">
+                  <option value="Cont 20'DC / 40'HC (FCL)">Cont 20'DC / 40'HC (FCL)</option>
+                  <option value="Hàng lẻ ghép cont (LCL)">Hàng lẻ ghép cont (LCL)</option>
+                  <option value="Hàng rời / Tàu chuyến (Bulk)">Hàng rời / Tàu chuyến (Bulk)</option>
+                  <option value="Hàng quá khổ / Dự án (OOG / Project)">Hàng quá khổ / Dự án (OOG / Project)</option>
+                  <option value="Vận tải hàng không (Air Freight)">Vận tải hàng không (Air Freight)</option>
+                </select>
+              </div>
             </div>
-            <div>
-              <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Cảng đến (POD)</label>
-              <input id="inpPod" type="text" placeholder="VD: Los Angeles / Rotterdam / Busan" class="w-full px-3.5 py-2.5 rounded-md border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-navy-800 text-sm focus:outline-none focus:border-hcargo-navy" />
-            </div>
-            <div>
-              <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Tên hàng hóa (Commodity)</label>
-              <input id="inpCommodity" type="text" placeholder="VD: Cà phê nhân / Vải cuộn / Máy CNC" class="w-full px-3.5 py-2.5 rounded-md border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-navy-800 text-sm focus:outline-none focus:border-hcargo-navy" />
-            </div>
-            <div>
-              <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Phương thức / Số lượng</label>
-              <select id="inpVolume" class="w-full px-3.5 py-2.5 rounded-md border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-navy-800 text-sm focus:outline-none focus:border-hcargo-navy">
-                <option value="Cont 20'DC / 40'HC (FCL)">Cont 20'DC / 40'HC (FCL)</option>
-                <option value="Hàng lẻ ghép cont (LCL)">Hàng lẻ ghép cont (LCL)</option>
-                <option value="Hàng rời / Tàu chuyến (Bulk)">Hàng rời / Tàu chuyến (Bulk)</option>
-                <option value="Hàng quá khổ / Dự án (OOG / Project)">Hàng quá khổ / Dự án (OOG / Project)</option>
-                <option value="Vận tải hàng không (Air Freight)">Vận tải hàng không (Air Freight)</option>
-              </select>
-            </div>
-          </div>
 
-          <div>
-            <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Ghi chú thêm (Incoterms, ETD dự kiến, SĐT liên hệ)</label>
-            <input id="inpNote" type="text" placeholder="VD: FOB Cát Lái, dự kiến đóng hàng tuần tới, SĐT..." class="w-full px-3.5 py-2.5 rounded-md border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-navy-800 text-sm focus:outline-none focus:border-hcargo-navy" />
+            <div>
+              <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Ghi chú thêm (Incoterms, ETD dự kiến, SĐT liên hệ)</label>
+              <input id="inpNote" type="text" placeholder="VD: FOB Cát Lái, dự kiến đóng hàng tuần tới, SĐT..." class="w-full px-3.5 py-2.5 rounded-md border border-[#CBD6E2] dark:border-slate-700 bg-white dark:bg-navy-800 text-sm focus:outline-none focus:border-hcargo-navy" />
+            </div>
           </div>
 
           <div class="pt-2 space-y-2.5">
-            <p class="text-xs font-semibold text-slate-500 dark:text-slate-400">Chọn kênh gửi yêu cầu trực tiếp:</p>
+            <p class="text-xs font-semibold text-slate-600 dark:text-slate-400">Chọn kênh gửi yêu cầu trực tiếp:</p>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
               <button onclick="sendShipment('zalo')" class="py-3 px-4 rounded-md bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold flex items-center justify-center gap-2 shadow-xs transition">
                 <i data-lucide="message-circle" class="w-4 h-4"></i>
@@ -994,13 +1095,22 @@
   </main>
 
   <!-- FOOTER -->
-  <footer class="bg-hcargo-navyDark text-slate-400 border-t border-white/10 mt-12">
+  <footer class="bg-hcargo-navyDark text-slate-400 border-t border-white/10 mt-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-      <div class="space-y-1.5">
-        <div class="flex items-center gap-2.5 text-white font-heading font-bold text-base">
+      <div class="space-y-2">
+        <div class="flex flex-wrap items-center gap-2.5 text-white font-heading font-bold text-base">
           <span>Ryan Nguyen</span>
           <span class="text-slate-600">|</span>
-          <span class="text-sm font-medium text-sky-400">Sales Executive • H-Cargo International Logistics</span>
+          <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-xs bg-white text-[#042138] font-heading font-extrabold text-xs">
+            <svg class="w-4 h-3.5" viewBox="0 0 120 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 32 H48 L36 62 L24 48 H35 L18 32 Z" fill="#da2128"/>
+              <path d="M50 12 H80 L68 42 L56 28 H67 L50 12 Z" fill="#da2128"/>
+              <path d="M102 78 H72 L84 48 L96 62 H85 L102 78 Z" fill="#da2128"/>
+              <path d="M70 98 H40 L52 68 L64 82 H53 L70 98 Z" fill="#da2128"/>
+            </svg>
+            <span class="italic tracking-wider">H-CARGO</span>
+          </span>
+          <span class="text-xs font-medium text-sky-400">International Logistics</span>
         </div>
         <p class="text-xs text-slate-400 max-w-xl">
           Cổng thông tin phân tích thị trường XNK Việt Nam & Giải pháp Logistics quốc tế (FCL/LCL, Bulk, Project Cargo, Hải quan trọn gói).
@@ -1028,15 +1138,17 @@
   <script>
     let currentTab = 'macro';
     let currentSectorSub = 'agri';
+    let currentTradeDir = 'export';
     let currentChartMode = 'primary';
     let currentLang = 'vi';
     let liveRssData = null;
     let mainChartInstance = null;
     let commoditiesChartInstance = null;
+    let sectorRankingChartInstance = null;
     let worldMapInstance = null;
     let mapLayerGroup = null;
 
-    // 1. SECTOR & MACRO INTELLIGENCE DATA
+    // 1. SECTOR & MACRO INTELLIGENCE DATA (WITH DEDICATED EXPORT / IMPORT SUB-VIEWS)
     const SECTOR_DATA = {
       macro: {
         heroImg: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=85',
@@ -1096,270 +1208,645 @@
       },
 
       agri: {
-        heroImg: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=1600&q=85',
-        title: 'Thị trường Xuất khẩu Ngành Nông Sản & Cẩm nang Vận chuyển Khô / Bulk',
-        subtitle: 'Phân tích giá xuất khẩu Cà phê, Hạt điều, Hồ tiêu, Gạo sang Mỹ, Trung Quốc, EU cùng quy chuẩn đóng container khô 20\'/40\'DC, tàu hàng rời và chứng thư kiểm dịch.',
-        heroButtons: [
-          { label: 'Tiêu chuẩn đóng gói & Chống ẩm', icon: 'package-check', target: 'knowledge-0', primary: true },
-          { label: 'Chứng từ Kiểm dịch & C/O', icon: 'file-badge', target: 'knowledge-2', primary: false }
-        ],
-        kpis: [
-          { label: 'Kim ngạch Nông sản 11T', val: '56.4 Tỷ USD', delta: '+18.4% YoY', up: true },
-          { label: 'Cà phê xuất khẩu', val: '$4,850 / Tấn', delta: 'Mức giá lịch sử', up: true },
-          { label: 'Phương thức chủ đạo', val: '20\'DC & Bulk', delta: 'Lót Kraft + Hút ẩm', up: true }
-        ],
-        gallery: [
-          { img: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80', tag: 'Cà phê & Hạt điều', caption: 'Đóng bao đay/PP trong container khô 20\'DC', target: 'knowledge-0' },
-          { img: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80', tag: 'Gạo & Nông sản xá', caption: 'Vận chuyển tàu hàng rời (Break-bulk) số lượng lớn', target: 'knowledge-1' },
-          { img: 'https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80', tag: 'Kiểm dịch & Hun trùng', caption: 'Chứng thư Phytosanitary & Fumigation chuẩn quốc tế', target: 'knowledge-2' }
-        ],
-        knowledgeCards: [
-          {
-            id: 'knowledge-0',
-            badge: 'CÀ PHÊ & HẠT ĐIỀU • CONTAINER KHÔ',
-            title: 'Quy chuẩn Container Food-Grade & Chống "Đổ mồ hôi" Đường biển',
-            points: [
-              'Tuyển chọn vỏ cont 20\'DC sàn gỗ khô nguyên bản, không mùi hóa chất, không thủng dột ánh sáng.',
-              'Lót giấy Kraft toàn bộ vách và trần container kết hợp treo 6–8 thanh hút ẩm Calcium Chloride.',
-              'Xếp bao đay/bao PP cách trần tối thiểu 15–20cm để lưu thông không khí, ngăn ngưng tụ hơi nước.'
-            ]
-          },
-          {
-            id: 'knowledge-1',
-            badge: 'GẠO & NÔNG SẢN XÁ • BREAK-BULK',
-            title: 'Vận chuyển Tàu Hàng Rời (Break-bulk) cho Lô hàng Lớn > 3.000 Tấn',
-            points: [
-              'Tối ưu chi phí cước trên mỗi tấn hàng khi xuất khẩu gạo, sắn lát đi Philippines, Indonesia, Châu Phi.',
-              'Giám định hầm tàu (Hold Inspection) sạch khô trước khi xếp hàng và chèn lót bạt chống ẩm đáy hầm.',
-              'Kiểm soát tốc độ xếp dỡ (Loading Rate) tại cảng Sài Gòn / Quy Nhơn để tránh phạt xếp chậm (Demurrage).'
-            ]
-          },
-          {
-            id: 'knowledge-2',
-            badge: 'CHỨNG TỪ & THÔNG QUAN QUỐC TẾ',
-            title: 'Bộ Chứng từ Kiểm dịch Thực vật (Phyto) & Hun trùng (Fumigation)',
-            points: [
-              'Đăng ký kiểm dịch thực vật khớp chính xác trọng lượng tịnh/cả bì trên Bill of Lading.',
-              'Hun trùng Methyl Bromide hoặc Phosphine theo đúng quy định từng nước nhập khẩu (Úc, Mỹ, EU).',
-              'Khai báo mã vùng trồng và mã cơ sở đóng gói (GACC) bắt buộc đối với nông sản xuất chính ngạch sang Trung Quốc.'
-            ]
-          }
-        ],
-        chartPrimary: {
-          title: 'Kim ngạch Xuất khẩu (Tỷ USD) & Đơn giá bình quân (USD/Tấn) Nông sản chủ lực',
-          caption: 'Chú thích: Cột xanh thể hiện kim ngạch xuất khẩu lũy kế (Tỷ USD), đường cam thể hiện đơn giá xuất khẩu bình quân (USD/tấn). Nguồn: Bộ NN&PTNT & Hải quan.',
-          categories: ['Cà phê', 'Rau quả', 'Gạo', 'Hạt điều', 'Hồ tiêu', 'Sắn & SP'],
-          series: [
-            { name: 'Kim ngạch (Tỷ USD)', type: 'column', data: [5.2, 6.6, 5.3, 4.1, 1.3, 1.1] },
-            { name: 'Đơn giá BQ (USD/Tấn)', type: 'line', data: [4850, 1420, 635, 6180, 5940, 460] }
+        export: {
+          heroImg: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=1600&q=85',
+          title: 'Xuất khẩu Nông sản Việt Nam: BXH Mặt hàng, Thị trường & Chống ẩm Đường biển',
+          subtitle: 'Phân tích chuyên sâu chiều Xuất khẩu Cà phê, Rau quả, Gạo, Hạt điều, Hồ tiêu đi Mỹ, Trung Quốc, EU; quy chuẩn lót giấy Kraft hút ẩm và chứng thư Phyto, Hun trùng, C/O.',
+          heroButtons: [
+            { label: 'BXH Top Nông sản Xuất khẩu', icon: 'bar-chart-2', target: 'sectorRankingChart', primary: true },
+            { label: 'Quy chuẩn Chống ẩm & Phyto', icon: 'package-check', target: 'knowledge-0', primary: false }
           ],
-          yLeftTitle: 'Kim ngạch (Tỷ USD)',
-          yRightTitle: 'Đơn giá (USD/Tấn)'
-        },
-        chartSecondary: {
-          title: 'Tỷ trọng phương thức vận chuyển theo nhóm hàng Nông sản (%)',
-          caption: 'Chú thích: Phân bổ đóng hàng bằng Container khô tiêu chuẩn (20\'/40\'DC lót giấy Kraft chống ẩm) và Tàu hàng rời (Break-bulk).',
-          categories: ['Cà phê nhân', 'Hạt điều', 'Hồ tiêu', 'Gạo xuất khẩu', 'Sắn lát'],
-          series: [
-            { name: 'Container Khô 20\'/40\'DC (%)', type: 'column', data: [94, 98, 100, 42, 25] },
-            { name: 'Tàu Hàng Rời Bulk (%)', type: 'column', data: [6, 2, 0, 58, 75] }
+          kpis: [
+            { label: 'Xuất khẩu Nông sản 11T/26', val: '56.4 Tỷ USD', delta: '+18.4% YoY', up: true },
+            { label: 'Top 1 mặt hàng tăng giá', val: 'Cà phê $4,850/T', delta: '5.2 Tỷ USD', up: true },
+            { label: 'Thị trường xuất lớn nhất', val: 'TQ & Hoa Kỳ', delta: 'Chiếm ~44% kim ngạch', up: true }
           ],
-          yLeftTitle: 'Tỷ trọng (%)',
-          yRightTitle: ''
+          gallery: [
+            { img: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80', tag: 'Cà phê & Hạt điều xuất khẩu', caption: 'BXH xuất khẩu dẫn đầu đi EU, Mỹ & Trung Quốc', target: 'sectorRankingChart' },
+            { img: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80', tag: 'Gạo & Tàu chuyến Bulk', caption: 'Xuất khẩu gạo & hàng xá đi Philippines, Indonesia, Châu Phi', target: 'knowledge-1' },
+            { img: 'https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80', tag: 'Kiểm dịch & Hun trùng', caption: 'Hoàn tất Phyto, Fumigation & mã GACC xuất khẩu', target: 'knowledge-2' }
+          ],
+          rankingTitle: 'BXH Top Nông sản Xuất khẩu Chủ lực & Diễn biến 2024–2026 (Tỷ USD)',
+          rankingBadge: 'Xuất khẩu • Nguồn: Bộ NN&PTNT & Hải quan',
+          rankingCategories: ['Rau quả', 'Gạo', 'Cà phê', 'Hạt điều', 'Hồ tiêu', 'Cao su / Khác'],
+          rankingSeries: [
+            { name: 'Năm 2024 (Tỷ USD)', data: [5.4, 4.7, 4.1, 3.4, 0.9, 5.8] },
+            { name: 'Năm 2025 (Tỷ USD)', data: [6.0, 5.0, 4.7, 3.8, 1.1, 6.4] },
+            { name: '2026 (11T Ước tính)', data: [6.6, 5.3, 5.2, 4.1, 1.3, 7.1] }
+          ],
+          topMarkets: [
+            { rank: 'TOP 1', market: 'Trung Quốc', share: '23.8%', note: 'Sầu riêng, thanh long, mít, gạo, cao su (mã GACC)' },
+            { rank: 'TOP 2', market: 'Hoa Kỳ (USA)', share: '20.5%', note: 'Hạt điều, cà phê, hồ tiêu, gỗ & sản phẩm gỗ' },
+            { rank: 'TOP 3', market: 'Liên minh Châu Âu (EU)', share: '11.4%', note: 'Cà phê, hạt điều, hồ tiêu (chuẩn EUDR)' },
+            { rank: 'TOP 4', market: 'Nhật Bản & ASEAN', share: '16.2%', note: 'Cà phê rang/nhân, gạo, thủy-nông sản chế biến' }
+          ],
+          knowledgeCards: [
+            {
+              id: 'knowledge-0',
+              badge: 'XUẤT KHẨU • CÀ PHÊ & HẠT ĐIỀU',
+              title: 'Quy chuẩn Container Food-Grade & Chống "Đổ mồ hôi" Đường biển',
+              points: [
+                'Tuyển chọn vỏ cont 20\'DC sàn gỗ khô nguyên bản, không mùi hóa chất, không thủng dột ánh sáng.',
+                'Lót giấy Kraft toàn bộ vách và trần container kết hợp treo 6–8 thanh hút ẩm Calcium Chloride.',
+                'Xếp bao đay/bao PP cách trần tối thiểu 15–20cm để lưu thông không khí, ngăn ngưng tụ hơi nước.'
+              ]
+            },
+            {
+              id: 'knowledge-1',
+              badge: 'XUẤT KHẨU • GẠO & HÀNG RỜI',
+              title: 'Vận chuyển Tàu Hàng Rời (Break-bulk) cho Lô hàng Lớn > 3.000 Tấn',
+              points: [
+                'Tối ưu chi phí cước trên mỗi tấn hàng khi xuất khẩu gạo, sắn lát đi Philippines, Indonesia, Châu Phi.',
+                'Giám định hầm tàu (Hold Inspection) sạch khô trước khi xếp hàng và chèn lót bạt chống ẩm đáy hầm.',
+                'Kiểm soát tốc độ xếp dỡ (Loading Rate) tại cảng Sài Gòn / Quy Nhơn để tránh phạt xếp chậm (Demurrage).'
+              ]
+            },
+            {
+              id: 'knowledge-2',
+              badge: 'XUẤT KHẨU • CHỨNG TỪ & C/O',
+              title: 'Bộ Chứng từ Kiểm dịch Thực vật (Phyto), Hun trùng & C/O Ưu đãi',
+              points: [
+                'Đăng ký kiểm dịch thực vật khớp chính xác trọng lượng tịnh/cả bì trên Bill of Lading.',
+                'Hun trùng Methyl Bromide hoặc Phosphine theo đúng quy định từng nước nhập khẩu (Úc, Mỹ, EU).',
+                'Khai báo mã vùng trồng, mã cơ sở đóng gói (GACC) và phát hành C/O Form B, Form E, EUR.1.'
+              ]
+            }
+          ],
+          chartPrimary: {
+            title: 'Kim ngạch Xuất khẩu (Tỷ USD) & Đơn giá bình quân (USD/Tấn) Nông sản xuất khẩu',
+            caption: 'Chú thích: Cột xanh thể hiện kim ngạch xuất khẩu (Tỷ USD), đường đỏ thể hiện đơn giá xuất khẩu bình quân (USD/tấn).',
+            categories: ['Cà phê', 'Rau quả', 'Gạo', 'Hạt điều', 'Hồ tiêu', 'Sắn & SP'],
+            series: [
+              { name: 'Kim ngạch XK (Tỷ USD)', type: 'column', data: [5.2, 6.6, 5.3, 4.1, 1.3, 1.1] },
+              { name: 'Đơn giá BQ (USD/Tấn)', type: 'line', data: [4850, 1420, 635, 6180, 5940, 460] }
+            ],
+            yLeftTitle: 'Kim ngạch (Tỷ USD)',
+            yRightTitle: 'Đơn giá (USD/Tấn)'
+          },
+          chartSecondary: {
+            title: 'Tỷ trọng phương thức vận chuyển theo nhóm hàng Nông sản xuất khẩu (%)',
+            caption: 'Chú thích: Phân bổ giữa Container khô 20\'/40\'DC (lót giấy Kraft + hút ẩm) và Tàu hàng rời Bulk.',
+            categories: ['Cà phê nhân', 'Hạt điều', 'Hồ tiêu', 'Gạo xuất khẩu', 'Sắn lát'],
+            series: [
+              { name: 'Container Khô 20\'/40\'DC (%)', type: 'column', data: [94, 98, 100, 42, 25] },
+              { name: 'Tàu Hàng Rời Bulk (%)', type: 'column', data: [6, 2, 0, 58, 75] }
+            ],
+            yLeftTitle: 'Tỷ trọng (%)',
+            yRightTitle: ''
+          },
+          bottomMetrics: [
+            { title: 'Tiêu chuẩn vỏ container', value: 'Food-Grade 20\'DC', note: 'Vệ sinh sạch, không mùi, sàn khô nguyên bản' },
+            { title: 'Bảo vệ hàng đường biển', value: 'Giấy Kraft + Túi hút ẩm', note: 'Ngăn hiện tượng "đổ mồ hôi" container' },
+            { title: 'Chứng từ bắt buộc', value: 'Phyto + C/O Form B/E/D', note: 'Hoàn tất đồng bộ tại cảng Cát Lái / Quy Nhơn' }
+          ],
+          expertAdvice: {
+            impact: 'Giá trị đơn hàng nông sản xuất khẩu cao khiến rủi ro ẩm mốc (container sweat) khi qua vùng nóng ẩm trở thành điểm nghẽn lớn nhất.',
+            action: 'Chốt vỏ cont Food-Grade sớm, lót giấy Kraft kín vách/trần, đặt lịch hun trùng trước giờ cắt máng ít nhất 24h.'
+          },
+          fallbackNews: [
+            { title: 'Xuất khẩu cà phê và hạt điều Việt Nam bứt phá mạnh tại thị trường Mỹ và EU', source: 'Báo Nông Nghiệp VN', time: '28/11/2026 • 09:50', link: 'https://nongnghiep.vn' },
+            { title: 'Thị trường Trung Quốc tăng cường nhập khẩu chính ngạch nông sản Việt Nam qua đường biển', source: 'Báo Công Thương', time: '27/11/2026 • 14:20', link: 'https://congthuong.vn' },
+            { title: 'Lưu ý quy định mới về dư lượng và truy xuất nguồn gốc nông sản xuất khẩu sang EU', source: 'VnEconomy', time: '26/11/2026 • 15:10', link: 'https://vneconomy.vn' }
+          ]
         },
-        bottomMetrics: [
-          { title: 'Tiêu chuẩn vỏ container', value: 'Food-Grade 20\'DC', note: 'Vệ sinh sạch, không mùi, sàn khô nguyên bản' },
-          { title: 'Bảo vệ hàng đường biển', value: 'Giấy Kraft + Túi hút ẩm', note: 'Ngăn hiện tượng "đổ mồ hôi" container' },
-          { title: 'Chứng từ bắt buộc', value: 'Phyto + C/O Form B/E/D', note: 'Hoàn tất đồng bộ tại cảng Cát Lái / Quy Nhơn' }
-        ],
-        expertAdvice: {
-          impact: 'Giá trị đơn hàng nông sản tăng cao khiến rủi ro tổn thất do ẩm mốc (container sweat) khi đi qua các vùng khí hậu nóng ẩm trở thành mối lo lớn nhất của chủ hàng.',
-          action: 'Doanh nghiệp cần kiểm tra kỹ tình trạng gioăng cửa container, lót giấy Kraft đầy đủ và chốt thời gian hun trùng trước giờ cắt máng (Closing Time) ít nhất 24 tiếng.'
-        },
-        fallbackNews: [
-          { title: 'Xuất khẩu cà phê và hạt điều Việt Nam bứt phá mạnh tại thị trường Mỹ và EU', source: 'Báo Nông Nghiệp VN', time: '28/11/2026 • 09:50', link: 'https://nongnghiep.vn' },
-          { title: 'Thị trường Trung Quốc tăng cường nhập khẩu chính ngạch nông sản Việt Nam qua đường biển', source: 'Báo Công Thương', time: '27/11/2026 • 14:20', link: 'https://congthuong.vn' },
-          { title: 'Lưu ý quy định mới về dư lượng và truy xuất nguồn gốc nông sản xuất khẩu sang EU', source: 'VnEconomy', time: '26/11/2026 • 15:10', link: 'https://vneconomy.vn' }
-        ]
+        import: {
+          heroImg: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1600&q=85',
+          title: 'Nhập khẩu Nông sản, Nguyên liệu Thức ăn Chăn nuôi & Lâm sản vào Việt Nam',
+          subtitle: 'Phân tích chiều Nhập khẩu ngô/bắp hạt, đậu tương, khô dầu, bông vải & gỗ nguyên liệu; nghiệp vụ kiểm dịch thực vật nhập khẩu, áp mã HS và tối ưu chi phí lưu cont.',
+          heroButtons: [
+            { label: 'BXH Top Nông sản Nhập khẩu', icon: 'bar-chart-2', target: 'sectorRankingChart', primary: true },
+            { label: 'Thủ tục Kiểm dịch Nhập khẩu', icon: 'shield-check', target: 'knowledge-0', primary: false }
+          ],
+          kpis: [
+            { label: 'Nhập khẩu Nhóm NN-LT-TS', val: '18.6 Tỷ USD', delta: '+9.6% YoY', up: true },
+            { label: 'Mặt hàng nhập lớn nhất', val: 'Bắp, Đậu tương & Khô dầu', delta: 'Phục vụ TACN & chế biến', up: true },
+            { label: 'Nguồn cung chủ yếu', val: 'Nam Mỹ, Mỹ & ASEAN', delta: 'Cont FCL & Tàu rời Bulk', up: true }
+          ],
+          gallery: [
+            { img: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80', tag: 'Nguyên liệu TACN & Khô dầu', caption: 'Nhập khẩu bắp hạt, khô đậu tương từ Nam Mỹ & Mỹ', target: 'sectorRankingChart' },
+            { img: 'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=800&q=80', tag: 'Bông xơ & Gỗ nguyên liệu', caption: 'Nguồn cung bông, gỗ tròn & xẻ cho chế biến xuất khẩu', target: 'knowledge-1' },
+            { img: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80', tag: 'Kiểm dịch Nhập khẩu', caption: 'Khai báo kiểm dịch thực vật & thông quan tại cảng đến', target: 'knowledge-0' }
+          ],
+          rankingTitle: 'BXH Top Nhóm Nông sản Nhập khẩu & Nguồn cung Chính (2024–2026)',
+          rankingBadge: 'Nhập khẩu • Tỷ USD tham chiếu 2024–2026',
+          rankingCategories: ['Đậu tương & Khô dầu', 'Bắp / Ngô hạt', 'Bông các loại', 'Gỗ & Sản phẩm gỗ', 'Lúa mì & Nguyên liệu'],
+          rankingSeries: [
+            { name: 'Năm 2024 (Tỷ USD)', data: [3.1, 2.8, 2.7, 2.5, 1.9] },
+            { name: 'Năm 2025 (Tỷ USD)', data: [3.3, 3.0, 2.9, 2.8, 2.1] },
+            { name: '2026 (11T Ước tính)', data: [3.6, 3.2, 3.1, 3.1, 2.3] }
+          ],
+          topMarkets: [
+            { rank: 'TOP 1', market: 'Brazil & Argentina', share: '26.4%', note: 'Bắp hạt, khô đậu tương, nguyên liệu thức ăn chăn nuôi' },
+            { rank: 'TOP 2', market: 'Hoa Kỳ (USA)', share: '21.8%', note: 'Bông xơ, khô dầu, đậu tương, lúa mì & phụ phẩm' },
+            { rank: 'TOP 3', market: 'ASEAN (Indo / Thái / Lào)', share: '17.5%', note: 'Gỗ nguyên liệu, nguyên liệu thực phẩm & nông sản' },
+            { rank: 'TOP 4', market: 'Úc & Châu Âu', share: '12.1%', note: 'Lúa mì, hạt giống, chế phẩm nông nghiệp đặc thù' }
+          ],
+          knowledgeCards: [
+            {
+              id: 'knowledge-0',
+              badge: 'NHẬP KHẨU • KIỂM DỊCH THỰC VẬT',
+              title: 'Đăng ký Kiểm dịch Thực vật Nhập khẩu & Lấy Mẫu Giám định',
+              points: [
+                'Nộp hồ sơ kiểm dịch thực vật nhập khẩu trước khi hàng về cảng để đẩy nhanh tiến độ giải phóng hàng.',
+                'Phối hợp lấy mẫu kiểm tra dịch hại tại cầu cảng hoặc kho riêng của doanh nghiệp đủ điều kiện.',
+                'Đối chiếu kỹ bản gốc Phyto từ nước xuất khẩu để tránh treo tờ khai hoặc phải xử lý tái hun trùng.'
+              ]
+            },
+            {
+              id: 'knowledge-1',
+              badge: 'NHẬP KHẨU • NGUYÊN LIỆU BÔNG & GỖ',
+              title: 'Kiểm soát Chứng từ Xuất xứ & Thuế Nhập khẩu Nguyên liệu Nông Lâm',
+              points: [
+                'Kiểm tra tính hợp lệ của C/O (Form E, Form D, Form AK, AANZFTA...) để hưởng thuế suất ưu đãi đặc biệt.',
+                'Lưu ý quy định về gỗ nhập khẩu hợp pháp (VNTLAS / tính hợp pháp của gỗ) khi đưa vào sản xuất.',
+                'Tối ưu chi phí trucking nội địa từ cảng Cái Mép / Cát Lái / Hải Phòng về nhà máy chế biến.'
+              ]
+            },
+            {
+              id: 'knowledge-2',
+              badge: 'NHẬP KHẨU • QUẢN LÝ DEM/DET',
+              title: 'Đàm phán Free DEM/DET & Rút Ruột Nhanh Tránh Lưu Container',
+              points: [
+                'Xin thêm ngày miễn lưu vỏ container và lưu bãi tại cảng đến đối với các tuyến xa (Nam Mỹ, Mỹ, EU).',
+                'Chủ động thanh toán cước/DO sớm ngay khi có thông báo hàng đến (Arrival Notice) để rút hàng kịp thời.',
+                'Phối hợp chặt chẽ lịch tàu feeder/mẹ tránh phát sinh phí lưu kho bãi cảng.'
+              ]
+            }
+          ],
+          chartPrimary: {
+            title: 'Kim ngạch Nhập khẩu (Tỷ USD) & Tăng trưởng YoY Nhóm Nguyên liệu Nông sản',
+            caption: 'Chú thích: Giá trị nhập khẩu nguyên liệu nông lâm phục vụ sản xuất trong nước (Tỷ USD).',
+            categories: ['Đậu tương & Khô dầu', 'Bắp hạt', 'Bông xơ', 'Gỗ nguyên liệu', 'Lúa mì'],
+            series: [
+              { name: 'Kim ngạch NK (Tỷ USD)', type: 'column', data: [3.6, 3.2, 3.1, 3.1, 2.3] },
+              { name: 'Tăng trưởng YoY (%)', type: 'line', data: [9.1, 6.7, 6.9, 10.7, 9.5] }
+            ],
+            yLeftTitle: 'Kim ngạch (Tỷ USD)',
+            yRightTitle: 'Tăng trưởng (%)'
+          },
+          chartSecondary: {
+            title: 'Tỷ trọng phương thức vận chuyển hàng Nhập khẩu Nông sản (%)',
+            caption: 'Chú thích: Tỷ trọng container FCL và tàu rời/chuyến theo đặc thù khối lượng nhập khẩu.',
+            categories: ['Bắp & Khô dầu', 'Bông kiện', 'Gỗ tròn / Xẻ', 'Lúa mì & Ngũ cốc'],
+            series: [
+              { name: 'Container FCL (%)', type: 'column', data: [22, 95, 68, 18] },
+              { name: 'Tàu Rời / Chuyến (%)', type: 'column', data: [78, 5, 32, 82] }
+            ],
+            yLeftTitle: 'Tỷ trọng (%)',
+            yRightTitle: ''
+          },
+          bottomMetrics: [
+            { title: 'Thủ tục trọng tâm', value: 'Kiểm dịch NK & C/O', note: 'Đối chiếu hồ sơ trước khi tàu cập cảng' },
+            { title: 'Kiểm soát chi phí cảng', value: 'Free DEM/DET 14 ngày', note: 'Hạn chế tối đa phí phạt lưu container' },
+            { title: 'Kết nối vận tải', value: 'Cảng ➔ Nhà máy TACN/KCN', note: 'Điều phối xe cont & moóc linh hoạt' }
+          ],
+          expertAdvice: {
+            impact: 'Biến động lịch tàu tuyến xa và thời gian kiểm dịch thực vật có thể làm tăng chi phí DEM/DET nếu hồ sơ chứng từ chậm trễ.',
+            action: 'Chuẩn bị bộ chứng từ sớm ngay khi nhận dự thảo B/L và xin ưu đãi Free DEM/DET từ khâu chào giá.'
+          },
+          fallbackNews: [
+            { title: 'Nhập khẩu nguyên liệu thức ăn chăn nuôi và nông sản phục vụ sản xuất cuối năm', source: 'Báo Nông Nghiệp VN', time: '28/11/2026 • 08:20', link: 'https://nongnghiep.vn' },
+            { title: 'Tăng cường kiểm soát chất lượng và kiểm dịch thực vật đối với hàng nông sản nhập khẩu', source: 'Tổng cục Hải quan', time: '27/11/2026 • 13:45', link: 'https://www.customs.gov.vn' },
+            { title: 'Doanh nghiệp chế biến chủ động nguồn nguyên liệu đầu vào trước biến động cước biển', source: 'Báo Công Thương', time: '26/11/2026 • 16:10', link: 'https://congthuong.vn' }
+          ]
+        }
       },
 
       textile: {
-        heroImg: 'https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1600&q=85',
-        title: 'Thị trường Ngành Dệt May & Chuỗi cung ứng Nguyên phụ liệu Nhập khẩu',
-        subtitle: 'Cập nhật kim ngạch xuất khẩu hàng may mặc sang Mỹ/EU, lưu lượng nhập khẩu vải sợi từ Trung Quốc/Hàn Quốc và quy định khai báo hải quan ISF, quy tắc xuất xứ C/O.',
-        heroButtons: [
-          { label: 'Nghiệp vụ nhập Vải & C/O Form E', icon: 'layers', target: 'knowledge-0', primary: true },
-          { label: 'Quy định khai ISF & Xuất Mỹ/EU', icon: 'shield-alert', target: 'knowledge-2', primary: false }
-        ],
-        kpis: [
-          { label: 'Xuất khẩu Dệt may 11T', val: '39.8 Tỷ USD', delta: '+11.2% YoY', up: true },
-          { label: 'Nhập khẩu Vải & Nguyên liệu', val: '24.6 Tỷ USD', delta: '62% từ Trung Quốc', up: true },
-          { label: 'Tuyến vận tải trọng điểm', val: 'CN ➔ VN ➔ US', delta: 'FCL 40\'HQ & LCL', up: true }
-        ],
-        gallery: [
-          { img: 'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=800&q=80', tag: 'Nguyên phụ liệu Vải sợi', caption: 'Nhập khẩu FCL/LCL từ Ninh Ba, Thượng Hải, Thâm Quyến', target: 'knowledge-0' },
-          { img: 'https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=800&q=80', tag: 'Thành phẩm May mặc', caption: 'Đóng kiện carton / treo móc GOH xuất đi Mỹ & EU', target: 'knowledge-1' },
-          { img: 'https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=800&q=80', tag: 'Khai báo ISF & C/O', caption: 'Đảm bảo đúng hạn 24h trước khi tàu rời cảng', target: 'knowledge-2' }
-        ],
-        knowledgeCards: [
-          {
-            id: 'knowledge-0',
-            badge: 'NGUYÊN PHỤ LIỆU • TRUNG QUỐC – VIỆT NAM',
-            title: 'Tối ưu Nhập khẩu Vải Cuộn & Hưởng Thuế 0% với C/O Form E',
-            points: [
-              'Kiểm tra đối chiếu tên hàng, mã HS 6 số, số lượng cuộn/mét và dấu mộc trên C/O Form E trước khi tàu cập cảng.',
-              'Lưu ý quy định hóa đơn bên thứ ba (Third-Party Invoicing) khi ký qua công ty thương mại tại Hong Kong/Singapore.',
-              'Kết hợp gom hàng lẻ LCL hàng tuần từ Quảng Châu, Ninh Ba, Thượng Hải để giảm chi phí tồn kho.'
-            ]
-          },
-          {
-            id: 'knowledge-1',
-            badge: 'THÀNH PHẨM MAY MẶC • FCL & GOH',
-            title: 'Đóng Kiện Carton & Container Treo Móc (Garment on Hanger)',
-            points: [
-              'Sử dụng container 40\'HQ khô ráo, bọc màng PE chống bụi bẩn và ẩm mốc cho toàn bộ lô hàng may mặc thời trang.',
-              'Lắp đặt hệ thống thanh treo GOH tiêu chuẩn cho các dòng vest, áo khoác cao cấp giúp giữ phom dáng.',
-              'Kiểm soát chặt chẽ Packing List chi tiết theo từng mã màu (Color) và kích cỡ (Size) phục vụ kiểm hóa nhanh.'
-            ]
-          },
-          {
-            id: 'knowledge-2',
-            badge: 'TUYẾN MỸ (USA) & CHÂU ÂU (EVFTA)',
-            title: 'Tuân thủ Khai báo ISF 10+2 & Quy tắc Xuất xứ Từ Vải Trở Đi',
-            points: [
-              'Bắt buộc truyền dữ liệu an ninh ISF (Importer Security Filing) cho Hải quan Mỹ tối thiểu 24 giờ trước khi tàu xếp hàng.',
-              'Chứng minh nguồn gốc vải dệt tại Việt Nam hoặc Hàn Quốc (cộng gộp xuất xứ) để hưởng ưu đãi thuế EVFTA.',
-              'Quản lý chặt định mức nguyên phụ liệu đối với tờ khai loại hình Gia công (E21) và Sản xuất xuất khẩu (E31).'
-            ]
-          }
-        ],
-        chartPrimary: {
-          title: 'Cán cân Xuất khẩu May mặc vs Nhập khẩu Nguyên phụ liệu theo Quý (2026)',
-          caption: 'Chú thích: So sánh kim ngạch xuất khẩu hàng may mặc thành phẩm và kim ngạch nhập khẩu vải, xơ sợi, phụ liệu (Tỷ USD). Nguồn: VITAS & Tổng cục Hải quan.',
-          categories: ['Quý 1/2026', 'Quý 2/2026', 'Quý 3/2026', 'Quý 4/2026 (Ước tính)'],
-          series: [
-            { name: 'Xuất khẩu May mặc (Tỷ USD)', type: 'column', data: [8.6, 9.7, 10.8, 10.7] },
-            { name: 'Nhập khẩu Vải sợi (Tỷ USD)', type: 'column', data: [5.4, 6.2, 6.5, 6.5] },
-            { name: 'Biên thặng dư ngành (%)', type: 'line', data: [37.2, 36.1, 39.8, 39.2] }
+        export: {
+          heroImg: 'https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1600&q=85',
+          title: 'Xuất khẩu Dệt may Việt Nam: BXH Thị trường, Sản phẩm & Khai báo ISF / C/O',
+          subtitle: 'Phân tích chiều Xuất khẩu hàng may mặc, dệt kim, đồ thể thao đi Mỹ, EU, Nhật Bản, Hàn Quốc; quy định đóng gói carton / GOH, khai ISF 10+2 và quy tắc xuất xứ ưu đãi.',
+          heroButtons: [
+            { label: 'BXH Thị trường Xuất khẩu Dệt may', icon: 'bar-chart-2', target: 'sectorRankingChart', primary: true },
+            { label: 'Khai ISF & Quy tắc Xuất xứ', icon: 'shield-alert', target: 'knowledge-2', primary: false }
           ],
-          yLeftTitle: 'Kim ngạch (Tỷ USD)',
-          yRightTitle: 'Thặng dư (%)'
-        },
-        chartSecondary: {
-          title: 'Thời gian vận chuyển (Transit Time) & Giá cước tuyến Trung Quốc – Việt Nam',
-          caption: 'Chú thích: Giá cước tham chiếu container 40\'HQ từ các cảng nguyên liệu lớn của Trung Quốc về Cát Lái / Hải Phòng (USD/FEU).',
-          categories: ['Thượng Hải', 'Ninh Ba', 'Thâm Quyến', 'Thanh Đảo', 'Hạ Môn'],
-          series: [
-            { name: 'Giá cước 40\'HQ (USD)', type: 'column', data: [680, 650, 490, 740, 530] },
-            { name: 'Transit Time (Ngày)', type: 'line', data: [5, 5, 3, 6, 4] }
+          kpis: [
+            { label: 'Xuất khẩu Dệt may 11T/26', val: '39.8 Tỷ USD', delta: '+11.2% YoY', up: true },
+            { label: 'Thị trường xuất số 1', val: 'Hoa Kỳ (~41%)', delta: 'Đơn hàng phục hồi mạnh', up: true },
+            { label: 'Hình thức đóng hàng', val: '40\'HQ & GOH', delta: 'Carton / Treo móc', up: true }
           ],
-          yLeftTitle: 'Giá cước (USD/40\')',
-          yRightTitle: 'Thời gian (Ngày)'
+          gallery: [
+            { img: 'https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=800&q=80', tag: 'Thành phẩm May mặc xuất khẩu', caption: 'Đóng kiện carton tiêu chuẩn & container treo móc GOH', target: 'knowledge-1' },
+            { img: 'https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=800&q=80', tag: 'Thị trường Mỹ, EU & Nhật', caption: 'BXH các thị trường nhập khẩu dệt may Việt Nam lớn nhất', target: 'sectorRankingChart' },
+            { img: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80', tag: 'ISF 10+2 & C/O EVFTA/CPTPP', caption: 'Khai báo an ninh trước 24h & chứng từ xuất xứ', target: 'knowledge-2' }
+          ],
+          rankingTitle: 'BXH Thị trường Xuất khẩu Dệt may Việt Nam Chủ lực (Tỷ USD)',
+          rankingBadge: 'Xuất khẩu Dệt may • Tham chiếu 2024–2026',
+          rankingCategories: ['Hoa Kỳ', 'Nhật Bản', 'Hàn Quốc', 'Liên minh EU', 'Canada / Anh'],
+          rankingSeries: [
+            { name: 'Năm 2024 (Tỷ USD)', data: [15.4, 4.2, 3.6, 4.1, 2.3] },
+            { name: 'Năm 2025 (Tỷ USD)', data: [16.5, 4.5, 3.8, 4.4, 2.6] },
+            { name: '2026 (11T Ước tính)', data: [16.3, 4.4, 3.7, 4.6, 2.5] }
+          ],
+          topMarkets: [
+            { rank: 'TOP 1', market: 'Hoa Kỳ (USA)', share: '41.0%', note: 'Áo thun, jacket, đồ thể thao, hàng dệt thoi/dệt kim' },
+            { rank: 'TOP 2', market: 'Liên minh Châu Âu (EU)', share: '11.6%', note: 'Tận dụng EVFTA, lưu ý quy tắc xuất xứ từ vải' },
+            { rank: 'TOP 3', market: 'Nhật Bản', share: '11.1%', note: 'Yêu cầu chất lượng cao, kiểm tra kim loại/đường may' },
+            { rank: 'TOP 4', market: 'Hàn Quốc & CPTPP', share: '15.6%', note: 'Áp dụng C/O Form VK / CPTPP theo từng mã HS' }
+          ],
+          knowledgeCards: [
+            {
+              id: 'knowledge-0',
+              badge: 'XUẤT KHẨU • LOẠI HÌNH HẢI QUAN',
+              title: 'Thông quan Xuất khẩu Loại hình Gia công (E21) & SXXK (E31)',
+              points: [
+                'Kiểm tra khớp mã HS, tên hàng tiếng Anh/Việt và số lượng trên Packing List với tờ khai xuất.',
+                'Đảm bảo khớp đúng định mức nguyên phụ liệu nhập khẩu phục vụ quyết toán sau này.',
+                'Chủ động đặt lịch cắt máng (Cut-off Time) và hạ bãi đúng hạn tránh rớt tàu.'
+              ]
+            },
+            {
+              id: 'knowledge-1',
+              badge: 'XUẤT KHẨU • ĐÓNG CONT & GOH',
+              title: 'Đóng Kiện Carton & Container Treo Móc (Garment on Hanger)',
+              points: [
+                'Sử dụng container 40\'HQ khô ráo, bọc màng PE chống bụi bẩn và ẩm mốc cho toàn bộ lô hàng.',
+                'Lắp đặt thanh treo GOH tiêu chuẩn cho các dòng áo khoác/vest cần giữ phom dáng.',
+                'Đánh dấu mã thùng (Carton No.), Size, Color rõ ràng phục vụ kiểm hóa và phân phối tại đích.'
+              ]
+            },
+            {
+              id: 'knowledge-2',
+              badge: 'XUẤT KHẨU • TUYẾN MỸ & EU',
+              title: 'Khai báo An ninh ISF 10+2 Đi Mỹ & Chứng từ Xuất xứ C/O',
+              points: [
+                'Truyền dữ liệu ISF 10+2 cho Hải quan Mỹ (CBP) ít nhất 24 giờ trước khi tàu rời cảng xếp hàng.',
+                'Phát hành C/O tương ứng (Form B, EUR.1, CPTPP, VK) để buyer hưởng ưu đãi thuế tại nước nhập.',
+                'Kiểm tra kỹ thông tin Consignee & Notify Party trên B/L để tránh phí sửa B/L (Amendment Fee).'
+              ]
+            }
+          ],
+          chartPrimary: {
+            title: 'Kim ngạch Xuất khẩu May mặc theo Quý & Biên độ tăng trưởng (2026)',
+            caption: 'Chú thích: Kim ngạch xuất khẩu hàng may mặc theo quý (Tỷ USD) và tốc độ tăng trưởng tương đối.',
+            categories: ['Quý 1/2026', 'Quý 2/2026', 'Quý 3/2026', 'Quý 4/2026 (Ước tính)'],
+            series: [
+              { name: 'Xuất khẩu May mặc (Tỷ USD)', type: 'column', data: [8.6, 9.7, 10.8, 10.7] },
+              { name: 'Chỉ số mùa vụ (%)', type: 'line', data: [82, 94, 108, 106] }
+            ],
+            yLeftTitle: 'Kim ngạch (Tỷ USD)',
+            yRightTitle: 'Chỉ số mùa vụ'
+          },
+          chartSecondary: {
+            title: 'Thời gian vận chuyển (Transit Time) các tuyến xuất khẩu Dệt may chính (Ngày)',
+            caption: 'Chú thích: Thời gian hành trình tham chiếu từ Cát Lái / Hải Phòng đi các cảng đích lớn.',
+            categories: ['Los Angeles', 'New York', 'Rotterdam', 'Tokyo / Osaka', 'Busan'],
+            series: [
+              { name: 'Transit Time (Ngày)', type: 'column', data: [17, 28, 27, 7, 6] }
+            ],
+            yLeftTitle: 'Số ngày hành trình',
+            yRightTitle: ''
+          },
+          bottomMetrics: [
+            { title: 'Hàng xuất đi Mỹ (USA)', value: 'Khai ISF trước 24h', note: 'Bắt buộc trước khi xếp hàng lên tàu' },
+            { title: 'Đóng hàng thành phẩm', value: '40\'HQ & GOH', note: 'Giữ sạch, khô, đúng chuẩn buyer' },
+            { title: 'Chứng từ xuất xứ', value: 'C/O EUR.1 / CPTPP / VK', note: 'Tối ưu lợi thế cạnh tranh cho khách mua' }
+          ],
+          expertAdvice: {
+            impact: 'Đơn hàng xuất khẩu tập trung theo mùa vụ lễ hội và Xuân – Hè đòi hỏi độ chính xác cao về Cut-off SI/VGM và khai ISF.',
+            action: 'Gửi SI/VGM sớm trước cut-off hãng tàu và kiểm tra kỹ thông tin buyer trước khi phát hành B/L.'
+          },
+          fallbackNews: [
+            { title: 'Ngành dệt may Việt Nam bứt tốc đơn hàng xuất khẩu sang thị trường Hoa Kỳ và Nhật Bản', source: 'Báo Đầu Tư', time: '28/11/2026 • 08:45', link: 'https://baodautu.vn' },
+            { title: 'Tận dụng ưu đãi thuế quan EVFTA và CPTPP cho hàng dệt may đáp ứng quy tắc xuất xứ từ vải', source: 'Báo Công Thương', time: '27/11/2026 • 17:05', link: 'https://congthuong.vn' },
+            { title: 'Doanh nghiệp may mặc tăng tốc xuất hàng mùa cao điểm cuối năm', source: 'VnEconomy', time: '26/11/2026 • 08:50', link: 'https://vneconomy.vn' }
+          ]
         },
-        bottomMetrics: [
-          { title: 'Nhập vải từ Trung Quốc', value: 'C/O Form E (0% thuế)', note: 'Kiểm tra kỹ tiêu chí xuất xứ & hóa đơn bên thứ 3' },
-          { title: 'Hàng xuất đi Mỹ (USA)', value: 'Khai ISF trước 24h', note: 'Tránh mức phạt $5,000/lô từ Hải quan Mỹ (CBP)' },
-          { title: 'Loại hình gia công / SXXK', value: 'Quản lý định mức NPL', note: 'Hỗ trợ thanh khoản & kiểm tra sau thông quan' }
-        ],
-        expertAdvice: {
-          impact: 'Đơn hàng may mặc dịch chuyển mạnh về Việt Nam giúp các nhà máy kín chuyền đến hết Quý 1/2027, kéo theo nhu cầu nhập khẩu vải cuộn và phụ liệu gấp từ Trung Quốc.',
-          action: 'Doanh nghiệp nhập nguyên liệu nên kiểm tra bản nháp C/O Form E trước khi phát hành chính thức và đặt lịch gom hàng LCL/FCL cố định hàng tuần để đảm bảo tiến độ chuyền may.'
-        },
-        fallbackNews: [
-          { title: 'Ngành dệt may Việt Nam bứt tốc đơn hàng xuất khẩu sang thị trường Hoa Kỳ và Nhật Bản', source: 'Báo Đầu Tư', time: '28/11/2026 • 08:45', link: 'https://baodautu.vn' },
-          { title: 'Tận dụng ưu đãi thuế quan EVFTA và CPTPP cho hàng dệt may đáp ứng quy tắc xuất xứ từ vải', source: 'Báo Công Thương', time: '27/11/2026 • 17:05', link: 'https://congthuong.vn' },
-          { title: 'Doanh nghiệp may mặc tăng tốc nhập nguyên phụ liệu chuẩn bị cho mùa sản xuất Xuân – Hè', source: 'VnEconomy', time: '26/11/2026 • 08:50', link: 'https://vneconomy.vn' }
-        ]
+        import: {
+          heroImg: 'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=1600&q=85',
+          title: 'Nhập khẩu Nguyên phụ liệu Dệt may: BXH Nguồn cung & C/O Form E',
+          subtitle: 'Phân tích chiều Nhập khẩu vải dệt thoi, vải dệt kim, xơ sợi, khóa kéo, phụ liệu từ Trung Quốc, Hàn Quốc, Đài Loan; gom hàng LCL/FCL và tối ưu thuế với C/O Form E.',
+          heroButtons: [
+            { label: 'BXH Nguồn cung Nguyên phụ liệu', icon: 'bar-chart-2', target: 'sectorRankingChart', primary: true },
+            { label: 'Nghiệp vụ C/O Form E & LCL/FCL', icon: 'layers', target: 'knowledge-0', primary: false }
+          ],
+          kpis: [
+            { label: 'Nhập khẩu Vải & Phụ liệu 11T', val: '24.6 Tỷ USD', delta: '+10.4% YoY', up: true },
+            { label: 'Nguồn cung lớn nhất', val: 'Trung Quốc (~62%)', delta: 'Ninh Ba, Thượng Hải, TQ', up: true },
+            { label: 'Hình thức vận chuyển', val: 'FCL 40\'HQ & LCL Tuần', delta: 'Cát Lái • Hải Phòng', up: true }
+          ],
+          gallery: [
+            { img: 'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=800&q=80', tag: 'Vải cuộn & Xơ sợi', caption: 'Nhập khẩu nguyên liệu dệt may từ Trung Quốc, Hàn Quốc', target: 'sectorRankingChart' },
+            { img: 'https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&q=80', tag: 'Gom hàng LCL & Cont FCL', caption: 'Lịch tàu dày đặc từ Ninh Ba, Thượng Hải, Thâm Quyến', target: 'knowledge-0' },
+            { img: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80', tag: 'Kiểm tra C/O Form E', caption: 'Đối chiếu tiêu chí xuất xứ hưởng ưu đãi thuế nhập khẩu', target: 'knowledge-1' }
+          ],
+          rankingTitle: 'BXH Nguồn cung Nhập khẩu Vải, Xơ sợi & Nguyên phụ liệu Dệt may (Tỷ USD)',
+          rankingBadge: 'Nhập khẩu Nguyên liệu • Tham chiếu 2024–2026',
+          rankingCategories: ['Trung Quốc', 'Hàn Quốc', 'Đài Loan', 'Nhật Bản', 'Khác (ASEAN/Ấn)'],
+          rankingSeries: [
+            { name: 'Năm 2024 (Tỷ USD)', data: [13.8, 2.3, 1.9, 1.1, 2.7] },
+            { name: 'Năm 2025 (Tỷ USD)', data: [14.7, 2.4, 2.0, 1.1, 2.9] },
+            { name: '2026 (11T Ước tính)', data: [15.2, 2.5, 2.1, 1.2, 3.1] }
+          ],
+          topMarkets: [
+            { rank: 'TOP 1', market: 'Trung Quốc', share: '61.8%', note: 'Vải cuộn, xơ sợi, khóa kéo, phụ liệu may (C/O Form E)' },
+            { rank: 'TOP 2', market: 'Hàn Quốc', share: '10.2%', note: 'Vải kỹ thuật, vải dệt cao cấp (C/O Form AK)' },
+            { rank: 'TOP 3', market: 'Đài Loan', share: '8.5%', note: 'Sợi tổng hợp, vải chuyên dụng' },
+            { rank: 'TOP 4', market: 'Nhật Bản & ASEAN', share: '12.4%', note: 'Nguyên phụ liệu đặc thù cho hàng xuất khẩu' }
+          ],
+          knowledgeCards: [
+            {
+              id: 'knowledge-0',
+              badge: 'NHẬP KHẨU • C/O FORM E & CHỨNG TỪ',
+              title: 'Tối ưu Nhập khẩu Vải Cuộn & Hưởng Thuế Ưu đãi với C/O Form E',
+              points: [
+                'Kiểm tra đối chiếu tên hàng, mã HS 6 số, số lượng cuộn/mét và dấu mộc trên C/O Form E trước khi tàu cập cảng.',
+                'Lưu ý quy định hóa đơn bên thứ ba (Third-Party Invoicing) khi ký qua công ty thương mại tại Hong Kong/Singapore.',
+                'Kết hợp gom hàng lẻ LCL hàng tuần từ Quảng Châu, Ninh Ba, Thượng Hải để giảm chi phí tồn kho.'
+              ]
+            },
+            {
+              id: 'knowledge-1',
+              badge: 'NHẬP KHẨU • ÁP MÃ HS & KIỂM TRA',
+              title: 'Phân loại Mã HS Vải Dệt Thoi, Dệt Kim & Phụ liệu Đúng Quy định',
+              points: [
+                'Xác định chính xác thành phần sợi, định lượng (g/m2), khổ vải và tình trạng dệt/nhuộm/tráng phủ.',
+                'Tránh áp sai mã HS dẫn đến điều chỉnh thuế hoặc kiểm tra sau thông quan.',
+                'Hỗ trợ khai báo loại hình nhập kinh doanh, nhập nguyên liệu SXXK hoặc gia công.'
+              ]
+            },
+            {
+              id: 'knowledge-2',
+              badge: 'NHẬP KHẨU • TRUCKING & KHO XƯỞNG',
+              title: 'Vận chuyển Cont & Hàng Lẻ Từ Cảng Về Xưởng May Kịp Tiến Độ',
+              points: [
+                'Lịch tàu ngắn 3–6 ngày giúp nhà máy chủ động gối đầu nguyên phụ liệu cho chuyền may.',
+                'Giao nhận nhanh tại Cát Lái, Hải Phòng và vận chuyển trực tiếp tới KCN Bình Dương, Đồng Nai, Long An, miền Bắc.',
+                'Cập nhật liên tục ETD/ETA và cảnh báo sớm khi có thay đổi lịch tàu.'
+              ]
+            }
+          ],
+          chartPrimary: {
+            title: 'Giá cước tham chiếu 40\'HQ (USD) & Transit Time tuyến Nguyên liệu Trung Quốc – VN',
+            caption: 'Chú thích: Cước biển tham chiếu 40\'HQ từ các cảng nguyên liệu lớn của Trung Quốc về Cát Lái / Hải Phòng.',
+            categories: ['Thâm Quyến', 'Hạ Môn', 'Ninh Ba', 'Thượng Hải', 'Thanh Đảo'],
+            series: [
+              { name: 'Cước 40\'HQ (USD)', type: 'column', data: [490, 530, 650, 680, 740] },
+              { name: 'Transit Time (Ngày)', type: 'line', data: [3, 4, 5, 5, 6] }
+            ],
+            yLeftTitle: 'Giá cước (USD/40\')',
+            yRightTitle: 'Ngày hành trình'
+          },
+          chartSecondary: {
+            title: 'Tỷ trọng sử dụng FCL vs LCL theo quy mô lô nguyên phụ liệu (%)',
+            caption: 'Chú thích: Lựa chọn giữa nguyên container FCL và gom hàng lẻ LCL theo số lượng CBM.',
+            categories: ['Dưới 8 CBM', '8–15 CBM', '15–25 CBM', 'Trên 25 CBM (20\'/40\')'],
+            series: [
+              { name: 'Gom hàng LCL (%)', type: 'column', data: [95, 65, 20, 5] },
+              { name: 'Nguyên cont FCL (%)', type: 'column', data: [5, 35, 80, 95] }
+            ],
+            yLeftTitle: 'Tỷ trọng (%)',
+            yRightTitle: ''
+          },
+          bottomMetrics: [
+            { title: 'Ưu đãi thuế nhập khẩu', value: 'C/O Form E / Form AK', note: 'Kiểm tra kỹ dự thảo C/O trước khi phát hành' },
+            { title: 'Thời gian vận chuyển', value: '3–6 ngày từ TQ', note: 'Phù hợp nhịp sản xuất chuyền may' },
+            { title: 'Phương thức linh hoạt', value: 'LCL Tuần & FCL', note: 'Tối ưu cho cả đơn mẫu và đơn lớn' }
+          ],
+          expertAdvice: {
+            impact: 'Vải cuộn và nguyên phụ liệu thường về theo lô lớn sát ngày lên chuyền, nên sai sót nhỏ trên C/O hoặc chậm thông quan dễ làm gián đoạn sản xuất.',
+            action: 'Luôn rà soát bản draft C/O trước khi tàu chạy và chốt booking lịch tàu cố định từ sớm.'
+          },
+          fallbackNews: [
+            { title: 'Doanh nghiệp dệt may tăng tốc nhập nguyên phụ liệu chuẩn bị cho mùa sản xuất mới', source: 'VnEconomy', time: '28/11/2026 • 09:15', link: 'https://vneconomy.vn' },
+            { title: 'Lưu ý kiểm tra C/O Form E và mã HS đối với vải, xơ sợi nhập khẩu', source: 'Báo Công Thương', time: '27/11/2026 • 16:00', link: 'https://congthuong.vn' },
+            { title: 'Tuyến vận tải nội Á duy trì tần suất cao phục vụ chuỗi cung ứng nguyên liệu', source: 'Báo Đầu Tư', time: '26/11/2026 • 10:20', link: 'https://baodautu.vn' }
+          ]
+        }
       },
 
       machinery: {
-        heroImg: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1600&q=85',
-        title: 'Thị trường Nhập khẩu Ngành Máy Móc, Thiết Bị & Giải pháp Hàng Dự Án',
-        subtitle: 'Phân tích dòng vốn FDI nhập khẩu dây chuyền sản xuất, thiết bị công nghiệp và quy trình vận chuyển từ container tiêu chuẩn đến hàng quá khổ (OOG / Break-bulk).',
-        heroButtons: [
-          { label: 'Quy định nhập Máy cũ (QĐ 18)', icon: 'clipboard-check', target: 'knowledge-0', primary: true },
-          { label: 'Giải pháp Thiết bị Quá khổ (OOG)', icon: 'maximize-2', target: 'knowledge-1', primary: false }
-        ],
-        kpis: [
-          { label: 'Nhập khẩu Máy móc 11T', val: '45.9 Tỷ USD', delta: '+21.6% YoY', up: true },
-          { label: 'Thị phần thiết bị châu Á', val: '74.5%', delta: 'TQ, Hàn Quốc, Nhật', up: true },
-          { label: 'Phương án vận tải', val: 'FCL + OOG / Project', delta: 'Cảng ➔ Chân công trình', up: true }
-        ],
-        gallery: [
-          { img: 'https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=80', tag: 'Dây chuyền Công nghiệp', caption: 'Nhập khẩu máy CNC, thiết bị tự động hóa nhà máy', target: 'knowledge-0' },
-          { img: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80', tag: 'Thiết bị Quá khổ (OOG)', caption: 'Giải pháp Flat Rack, Open Top & tàu Break-bulk', target: 'knowledge-1' },
-          { img: 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=800&q=80', tag: 'Thông quan & Miễn thuế TSCĐ', caption: 'Tư vấn mã HS và danh mục miễn thuế đầu tư', target: 'knowledge-2' }
-        ],
-        knowledgeCards: [
-          {
-            id: 'knowledge-0',
-            badge: 'DÂY CHUYỀN CÔNG NGHIỆP • PHÁP LÝ',
-            title: 'Thủ tục Nhập khẩu Máy móc Mới & Máy Đã Qua Sử Dụng (QĐ 18/2019)',
-            points: [
-              'Máy móc đã qua sử dụng phải đáp ứng điều kiện tuổi thiết bị không vượt quá 10 năm và sản xuất theo tiêu chuẩn QCVN/G7.',
-              'Chuẩn bị đầy đủ Catalogue kỹ thuật, sơ đồ nguyên lý hoạt động và chứng thư giám định tại nước xuất khẩu.',
-              'Đóng kiện gỗ hun trùng (ISPM 15) và cố định chống rung lắc bên trong container 20\'/40\'HC cho máy CNC.'
-            ]
-          },
-          {
-            id: 'knowledge-1',
-            badge: 'THIẾT BỊ QUÁ KHỔ (OOG) • H-CARGO PROJECT',
-            title: 'Vận chuyển Flat Rack, Open Top & Khảo sát Tuyến đường (Route Survey)',
-            points: [
-              'Lựa chọn container Open Top (mở nóc) hoặc Flat Rack (không vách) cho các kiện máy vượt chiều cao/chiều rộng.',
-              'Tính toán trọng tâm tải trọng, chằng buộc cáp thép (Lashing) đạt chuẩn an toàn hàng hải quốc tế.',
-              'Bố trí xe moóc lùn chuyên dụng, xin giấy phép lưu hành đặc biệt đưa thiết bị từ cảng vào thẳng KCN.'
-            ]
-          },
-          {
-            id: 'knowledge-2',
-            badge: 'TỐI ƯU THUẾ & DANH MỤC ĐẦU TƯ',
-            title: 'Đăng ký Danh mục Miễn thuế Tạo Tài sản Cố định cho Dự án FDI',
-            points: [
-              'Tư vấn phân loại mã HS đồng bộ cho dây chuyền máy móc nhập khẩu nhiều chuyến (nhập khẩu tháo rời).',
-              'Hỗ trợ doanh nghiệp đăng ký Danh mục hàng hóa miễn thuế nhập khẩu trên hệ thống VNACCS.',
-              'Phối hợp kiểm tra hiệu suất năng lượng tối thiểu đối với động cơ điện, máy biến áp, nồi hơi công nghiệp.'
-            ]
-          }
-        ],
-        chartPrimary: {
-          title: 'Kim ngạch Nhập khẩu Máy móc, Thiết bị & Phụ tùng theo Nhóm nguồn cung (2026)',
-          caption: 'Chú thích: Giá trị nhập khẩu máy móc công nghiệp (Tỷ USD) và tốc độ tăng trưởng so với năm trước (% YoY). Nguồn: Tổng cục Hải quan.',
-          categories: ['Trung Quốc', 'Hàn Quốc', 'Nhật Bản', 'Đài Loan', 'Châu Âu (EU)', 'Hoa Kỳ'],
-          series: [
-            { name: 'Kim ngạch NK (Tỷ USD)', type: 'column', data: [24.8, 6.4, 4.9, 2.7, 3.8, 1.9] },
-            { name: 'Tăng trưởng YoY (%)', type: 'line', data: [24.5, 18.2, 14.6, 19.1, 16.8, 15.4] }
+        export: {
+          heroImg: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1600&q=85',
+          title: 'Xuất khẩu Máy móc, Linh kiện & Kết cấu Cơ khí: BXH Thị trường & Giải pháp',
+          subtitle: 'Phân tích chiều Xuất khẩu máy móc, linh kiện cơ khí, thiết bị & kết cấu thép đi nước ngoài; giải pháp đóng container FCL, Open Top/Flat Rack và vận chuyển điều kiện EXW/FOB.',
+          heroButtons: [
+            { label: 'BXH Thị trường Xuất khẩu Máy móc', icon: 'bar-chart-2', target: 'sectorRankingChart', primary: true },
+            { label: 'Chằng buộc Lashing & Xuất EXW/FOB', icon: 'maximize-2', target: 'knowledge-0', primary: false }
           ],
-          yLeftTitle: 'Kim ngạch (Tỷ USD)',
-          yRightTitle: 'Tăng trưởng (%)'
-        },
-        chartSecondary: {
-          title: 'Cơ cấu phương tiện vận chuyển thiết bị & dây chuyền nhà máy (%)',
-          caption: 'Chú thích: Tỷ trọng các lô hàng máy móc sử dụng Container khô tiêu chuẩn so với thiết bị đặc thù cần Flat Rack, Open Top hoặc tàu hàng rời.',
-          categories: ['Linh kiện điện tử', 'Máy dệt / In ấn', 'Máy CNC / Đóng gói', 'Bồn bể / Kết cấu thép'],
-          series: [
-            { name: 'Cont Khô 20\'/40\' (%)', type: 'column', data: [96, 82, 74, 28] },
-            { name: 'Flat Rack / Open Top / Bulk (%)', type: 'column', data: [4, 18, 26, 72] }
+          kpis: [
+            { label: 'Xuất khẩu Máy móc & PT', val: '48.9 Tỷ USD', delta: '+13.5% YoY', up: true },
+            { label: 'Thị trường xuất trọng điểm', val: 'Mỹ, Nhật, Hàn & ASEAN', delta: 'Nhu cầu cao', up: true },
+            { label: 'Giải pháp đóng hàng', val: 'FCL / Open Top / OOG', delta: 'Lashing chuẩn quốc tế', up: true }
           ],
-          yLeftTitle: 'Tỷ trọng (%)',
-          yRightTitle: ''
+          gallery: [
+            { img: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80', tag: 'Thiết bị & Kết cấu cơ khí', caption: 'Chằng buộc lashing & đóng cont Open Top / Flat Rack', target: 'knowledge-0' },
+            { img: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80', tag: 'BXH Thị trường Xuất khẩu', caption: 'Top thị trường nhập khẩu máy móc & linh kiện từ VN', target: 'sectorRankingChart' },
+            { img: 'https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&q=80', tag: 'Nhận hàng EXW / Giao FOB', caption: 'Trucking từ xưởng, hải quan xuất & cước biển quốc tế', target: 'knowledge-1' }
+          ],
+          rankingTitle: 'BXH Thị trường Xuất khẩu Máy móc, Thiết bị & Phụ tùng Chính (Tỷ USD)',
+          rankingBadge: 'Xuất khẩu Máy móc & LK • Tham chiếu 2024–2026',
+          rankingCategories: ['Hoa Kỳ', 'Nhật Bản', 'Hàn Quốc', 'ASEAN', 'EU / Khác'],
+          rankingSeries: [
+            { name: 'Năm 2024 (Tỷ USD)', data: [14.2, 4.1, 3.8, 4.5, 16.4] },
+            { name: 'Năm 2025 (Tỷ USD)', data: [16.1, 4.5, 4.2, 5.0, 18.2] },
+            { name: '2026 (11T Ước tính)', data: [18.4, 5.0, 4.7, 5.6, 15.2] }
+          ],
+          topMarkets: [
+            { rank: 'TOP 1', market: 'Hoa Kỳ (USA)', share: '37.6%', note: 'Thiết bị cơ khí, máy móc công nghiệp, linh kiện' },
+            { rank: 'TOP 2', market: 'ASEAN', share: '11.4%', note: 'Máy móc, phụ tùng & kết cấu lắp ráp khu vực' },
+            { rank: 'TOP 3', market: 'Nhật Bản', share: '10.2%', note: 'Gia công cơ khí chính xác, linh kiện kỹ thuật' },
+            { rank: 'TOP 4', market: 'Hàn Quốc & EU', share: '19.8%', note: 'Thiết bị dự án, khung kết cấu & linh kiện' }
+          ],
+          knowledgeCards: [
+            {
+              id: 'knowledge-0',
+              badge: 'XUẤT KHẨU • LASHING & OOG',
+              title: 'Gia cố Chằng buộc (Lashing) & Đóng Container Đặc biệt (OT / FR)',
+              points: [
+                'Chèn lót gỗ chịu lực, cố định chân máy và giằng cáp thép chống xê dịch trên biển.',
+                'Sử dụng container Open Top hoặc Flat Rack cho kiện máy vượt kích thước tiêu chuẩn.',
+                'Chụp ảnh nghiệm thu từng bước chằng buộc trước khi đóng cửa container.'
+              ]
+            },
+            {
+              id: 'knowledge-1',
+              badge: 'XUẤT KHẨU • EXW / FOB / CIF',
+              title: 'Điều phối Từ Xưởng Sản xuất Ra Cảng & Thông quan Xuất khẩu',
+              points: [
+                'Nhận hàng trực tiếp tại xưởng (EXW) hoặc giao tại cảng (FOB) với lịch trình bám sát booking.',
+                'Khai báo tờ khai xuất khẩu chính xác mã HS, trị giá, trọng lượng và đóng thuế xuất (nếu có).',
+                'Hỗ trợ phát hành C/O cho lô hàng xuất khẩu theo yêu cầu của người mua.'
+              ]
+            },
+            {
+              id: 'knowledge-2',
+              badge: 'XUẤT KHẨU • CHỨNG TỪ & VGM',
+              title: 'Kiểm soát Trọng lượng VGM & Chứng từ Giao nhận Quốc tế',
+              points: [
+                'Cân xác thực khối lượng container (VGM) đúng quy định SOLAS trước giờ cắt máng.',
+                'Đối chiếu kỹ Bill of Lading, Commercial Invoice, Packing List để thanh toán L/C hoặc T/T thuận lợi.',
+                'Theo dõi hành trình tàu và thông báo kịp thời tới đối tác nhận hàng.'
+              ]
+            }
+          ],
+          chartPrimary: {
+            title: 'Kim ngạch Xuất khẩu Máy móc & Phụ tùng theo Quý (2026)',
+            caption: 'Chú thích: Diễn biến xuất khẩu nhóm máy móc, thiết bị, dụng cụ và phụ tùng (Tỷ USD).',
+            categories: ['Quý 1/2026', 'Quý 2/2026', 'Quý 3/2026', 'Quý 4/2026 (Ước tính)'],
+            series: [
+              { name: 'Xuất khẩu Máy móc & PT (Tỷ USD)', type: 'column', data: [11.2, 12.1, 12.8, 12.8] },
+              { name: 'Tăng trưởng (%)', type: 'line', data: [12.4, 13.8, 14.2, 13.9] }
+            ],
+            yLeftTitle: 'Kim ngạch (Tỷ USD)',
+            yRightTitle: 'Tăng trưởng (%)'
+          },
+          chartSecondary: {
+            title: 'Phân bổ phương thức vận chuyển hàng Máy móc & Linh kiện xuất khẩu (%)',
+            caption: 'Chú thích: Tỷ trọng đóng container tiêu chuẩn so với hàng quá khổ / thiết bị đặc thù.',
+            categories: ['Linh kiện & Phụ tùng', 'Máy móc tiêu chuẩn', 'Thiết bị quá khổ / OOG'],
+            series: [
+              { name: 'Container Tiêu chuẩn (%)', type: 'column', data: [95, 78, 22] },
+              { name: 'OOG / Flat Rack / Open Top (%)', type: 'column', data: [5, 22, 78] }
+            ],
+            yLeftTitle: 'Tỷ trọng (%)',
+            yRightTitle: ''
+          },
+          bottomMetrics: [
+            { title: 'An toàn hàng nặng', value: 'Lashing & VGM chuẩn', note: 'Chống xê dịch & đúng tải trọng tàu' },
+            { title: 'Giao nhận linh hoạt', value: 'EXW • FOB • CIF', note: 'Bám sát tiến độ xuất xưởng của nhà máy' },
+            { title: 'Hàng quá khổ (OOG)', value: '40\'FR / 40\'OT', note: 'Tư vấn phương án phù hợp kích thước kiện' }
+          ],
+          expertAdvice: {
+            impact: 'Máy móc và linh kiện có trọng lượng lớn hoặc kích thước đặc thù rất dễ phát sinh chi phí nếu chọn sai loại container hoặc chằng buộc không đạt chuẩn.',
+            action: 'Cung cấp sớm kích thước, trọng lượng từng kiện và bản vẽ/hình ảnh để lên phương án đóng hàng chính xác.'
+          },
+          fallbackNews: [
+            { title: 'Xuất khẩu máy móc, thiết bị và linh kiện duy trì đà tăng trưởng tích cực sang các thị trường lớn', source: 'Báo Đầu Tư', time: '28/11/2026 • 10:05', link: 'https://baodautu.vn' },
+            { title: 'Doanh nghiệp cơ khí và thiết bị chú trọng chuẩn hóa đóng gói và chứng từ xuất khẩu', source: 'Báo Công Thương', time: '27/11/2026 • 15:30', link: 'https://congthuong.vn' },
+            { title: 'Cập nhật lịch tàu và phương án vận chuyển hàng thiết bị, linh kiện đi quốc tế', source: 'VnEconomy', time: '26/11/2026 • 11:45', link: 'https://vneconomy.vn' }
+          ]
         },
-        bottomMetrics: [
-          { title: 'Kiểm tra chất lượng', value: 'QCVN & Máy cũ (QĐ 18)', note: 'Giám định tuổi thiết bị trước khi xếp hàng lên tàu' },
-          { title: 'Hàng quá khổ / Dự án', value: 'Flat Rack / Open Top', note: 'Hậu thuẫn chuyên sâu từ đội ngũ Project H-Cargo' },
-          { title: 'Vận tải nội địa Door-to-Door', value: 'Xe đầu kéo / Moóc lùn', note: 'Giao thẳng vào KCN Bình Dương, Đồng Nai, Long An' }
-        ],
-        expertAdvice: {
-          impact: 'Làn sóng mở rộng nhà máy FDI tại phía Nam thúc đẩy nhu cầu nhập khẩu máy móc tăng hơn 21%, đặc biệt là các lô hàng kết hợp cả container thường và kiện máy quá khổ.',
-          action: 'Doanh nghiệp cần gửi bản vẽ kích thước (Dimension Drawing) và Catalogue máy sớm để xác định chính xác loại container đặc thù (FR/OT) và kiểm tra điều kiện kiểm tra chất lượng trước khi mở L/C.'
-        },
-        fallbackNews: [
-          { title: 'Nhập khẩu máy móc, thiết bị công nghệ cao tăng mạnh theo đà mở rộng của khối doanh nghiệp FDI', source: 'Báo Chính Phủ', time: '28/11/2026 • 11:00', link: 'https://baochinhphu.vn' },
-          { title: 'Lưu ý quy định về nhập khẩu máy móc, dây chuyền công nghệ đã qua sử dụng theo Quyết định 18', source: 'Tổng cục Hải quan', time: '27/11/2026 • 14:20', link: 'https://www.customs.gov.vn' },
-          { title: 'Các khu công nghiệp tại Đồng Nai, Bình Dương đón loạt dự án mở rộng dây chuyền sản xuất mới', source: 'Báo Đầu Tư', time: '26/11/2026 • 11:10', link: 'https://baodautu.vn' }
-        ]
+        import: {
+          heroImg: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1600&q=85',
+          title: 'Nhập khẩu Máy móc & Linh kiện: BXH Nguồn cung, QĐ 18 & Hàng Dự án OOG',
+          subtitle: 'Phân tích chiều Nhập khẩu máy móc, thiết bị & linh kiện từ Trung Quốc, Hàn Quốc, Nhật Bản, EU; thủ tục máy mới/máy cũ (QĐ 18), miễn thuế TSCĐ và vận chuyển OOG vào KCN.',
+          heroButtons: [
+            { label: 'BXH Nguồn cung Máy móc & LK', icon: 'bar-chart-2', target: 'sectorRankingChart', primary: true },
+            { label: 'Thủ tục Máy cũ (QĐ 18) & OOG', icon: 'clipboard-check', target: 'knowledge-0', primary: false }
+          ],
+          kpis: [
+            { label: 'Nhập khẩu Máy móc & PT 11T', val: '45.9 Tỷ USD', delta: '+21.6% YoY', up: true },
+            { label: 'Thị phần cung ứng lớn nhất', val: 'Trung Quốc (~54%)', delta: 'Kèm Hàn, Nhật, EU', up: true },
+            { label: 'Phạm vi triển khai', val: 'Cảng ➔ KCN / Nhà máy', delta: 'FCL + OOG Project', up: true }
+          ],
+          gallery: [
+            { img: 'https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=80', tag: 'Dây chuyền & Linh kiện NK', caption: 'Nhập khẩu máy móc, thiết bị & linh kiện phục vụ sản xuất', target: 'sectorRankingChart' },
+            { img: 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=800&q=80', tag: 'QĐ 18 & Miễn thuế TSCĐ', caption: 'Thủ tục máy đã qua sử dụng & danh mục miễn thuế đầu tư', target: 'knowledge-0' },
+            { img: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80', tag: 'Vận chuyển OOG vào KCN', caption: 'Flat Rack, Open Top & xe chuyên dụng giao tận nhà máy', target: 'knowledge-1' }
+          ],
+          rankingTitle: 'BXH Nguồn cung Nhập khẩu Máy móc, Thiết bị & Linh kiện (Tỷ USD)',
+          rankingBadge: 'Nhập khẩu Máy móc & LK • Tham chiếu 2024–2026',
+          rankingCategories: ['Trung Quốc', 'Hàn Quốc', 'Nhật Bản', 'Châu Âu (EU)', 'Đài Loan / Khác'],
+          rankingSeries: [
+            { name: 'Năm 2024 (Tỷ USD)', data: [19.8, 5.4, 4.2, 3.2, 5.4] },
+            { name: 'Năm 2025 (Tỷ USD)', data: [22.1, 5.9, 4.6, 3.5, 6.1] },
+            { name: '2026 (11T Ước tính)', data: [24.8, 6.4, 4.9, 3.8, 6.0] }
+          ],
+          topMarkets: [
+            { rank: 'TOP 1', market: 'Trung Quốc', share: '54.0%', note: 'Máy công nghiệp, thiết bị dây chuyền, linh kiện điện-cơ' },
+            { rank: 'TOP 2', market: 'Hàn Quốc', share: '13.9%', note: 'Thiết bị nhà máy, linh kiện chuỗi cung ứng FDI' },
+            { rank: 'TOP 3', market: 'Nhật Bản', share: '10.7%', note: 'Máy móc chính xác, thiết bị tự động hóa & phụ tùng' },
+            { rank: 'TOP 4', market: 'Châu Âu (EU) & Đài Loan', share: '14.5%', note: 'Thiết bị công nghệ cao, dây chuyền chuyên dụng' }
+          ],
+          knowledgeCards: [
+            {
+              id: 'knowledge-0',
+              badge: 'NHẬP KHẨU • PHÁP LÝ & QĐ 18',
+              title: 'Thủ tục Nhập khẩu Máy móc Mới & Máy Đã Qua Sử Dụng (QĐ 18)',
+              points: [
+                'Máy móc đã qua sử dụng cần đáp ứng tuổi thiết bị <= 10 năm và tiêu chuẩn QCVN/G7 theo quy định.',
+                'Chuẩn bị đầy đủ Catalogue, thông số kỹ thuật và chứng thư giám định khi cần thiết.',
+                'Áp mã HS chính xác cho máy nguyên chiếc và linh kiện đi kèm.'
+              ]
+            },
+            {
+              id: 'knowledge-1',
+              badge: 'NHẬP KHẨU • OOG & GIAO KCN',
+              title: 'Vận chuyển Flat Rack, Open Top & Giao Thẳng Vào Khu Công Nghiệp',
+              points: [
+                'Xử lý các kiện máy quá khổ/quá tải bằng container Flat Rack, Open Top hoặc phương án phù hợp.',
+                'Phối hợp cẩu hạ, nâng chuyển và giao hàng trực tiếp tại Bình Dương, Đồng Nai, Long An, Hải Phòng...',
+                'Kiểm soát tiến độ thông quan và giao nhận đồng bộ với kế hoạch lắp đặt thiết bị.'
+              ]
+            },
+            {
+              id: 'knowledge-2',
+              badge: 'NHẬP KHẨU • DANH MỤC MIỄN THUẾ',
+              title: 'Hỗ trợ Hồ sơ Danh mục Miễn thuế Tạo Tài sản Cố định & C/O',
+              points: [
+                'Rà soát hồ sơ nhập khẩu tạo tài sản cố định cho dự án đầu tư mới hoặc mở rộng.',
+                'Kiểm tra tính hợp lệ của C/O (Form E, Form AK, Form AJ, EUR.1...) để tối ưu thuế nhập khẩu.',
+                'Lưu trữ hồ sơ đầy đủ phục vụ kiểm tra sau thông quan.'
+              ]
+            }
+          ],
+          chartPrimary: {
+            title: 'Kim ngạch Nhập khẩu Máy móc & Linh kiện theo Nguồn cung (Tỷ USD)',
+            caption: 'Chú thích: So sánh quy mô nhập khẩu máy móc, thiết bị & linh kiện theo từng thị trường nguồn cung.',
+            categories: ['Trung Quốc', 'Hàn Quốc', 'Nhật Bản', 'Châu Âu (EU)', 'Đài Loan', 'Hoa Kỳ'],
+            series: [
+              { name: 'Kim ngạch NK (Tỷ USD)', type: 'column', data: [24.8, 6.4, 4.9, 3.8, 2.7, 1.9] },
+              { name: 'Tăng trưởng YoY (%)', type: 'line', data: [24.5, 18.2, 14.6, 16.8, 19.1, 15.4] }
+            ],
+            yLeftTitle: 'Kim ngạch (Tỷ USD)',
+            yRightTitle: 'Tăng trưởng (%)'
+          },
+          chartSecondary: {
+            title: 'Cơ cấu phương tiện vận chuyển thiết bị & linh kiện nhập khẩu (%)',
+            caption: 'Chú thích: Tỷ trọng lô hàng đi container tiêu chuẩn so với kiện hàng đặc thù/quá khổ.',
+            categories: ['Linh kiện & Phụ tùng', 'Máy móc công nghiệp', 'Thiết bị dây chuyền', 'Bồn bể / Kết cấu'],
+            series: [
+              { name: 'Cont Tiêu chuẩn (%)', type: 'column', data: [96, 82, 74, 28] },
+              { name: 'OOG / Flat Rack / Open Top (%)', type: 'column', data: [4, 18, 26, 72] }
+            ],
+            yLeftTitle: 'Tỷ trọng (%)',
+            yRightTitle: ''
+          },
+          bottomMetrics: [
+            { title: 'Kiểm tra pháp lý', value: 'QĐ 18 & Mã HS chuẩn', note: 'Rà soát trước khi đặt hàng/mở L/C' },
+            { title: 'Hàng quá khổ / Dự án', value: 'Flat Rack / Open Top', note: 'Điều phối cảng & giao thẳng KCN' },
+            { title: 'Tối ưu thuế', value: 'C/O & Miễn thuế TSCĐ', note: 'Tư vấn hồ sơ đồng bộ ngay từ đầu' }
+          ],
+          expertAdvice: {
+            impact: 'Nhu cầu nhập khẩu máy móc và linh kiện tăng mạnh cùng các yêu cầu kỹ thuật/pháp lý khiến việc rà soát hồ sơ trước khi tàu chạy cực kỳ quan trọng.',
+            action: 'Gửi sớm thông số máy, mã HS dự kiến và địa chỉ giao hàng để được tư vấn phương án thông quan & vận chuyển tối ưu.'
+          },
+          fallbackNews: [
+            { title: 'Nhập khẩu máy móc, thiết bị công nghệ cao tăng mạnh theo đà mở rộng của khối doanh nghiệp FDI', source: 'Báo Chính Phủ', time: '28/11/2026 • 11:00', link: 'https://baochinhphu.vn' },
+            { title: 'Lưu ý quy định về nhập khẩu máy móc, dây chuyền công nghệ đã qua sử dụng theo Quyết định 18', source: 'Tổng cục Hải quan', time: '27/11/2026 • 14:20', link: 'https://www.customs.gov.vn' },
+            { title: 'Các khu công nghiệp đón loạt dự án mở rộng dây chuyền sản xuất và nhập khẩu thiết bị', source: 'Báo Đầu Tư', time: '26/11/2026 • 11:10', link: 'https://baodautu.vn' }
+          ]
+        }
       }
     };
+
+    function getActiveSectorContent(sectorKey) {
+      if (sectorKey === 'macro') return SECTOR_DATA.macro;
+      return SECTOR_DATA[sectorKey][currentTradeDir] || SECTOR_DATA[sectorKey].export;
+    }
+
+    function selectTradeDirection(dir) {
+      currentTradeDir = dir;
+      currentChartMode = 'primary';
+      updateTradeDirectionButtons();
+      updateChartToggleButtons();
+      renderMarketTab(currentSectorSub);
+    }
+
+    function updateTradeDirectionButtons() {
+      const btnExp = document.getElementById('btnTradeExport');
+      const btnImp = document.getElementById('btnTradeImport');
+      if (!btnExp || !btnImp) return;
+      if (currentTradeDir === 'export') {
+        btnExp.className = 'px-4 py-2 rounded-md text-xs font-bold bg-hcargo-red text-white shadow-xs transition';
+        btnImp.className = 'px-4 py-2 rounded-md text-xs font-bold bg-[#E5ECF4] dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-[#CBD6E2] dark:border-slate-700 hover:bg-slate-200 transition';
+      } else {
+        btnImp.className = 'px-4 py-2 rounded-md text-xs font-bold bg-hcargo-navy text-white shadow-xs transition';
+        btnExp.className = 'px-4 py-2 rounded-md text-xs font-bold bg-[#E5ECF4] dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-[#CBD6E2] dark:border-slate-700 hover:bg-slate-200 transition';
+      }
+    }
 
     // 2. DEFAULT POLICIES REGISTRY
     const DEFAULT_POLICIES = [
@@ -1555,8 +2042,38 @@
       }
     };
 
-    // 4. H-CARGO REAL-WORLD CASE STUDIES (PRIORITIZED BY TARGET SECTORS)
+    // 4. H-CARGO REAL-WORLD CASE STUDIES (PRIORITIZED BY TARGET SECTORS: AGRI & TEXTILE FIRST)
     const HCARGO_CASE_STUDIES = [
+      {
+        id: 'cs-agri-1',
+        sector: 'agri',
+        sectorLabel: 'Nông sản Xuất khẩu',
+        badgeColor: 'bg-emerald-700 text-white',
+        title: 'Chuỗi bảo quản & xuất khẩu Cà phê, Hạt điều chuẩn Food-Grade đi Mỹ & Châu Âu',
+        route: 'Cát Lái / Cái Mép ➔ Los Angeles / Rotterdam',
+        pol: 'Cát Lái / Cái Mép',
+        pod: 'Los Angeles / Rotterdam',
+        commodity: 'Cà phê nhân & Hạt điều xuất khẩu (20\'DC Food-Grade)',
+        volumeMethod: 'Cont 20\'DC / 40\'HC (FCL)',
+        volumeBadge: '20\'DC Food-Grade',
+        img: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=800&q=80',
+        scope: 'Tuyển chọn vỏ container khô sạch nguyên bản không mùi, lót giấy Kraft chống "đổ mồ hôi" đường biển, treo túi hút ẩm, hoàn tất Phyto, hun trùng & C/O.'
+      },
+      {
+        id: 'cs-textile-1',
+        sector: 'textile',
+        sectorLabel: 'Dệt may & Vải sợi',
+        badgeColor: 'bg-sky-700 text-white',
+        title: 'Chuỗi cung ứng vải cuộn nhập khẩu (C/O Form E) & thành phẩm may mặc đi Mỹ (ISF)',
+        route: 'Ninh Ba / Thượng Hải ➔ Cát Lái ➔ USWC',
+        pol: 'Ninh Ba / Thượng Hải',
+        pod: 'Cát Lái / Los Angeles',
+        commodity: 'Nguyên phụ liệu vải cuộn & Thành phẩm may mặc',
+        volumeMethod: 'Cont 20\'DC / 40\'HC (FCL)',
+        volumeBadge: 'FCL 40\'HQ & LCL Tuần',
+        img: 'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=800&q=80',
+        scope: 'Gom hàng lẻ LCL hàng tuần kịp chuyền may, kiểm tra đối chiếu C/O Form E hưởng thuế 0%, đóng container treo móc GOH và truyền an ninh ISF 10+2 trước 24h.'
+      },
       {
         id: 'cs-machinery-1',
         sector: 'machinery',
@@ -1601,36 +2118,6 @@
         volumeBadge: '20x40\'HC + 37x40\'OT',
         img: 'https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=80',
         scope: 'Nhận hàng điều kiện EXW tận xưởng người bán, điều phối reach stacker đóng hàng Open Top, gia cố lashing đồng bộ gần 60 container, thông quan xuất & cước biển.'
-      },
-      {
-        id: 'cs-agri-1',
-        sector: 'agri',
-        sectorLabel: 'Nông sản Xuất khẩu',
-        badgeColor: 'bg-emerald-700 text-white',
-        title: 'Chuỗi bảo quản & xuất khẩu Cà phê, Hạt điều chuẩn Food-Grade đi Mỹ & Châu Âu',
-        route: 'Cát Lái / Cái Mép ➔ Los Angeles / Rotterdam',
-        pol: 'Cát Lái / Cái Mép',
-        pod: 'Los Angeles / Rotterdam',
-        commodity: 'Cà phê nhân & Hạt điều xuất khẩu (20\'DC Food-Grade)',
-        volumeMethod: 'Cont 20\'DC / 40\'HC (FCL)',
-        volumeBadge: '20\'DC Food-Grade',
-        img: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=800&q=80',
-        scope: 'Tuyển chọn vỏ container khô sạch nguyên bản không mùi, lót giấy Kraft chống "đổ mồ hôi" đường biển, treo túi hút ẩm, hoàn tất Phyto, hun trùng & C/O.'
-      },
-      {
-        id: 'cs-textile-1',
-        sector: 'textile',
-        sectorLabel: 'Dệt may & Vải sợi',
-        badgeColor: 'bg-sky-700 text-white',
-        title: 'Chuỗi cung ứng vải cuộn nhập khẩu (C/O Form E) & thành phẩm may mặc đi Mỹ (ISF)',
-        route: 'Ninh Ba / Thượng Hải ➔ Cát Lái ➔ USWC',
-        pol: 'Ninh Ba / Thượng Hải',
-        pod: 'Cát Lái / Los Angeles',
-        commodity: 'Nguyên phụ liệu vải cuộn & Thành phẩm may mặc',
-        volumeMethod: 'Cont 20\'DC / 40\'HC (FCL)',
-        volumeBadge: 'FCL 40\'HQ & LCL Tuần',
-        img: 'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=800&q=80',
-        scope: 'Gom hàng lẻ LCL hàng tuần kịp chuyền may, kiểm tra đối chiếu C/O Form E hưởng thuế 0%, đóng container treo móc GOH và truyền an ninh ISF 10+2 trước 24h.'
       },
       {
         id: 'cs-project-1',
@@ -1733,6 +2220,7 @@
         contactView.classList.remove('hidden');
       }
 
+      if (currentLang === 'en') applyFullPageTranslation('en');
       window.scrollTo({ top: 0, behavior: 'smooth' });
       if (window.lucide) lucide.createIcons();
     }
@@ -1740,11 +2228,12 @@
     function selectSectorSub(subKey) {
       currentSectorSub = subKey;
       currentChartMode = 'primary';
+      updateTradeDirectionButtons();
       document.querySelectorAll('.sector-sub-btn').forEach(btn => {
         if (btn.dataset.sub === subKey) {
-          btn.className = 'sector-sub-btn px-4 py-1.5 rounded-md text-xs font-bold bg-hcargo-navy text-white transition';
+          btn.className = 'sector-sub-btn w-full px-4 py-2.5 rounded-md text-xs font-bold bg-hcargo-navy text-white shadow-xs transition text-center';
         } else {
-          btn.className = 'sector-sub-btn px-4 py-1.5 rounded-md text-xs font-bold bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 transition';
+          btn.className = 'sector-sub-btn w-full px-4 py-2.5 rounded-md text-xs font-bold bg-[#E5ECF4] dark:bg-navy-800 text-slate-800 dark:text-slate-200 border border-[#CBD6E2] dark:border-slate-700 hover:bg-slate-200 transition text-center';
         }
       });
       updateChartToggleButtons();
@@ -1760,11 +2249,73 @@
       }
     }
 
+    function renderSectorRankingChart(sectorObj) {
+      const el = document.querySelector('#sectorRankingChart');
+      if (!el || !sectorObj.rankingSeries) return;
+      const isDark = document.documentElement.classList.contains('dark');
+      const textColor = isDark ? '#CBD5E1' : '#334155';
+      const gridColor = isDark ? '#1E293B' : '#CBD6E2';
+
+      document.getElementById('sectorRankingTitle').textContent = sectorObj.rankingTitle || 'BXH Top Mặt hàng & Thị trường';
+      document.getElementById('sectorRankingBadge').textContent = sectorObj.rankingBadge || 'Đơn vị: Tỷ USD';
+
+      const options = {
+        chart: {
+          height: 290,
+          type: 'bar',
+          fontFamily: 'Inter, system-ui, sans-serif',
+          toolbar: { show: false }
+        },
+        colors: ['#94a3b8', '#042841', '#da2128'],
+        plotOptions: {
+          bar: { horizontal: false, columnWidth: '55%', borderRadius: 2 }
+        },
+        dataLabels: { enabled: false },
+        series: sectorObj.rankingSeries,
+        xaxis: {
+          categories: sectorObj.rankingCategories || [],
+          labels: { style: { fontFamily: 'Inter, sans-serif', fontWeight: 600, colors: textColor } }
+        },
+        yaxis: {
+          title: { text: 'Tỷ USD', style: { fontFamily: 'Inter, sans-serif', fontWeight: 600, color: textColor } },
+          labels: { style: { fontFamily: 'Inter, sans-serif', colors: textColor } }
+        },
+        grid: { borderColor: gridColor, strokeDashArray: 4 },
+        legend: { position: 'top', horizontalAlign: 'left', fontFamily: 'Inter, sans-serif', fontWeight: 600, labels: { colors: textColor } },
+        tooltip: { theme: isDark ? 'dark' : 'light' }
+      };
+
+      if (sectorRankingChartInstance) sectorRankingChartInstance.destroy();
+      sectorRankingChartInstance = new ApexCharts(el, options);
+      sectorRankingChartInstance.render();
+
+      const marketsEl = document.getElementById('sectorTopMarketsList');
+      if (marketsEl && Array.isArray(sectorObj.topMarkets)) {
+        marketsEl.innerHTML = `
+          <div class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400">
+            BXH Thị trường ${currentTradeDir === 'export' ? 'Xuất khẩu' : 'Nhập khẩu'} Trọng điểm
+          </div>
+          ${sectorObj.topMarkets.map(m => `
+            <div class="rounded-md bg-[#EDF2F7] dark:bg-navy-800/70 border border-[#CBD6E2] dark:border-slate-700 p-3 flex items-start justify-between gap-3">
+              <div class="space-y-0.5">
+                <div class="flex items-center gap-2">
+                  <span class="px-1.5 py-0.5 rounded-xs bg-hcargo-navy text-white font-mono-num text-[10px] font-bold">${m.rank}</span>
+                  <span class="font-heading text-sm font-bold text-slate-900 dark:text-white">${m.market}</span>
+                </div>
+                <p class="text-xs text-slate-600 dark:text-slate-300 leading-snug">${m.note}</p>
+              </div>
+              <span class="font-mono-num text-xs font-bold text-hcargo-red shrink-0">${m.share}</span>
+            </div>
+          `).join('')}
+        `;
+      }
+    }
+
     // =========================================================================
     // RENDER MARKET TABS (MACRO, AGRI, TEXTILE, MACHINERY)
     // =========================================================================
     function renderMarketTab(sectorKey) {
-      const data = SECTOR_DATA[sectorKey];
+      const data = getActiveSectorContent(sectorKey);
 
       const heroImg = document.getElementById('heroBgImg');
       heroImg.style.display = 'block';
@@ -1792,7 +2343,7 @@
       `).join('');
 
       document.getElementById('visualGalleryStrip').innerHTML = data.gallery.map(item => `
-        <div onclick="scrollToSection('${item.target}')" class="cursor-pointer group relative h-36 sm:h-40 rounded-lg overflow-hidden shadow-xs border border-slate-200 dark:border-slate-800 bg-navy-900">
+        <div onclick="scrollToSection('${item.target}')" class="cursor-pointer group relative h-36 sm:h-40 rounded-lg overflow-hidden shadow-md border border-[#CBD6E2] dark:border-slate-800 bg-navy-900">
           <img src="${item.img}" onerror="this.style.display='none'" alt="${item.tag}" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-500" />
           <div class="absolute inset-0 bg-gradient-to-t from-[#021526]/95 via-[#021526]/40 to-transparent"></div>
           <div class="absolute top-3 right-3 px-2.5 py-1 rounded-xs bg-white/15 backdrop-blur-xs flex items-center gap-1 text-[10px] font-semibold text-white group-hover:bg-hcargo-red transition">
@@ -1809,7 +2360,7 @@
       renderMainChart(data);
 
       document.getElementById('bottomMetricsGrid').innerHTML = data.bottomMetrics.map(m => `
-        <div class="rounded-md bg-slate-50 dark:bg-navy-800/60 border border-slate-200 dark:border-slate-700 p-3.5">
+        <div class="rounded-md bg-[#EDF2F7] dark:bg-navy-800/60 border border-[#CBD6E2] dark:border-slate-700 p-3.5">
           <p class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">${m.title}</p>
           <p class="font-heading text-sm font-bold text-slate-900 dark:text-white mt-0.5">${m.value}</p>
           <p class="text-[11px] text-slate-600 dark:text-slate-300 mt-1 leading-snug">${m.note}</p>
@@ -1821,7 +2372,7 @@
         : data.fallbackNews;
 
       document.getElementById('newsCardsOnly').innerHTML = liveItems.slice(0, 3).map(item => `
-        <article class="rounded-md border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-navy-800/50 p-3.5 space-y-1.5 hover:border-hcargo-navy transition">
+        <article class="rounded-md border border-[#CBD6E2] dark:border-slate-800 bg-[#EDF2F7]/85 dark:bg-navy-800/50 p-3.5 space-y-1.5 hover:border-hcargo-navy transition">
           <div class="flex items-center justify-between gap-2 text-[11px] font-mono-num text-slate-500 dark:text-slate-400">
             <span class="inline-flex items-center gap-1.5 font-semibold text-hcargo-navy dark:text-sky-400">
               <span class="w-1.5 h-1.5 rounded-xs bg-hcargo-red"></span>
@@ -1844,7 +2395,7 @@
       `).join('');
 
       document.getElementById('expertAdvisoryContainer').innerHTML = `
-        <div class="rounded-md bg-slate-100/90 dark:bg-navy-800/80 border-l-4 border-hcargo-red p-4 space-y-2">
+        <div class="rounded-md bg-[#E5ECF4] dark:bg-navy-800/80 border border-[#CBD6E2] dark:border-slate-700 border-l-4 border-l-hcargo-red p-4 space-y-2">
           <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-hcargo-navy dark:text-sky-300">
             <span>Nhận định Vận hành • Ryan Nguyen</span>
           </div>
@@ -1868,9 +2419,14 @@
       } else {
         macroDeep.classList.add('hidden');
         sectorKnowledge.classList.remove('hidden');
+        renderSectorRankingChart(data);
+
+        const dirLabel = currentTradeDir === 'export' ? 'Chiều Xuất khẩu' : 'Chiều Nhập khẩu';
+        document.getElementById('sectorKnowledgeHeading').textContent = `Cẩm nang Nghiệp vụ & Chứng từ (${dirLabel})`;
+
         document.getElementById('sectorKnowledgeCards').innerHTML = data.knowledgeCards.map(card => `
-          <div id="${card.id}" class="bg-white dark:bg-navy-900 rounded-lg border border-slate-200 dark:border-slate-800 p-5 shadow-xs space-y-3 transition-all">
-            <span class="inline-block px-2.5 py-0.5 rounded-xs bg-slate-100 dark:bg-navy-800 text-hcargo-navy dark:text-sky-300 text-[10px] font-bold uppercase tracking-wider border border-slate-200 dark:border-slate-700">
+          <div id="${card.id}" class="enterprise-card rounded-lg border p-5 space-y-3 transition-all">
+            <span class="inline-block px-2.5 py-0.5 rounded-xs bg-[#E5ECF4] dark:bg-navy-800 text-hcargo-navy dark:text-sky-300 text-[10px] font-bold uppercase tracking-wider border border-[#CBD6E2] dark:border-slate-700">
               ${card.badge}
             </span>
             <h3 class="font-heading text-base font-bold text-slate-900 dark:text-white leading-snug">${card.title}</h3>
@@ -1890,6 +2446,7 @@
         document.getElementById('sectorCaseStudyCards').innerHTML = matchedCases.map(cs => renderSingleCaseStudyCard(cs, true)).join('');
       }
 
+      if (currentLang === 'en') applyFullPageTranslation('en');
       if (window.lucide) lucide.createIcons();
     }
 
@@ -1897,7 +2454,8 @@
       currentChartMode = mode;
       updateChartToggleButtons();
       const activeKey = currentTab === 'sectors' ? currentSectorSub : 'macro';
-      renderMainChart(SECTOR_DATA[activeKey]);
+      renderMainChart(getActiveSectorContent(activeKey));
+      if (currentLang === 'en') applyFullPageTranslation('en');
     }
 
     function updateChartToggleButtons() {
@@ -1919,23 +2477,23 @@
 
       const isDark = document.documentElement.classList.contains('dark');
       const textColor = isDark ? '#CBD5E1' : '#334155';
-      const gridColor = isDark ? '#1E293B' : '#E2E8F0';
+      const gridColor = isDark ? '#1E293B' : '#CBD6E2';
 
       const hasDualAxis = cfg.yRightTitle && cfg.series.length > 1;
       const yaxisConfig = hasDualAxis ? [
         {
-          title: { text: cfg.yLeftTitle, style: { fontFamily: 'IBM Plex Sans, sans-serif', fontWeight: 600, color: textColor } },
-          labels: { style: { fontFamily: 'IBM Plex Mono, monospace', colors: textColor } }
+          title: { text: cfg.yLeftTitle, style: { fontFamily: 'Inter, sans-serif', fontWeight: 600, color: textColor } },
+          labels: { style: { fontFamily: 'Inter, sans-serif', colors: textColor } }
         },
         {
           opposite: true,
-          title: { text: cfg.yRightTitle, style: { fontFamily: 'IBM Plex Sans, sans-serif', fontWeight: 600, color: '#da2128' } },
-          labels: { style: { fontFamily: 'IBM Plex Mono, monospace', colors: '#da2128' } }
+          title: { text: cfg.yRightTitle, style: { fontFamily: 'Inter, sans-serif', fontWeight: 600, color: '#da2128' } },
+          labels: { style: { fontFamily: 'Inter, sans-serif', colors: '#da2128' } }
         }
       ] : [
         {
-          title: { text: cfg.yLeftTitle, style: { fontFamily: 'IBM Plex Sans, sans-serif', fontWeight: 600, color: textColor } },
-          labels: { style: { fontFamily: 'IBM Plex Mono, monospace', colors: textColor } }
+          title: { text: cfg.yLeftTitle, style: { fontFamily: 'Inter, sans-serif', fontWeight: 600, color: textColor } },
+          labels: { style: { fontFamily: 'Inter, sans-serif', colors: textColor } }
         }
       ];
 
@@ -1943,7 +2501,7 @@
         chart: {
           height: 340,
           type: 'line',
-          fontFamily: 'IBM Plex Sans, system-ui, sans-serif',
+          fontFamily: 'Inter, system-ui, sans-serif',
           toolbar: { show: false },
           animations: { enabled: true, easing: 'easeinout', speed: 550 }
         },
@@ -1954,13 +2512,13 @@
         series: cfg.series,
         xaxis: {
           categories: cfg.categories,
-          labels: { style: { fontFamily: 'IBM Plex Sans, sans-serif', fontWeight: 600, colors: textColor } },
+          labels: { style: { fontFamily: 'Inter, sans-serif', fontWeight: 600, colors: textColor } },
           axisBorder: { color: gridColor },
           axisTicks: { color: gridColor }
         },
         yaxis: yaxisConfig,
         grid: { borderColor: gridColor, strokeDashArray: 4 },
-        legend: { position: 'top', horizontalAlign: 'left', fontFamily: 'IBM Plex Sans, sans-serif', fontWeight: 600, labels: { colors: textColor } },
+        legend: { position: 'top', horizontalAlign: 'left', fontFamily: 'Inter, sans-serif', fontWeight: 600, labels: { colors: textColor } },
         tooltip: { shared: true, intersect: false, theme: isDark ? 'dark' : 'light' },
         dataLabels: { enabled: false }
       };
@@ -1973,13 +2531,13 @@
     function renderTopCommoditiesChart() {
       const isDark = document.documentElement.classList.contains('dark');
       const textColor = isDark ? '#CBD5E1' : '#334155';
-      const gridColor = isDark ? '#1E293B' : '#E2E8F0';
+      const gridColor = isDark ? '#1E293B' : '#CBD6E2';
 
       const options = {
         chart: {
           height: 320,
           type: 'bar',
-          fontFamily: 'IBM Plex Sans, system-ui, sans-serif',
+          fontFamily: 'Inter, system-ui, sans-serif',
           toolbar: { show: false }
         },
         colors: ['#042841', '#da2128'],
@@ -1993,14 +2551,14 @@
         ],
         xaxis: {
           categories: ['Máy tính & Linh kiện', 'Điện thoại & LK', 'Máy móc & Thiết bị', 'Dệt may & Vải sợi', 'Da giày & Túi xách', 'Nông – Lâm – Thủy sản'],
-          labels: { style: { fontFamily: 'IBM Plex Sans, sans-serif', fontWeight: 600, colors: textColor } }
+          labels: { style: { fontFamily: 'Inter, sans-serif', fontWeight: 600, colors: textColor } }
         },
         yaxis: {
-          title: { text: 'Kim ngạch (Tỷ USD)', style: { fontFamily: 'IBM Plex Sans, sans-serif', fontWeight: 600, color: textColor } },
-          labels: { style: { fontFamily: 'IBM Plex Mono, monospace', colors: textColor } }
+          title: { text: 'Kim ngạch (Tỷ USD)', style: { fontFamily: 'Inter, sans-serif', fontWeight: 600, color: textColor } },
+          labels: { style: { fontFamily: 'Inter, sans-serif', colors: textColor } }
         },
         grid: { borderColor: gridColor, strokeDashArray: 4 },
-        legend: { position: 'top', horizontalAlign: 'left', fontFamily: 'IBM Plex Sans, sans-serif', fontWeight: 600, labels: { colors: textColor } },
+        legend: { position: 'top', horizontalAlign: 'left', fontFamily: 'Inter, sans-serif', fontWeight: 600, labels: { colors: textColor } },
         tooltip: { theme: isDark ? 'dark' : 'light' }
       };
 
@@ -2019,7 +2577,7 @@
       }
 
       document.getElementById('policyTableBody').innerHTML = policies.map(p => `
-        <tr class="hover:bg-slate-50/80 dark:hover:bg-navy-800/40 transition">
+        <tr class="hover:bg-[#EDF2F7] dark:hover:bg-navy-800/40 transition">
           <td class="py-3.5 px-4 font-bold text-slate-900 dark:text-white whitespace-nowrap">${p.code}</td>
           <td class="py-3.5 px-4 text-xs font-semibold text-hcargo-navy dark:text-sky-400">${p.scope}</td>
           <td class="py-3.5 px-4 text-xs text-slate-600 dark:text-slate-300 leading-relaxed max-w-md">${p.summary}</td>
@@ -2039,7 +2597,7 @@
     }
 
     // =========================================================================
-    // RENDER GLOBAL SHIPPING ROUTES TAB (UPGRADED WITH ROUTE QUICK-CARD)
+    // RENDER GLOBAL SHIPPING ROUTES TAB
     // =========================================================================
     function initOrUpdateWorldMap(regionKey) {
       if (!worldMapInstance) {
@@ -2079,6 +2637,7 @@
 
       const btn = document.getElementById('rqcQuoteBtn');
       btn.onclick = () => prefillQuoteFromRoute(routeObj.pol || 'Cát Lái / Cái Mép', routeObj.pod || routeObj.portLabel, routeObj.commodity || 'Hàng xuất nhập khẩu');
+      if (currentLang === 'en') applyFullPageTranslation('en');
     }
 
     function focusRouteOnMap(regionKey, routeIndex) {
@@ -2098,7 +2657,7 @@
         if (btn.dataset.region === regionKey) {
           btn.className = 'region-btn px-3.5 py-1.5 rounded-xs text-xs font-bold bg-hcargo-navy text-white transition';
         } else {
-          btn.className = 'region-btn px-3.5 py-1.5 rounded-xs text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 transition';
+          btn.className = 'region-btn px-3.5 py-1.5 rounded-xs text-xs font-bold text-slate-700 dark:text-slate-300 hover:text-slate-900 transition';
         }
       });
 
@@ -2120,7 +2679,7 @@
 
       document.getElementById('regionRouteCountBadge').textContent = `${reg.routes.length} tuyến khai thác`;
       document.getElementById('regionRoutesDirectory').innerHTML = reg.routes.map((r, idx) => `
-        <div onclick="focusRouteOnMap('${regionKey}', ${idx})" class="cursor-pointer rounded-md bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-700 p-3 hover:border-hcargo-navy transition flex flex-col justify-between gap-2">
+        <div onclick="focusRouteOnMap('${regionKey}', ${idx})" class="cursor-pointer rounded-md bg-white dark:bg-navy-900 border border-[#CBD6E2] dark:border-slate-700 p-3 hover:border-hcargo-navy transition flex flex-col justify-between gap-2">
           <div class="flex items-start justify-between gap-2">
             <span class="font-heading text-xs font-bold text-slate-900 dark:text-white leading-snug">${r.name}</span>
             <span class="text-[10px] font-mono-num font-bold px-1.5 py-0.5 rounded-xs ${r.direct ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300' : 'bg-amber-500/15 text-amber-700 dark:text-amber-300'} shrink-0">
@@ -2169,7 +2728,7 @@
 
       document.getElementById('routeArticlesHeading').textContent = `Hướng dẫn Cước vận chuyển & Thủ tục Tuyến ${reg.name}`;
       document.getElementById('routeArticlesList').innerHTML = reg.articles.map(art => `
-        <article class="group rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-navy-800/40 overflow-hidden grid grid-cols-1 md:grid-cols-12 hover:border-hcargo-navy transition">
+        <article class="group rounded-lg border border-[#CBD6E2] dark:border-slate-800 bg-[#EDF2F7]/85 dark:bg-navy-800/40 overflow-hidden grid grid-cols-1 md:grid-cols-12 hover:border-hcargo-navy transition">
           <div class="md:col-span-4 relative h-44 md:h-auto overflow-hidden bg-navy-900">
             <img src="${art.img}" onerror="this.style.display='none'" alt="${art.title}" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500" />
             <div class="absolute inset-0 bg-gradient-to-tr from-[#021526]/90 via-[#042138]/40 to-transparent"></div>
@@ -2185,7 +2744,7 @@
               </h3>
               <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${art.excerpt}</p>
             </div>
-            <div class="pt-2 flex items-center justify-between border-t border-slate-200/70 dark:border-slate-700/70">
+            <div class="pt-2 flex items-center justify-between border-t border-slate-200/80 dark:border-slate-700/70">
               <a href="${art.url}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-bold text-hcargo-navy dark:text-sky-400 hover:underline">
                 <span>Đọc chi tiết bài viết</span>
                 <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
@@ -2198,6 +2757,7 @@
         </article>
       `).join('');
 
+      if (currentLang === 'en') applyFullPageTranslation('en');
       if (window.lucide) lucide.createIcons();
     }
 
@@ -2206,7 +2766,7 @@
     // =========================================================================
     function renderSingleCaseStudyCard(cs, compact = false) {
       return `
-        <div class="group rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-navy-800/50 overflow-hidden flex flex-col justify-between hover:border-hcargo-navy transition">
+        <div class="group rounded-lg border border-[#CBD6E2] dark:border-slate-800 bg-[#EDF2F7]/85 dark:bg-navy-800/50 overflow-hidden flex flex-col justify-between hover:border-hcargo-navy transition">
           <div>
             ${!compact ? `
               <div class="relative h-40 overflow-hidden bg-navy-950">
@@ -2228,7 +2788,7 @@
               <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">${cs.scope}</p>
             </div>
           </div>
-          <div class="px-5 py-3 bg-white dark:bg-navy-900 border-t border-slate-200/70 dark:border-slate-800 flex items-center justify-between text-xs">
+          <div class="px-5 py-3 bg-white dark:bg-navy-900 border-t border-[#CBD6E2] dark:border-slate-800 flex items-center justify-between text-xs">
             <span class="text-slate-500 dark:text-slate-400 font-medium">H-Cargo Verified Project</span>
             <button onclick="prefillQuoteFromCaseStudy('${cs.id}')" class="font-bold text-hcargo-red hover:underline">
               Nhận phương án tương tự →
@@ -2243,7 +2803,7 @@
         if (btn.dataset.csfilter === filterKey) {
           btn.className = 'cs-filter-btn px-3 py-1.5 rounded-xs text-xs font-bold bg-hcargo-navy text-white transition';
         } else {
-          btn.className = 'cs-filter-btn px-3 py-1.5 rounded-xs text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 transition';
+          btn.className = 'cs-filter-btn px-3 py-1.5 rounded-xs text-xs font-bold text-slate-700 dark:text-slate-300 hover:text-slate-900 transition';
         }
       });
 
@@ -2252,6 +2812,7 @@
         : HCARGO_CASE_STUDIES.filter(cs => cs.sector === filterKey);
 
       document.getElementById('caseStudiesGrid').innerHTML = list.map(cs => renderSingleCaseStudyCard(cs, false)).join('');
+      if (currentLang === 'en') applyFullPageTranslation('en');
       if (window.lucide) lucide.createIcons();
     }
 
@@ -2261,8 +2822,12 @@
         document.getElementById('inpPol').value = pol;
         document.getElementById('inpPod').value = pod;
         document.getElementById('inpCommodity').value = commodity;
-        document.getElementById('inpNote').value = 'Cần tư vấn lịch tàu & báo giá chi tiết tuyến này.';
-        showToast(`Đã điền sẵn tuyến ${pol} ➔ ${pod} vào Form báo giá!`);
+        document.getElementById('inpNote').value = currentLang === 'en'
+          ? 'Please advise sailing schedule & detailed freight rate for this lane.'
+          : 'Cần tư vấn lịch tàu & báo giá chi tiết tuyến này.';
+        showToast(currentLang === 'en'
+          ? `Pre-filled route ${pol} ➔ ${pod} into Quote Form!`
+          : `Đã điền sẵn tuyến ${pol} ➔ ${pod} vào Form báo giá!`);
       }, 100);
     }
 
@@ -2281,8 +2846,12 @@
             break;
           }
         }
-        document.getElementById('inpNote').value = `Tham chiếu Case Study H-Cargo: ${cs.title}`;
-        showToast('Đã điền sẵn thông số lô hàng tương tự vào Form báo giá!');
+        document.getElementById('inpNote').value = currentLang === 'en'
+          ? `Reference H-Cargo Case Study: ${cs.title}`
+          : `Tham chiếu Case Study H-Cargo: ${cs.title}`;
+        showToast(currentLang === 'en'
+          ? 'Pre-filled similar shipment parameters into Quote Form!'
+          : 'Đã điền sẵn thông số lô hàng tương tự vào Form báo giá!');
       }, 100);
     }
 
@@ -2310,22 +2879,24 @@
     }
 
     function sendShipment(channel) {
-      const pol = document.getElementById('inpPol').value.trim() || 'Chưa xác định';
-      const pod = document.getElementById('inpPod').value.trim() || 'Chưa xác định';
-      const comm = document.getElementById('inpCommodity').value.trim() || 'Hàng XNK';
+      const pol = document.getElementById('inpPol').value.trim() || (currentLang === 'en' ? 'TBD' : 'Chưa xác định');
+      const pod = document.getElementById('inpPod').value.trim() || (currentLang === 'en' ? 'TBD' : 'Chưa xác định');
+      const comm = document.getElementById('inpCommodity').value.trim() || (currentLang === 'en' ? 'General Cargo' : 'Hàng XNK');
       const vol = document.getElementById('inpVolume').value;
-      const note = document.getElementById('inpNote').value.trim() || 'Không có';
+      const note = document.getElementById('inpNote').value.trim() || (currentLang === 'en' ? 'None' : 'Không có');
 
-      const message = `Chào Ryan Nguyen (H-Cargo), tôi cần tư vấn & báo giá lô hàng:\n- Tuyến: ${pol} -> ${pod}\n- Mặt hàng: ${comm}\n- Phương thức: ${vol}\n- Ghi chú: ${note}`;
+      const message = currentLang === 'en'
+        ? `Hi Ryan Nguyen (H-Cargo), I would like to request a freight quote:\n- Route: ${pol} -> ${pod}\n- Commodity: ${comm}\n- Mode/Volume: ${vol}\n- Notes: ${note}`
+        : `Chào Ryan Nguyen (H-Cargo), tôi cần tư vấn & báo giá lô hàng:\n- Tuyến: ${pol} -> ${pod}\n- Mặt hàng: ${comm}\n- Phương thức: ${vol}\n- Ghi chú: ${note}`;
       const encoded = encodeURIComponent(message);
 
       if (channel === 'zalo') {
-        copyText(message, 'Đã sao chép nội dung báo giá! Đang mở Zalo...');
+        copyText(message, currentLang === 'en' ? 'Copied quote details! Opening Zalo...' : 'Đã sao chép nội dung báo giá! Đang mở Zalo...');
         window.open('https://zalo.me/0937925607', '_blank', 'noopener');
       } else if (channel === 'whatsapp') {
         window.open(`https://wa.me/84937925607?text=${encoded}`, '_blank', 'noopener');
       } else if (channel === 'email') {
-        const subject = encodeURIComponent(`[Yêu cầu báo giá Logistics] ${comm} (${pol} - ${pod})`);
+        const subject = encodeURIComponent(`[Logistics Freight Quote] ${comm} (${pol} - ${pod})`);
         window.location.href = `mailto:ryan.nguyen@hcargovn.com?subject=${subject}&body=${encoded}`;
       }
     }
@@ -2340,6 +2911,7 @@
         'TITLE:Sales Executive',
         'TEL;TYPE=CELL,VOICE:0937925607',
         'EMAIL;TYPE=PREF,INTERNET:ryan.nguyen@hcargovn.com',
+        'URL:https://www.hcargovn.com',
         'END:VCARD'
       ].join('\n');
       const blob = new Blob([vcard], { type: 'text/vcard' });
@@ -2349,7 +2921,7 @@
       a.download = 'Ryan_Nguyen_HCargo_Logistics.vcf';
       a.click();
       URL.revokeObjectURL(url);
-      showToast('Đã tải danh thiếp điện tử (.vcf)!');
+      showToast(currentLang === 'en' ? 'Downloaded digital business card (.vcf)!' : 'Đã tải danh thiếp điện tử (.vcf)!');
     }
 
     function toggleDarkMode() {
@@ -2363,34 +2935,220 @@
       }
     }
 
+    // =========================================================================
+    // FULL-PAGE BILINGUAL SWITCHER (VIETNAMESE <-> ENGLISH)
+    // =========================================================================
     function toggleLang() {
       currentLang = currentLang === 'vi' ? 'en' : 'vi';
       document.getElementById('langLabel').textContent = currentLang.toUpperCase();
+      document.documentElement.lang = currentLang;
+
       const dict = {
         vi: {
           ctaNav: 'Nhận báo giá',
-          tabMacro: 'XNK Việt Nam 2026',
+          tabMacro: 'Tin tức thị trường',
           tabSectors: 'Ngành hàng',
           tabRoutes: 'Tuyến vận tải',
           tabSolutions: 'Giải pháp Logistics',
           tabContact: 'Liên hệ',
           routesTitle: 'Bản đồ Tuyến Vận tải Đường biển & Cảng Trọng điểm',
-          routesSubtitle: 'Chọn khu vực thị trường và bấm vào bất kỳ cảng nào trên bản đồ để xem hãng tàu khai thác, tần suất chuyến và nhận báo giá tuyến.'
+          routesSubtitle: 'Chọn khu vực thị trường và bấm vào bất kỳ cảng nào trên bản đồ để xem hãng tàu khai thác, tần suất chuyến và nhận báo giá tuyến.',
+          contactBio: 'Chuyên trách tư vấn giải pháp vận tải biển FCL/LCL, hàng nông sản xuất khẩu, nguyên phụ liệu dệt may và thiết bị công nghiệp tuyến Mỹ, Trung Quốc, EU, Nhật Bản, Hàn Quốc & Nội Á.',
+          contactDirectLabel: 'Hotline / Zalo / WhatsApp',
+          contactEmailLabel: 'Email Công việc',
+          companyInfoLabel: 'Thông tin Công ty • H-Cargo International Logistics',
+          companyAddress: '113–115 Ung Văn Khiêm, P. Thạnh Mỹ Tây, TP. Hồ Chí Minh',
+          btnSaveVcard: 'Lưu danh bạ (.vcf)',
+          btnChatZalo: 'Chat Zalo Ngay'
         },
         en: {
           ctaNav: 'Request Quote',
-          tabMacro: 'Vietnam Trade 2026',
+          tabMacro: 'Market News',
           tabSectors: 'Industries',
           tabRoutes: 'Shipping Routes',
           tabSolutions: 'Logistics Solutions',
           tabContact: 'Contact',
           routesTitle: 'Global Maritime Shipping Routes & Major Gateway Ports',
-          routesSubtitle: 'Select a trade region and click any port on the map to inspect operating carriers, sailing frequency, and request an instant freight quote.'
+          routesSubtitle: 'Select a trade region and click any port on the map to inspect operating carriers, sailing frequency, and request an instant freight quote.',
+          contactBio: 'Dedicated to FCL/LCL ocean freight, agricultural exports, textile raw materials, and industrial machinery logistics across US, China, EU, Japan, Korea & Intra-Asia lanes.',
+          contactDirectLabel: 'Hotline / Zalo / WhatsApp',
+          contactEmailLabel: 'Business Email',
+          companyInfoLabel: 'Company Information • H-Cargo International Logistics',
+          companyAddress: '113–115 Ung Van Khiem St., Thanh My Tay Ward, Ho Chi Minh City',
+          btnSaveVcard: 'Save Contact (.vcf)',
+          btnChatZalo: 'Chat on Zalo'
         }
       };
+
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
         if (dict[currentLang][key]) el.textContent = dict[currentLang][key];
+      });
+
+      applyFullPageTranslation(currentLang);
+      showToast(currentLang === 'en' ? 'Switched website language to English' : 'Đã chuyển toàn bộ giao diện sang Tiếng Việt');
+    }
+
+    const EN_TRANSLATION_MAP = [
+      ['BẢNG ĐIỀU KHIỂN PHÂN TÍCH NGÀNH HÀNG', 'INDUSTRY INTELLIGENCE CONTROL PANEL'],
+      ['Chọn ngành & chiều Xuất / Nhập khẩu', 'Select sector & Export / Import flow'],
+      ['Báo cáo Tình báo Thương mại', 'Trade Intelligence Report'],
+      ['Cập nhật:', 'Updated:'],
+      ['Chỉ số trọng tâm', 'Key Indicators'],
+      ['Xem chi tiết', 'View Details'],
+      ['PHÂN TÍCH ĐỊNH LƯỢNG', 'QUANTITATIVE ANALYTICS'],
+      ['Xu hướng chính', 'Primary Trend'],
+      ['Cơ cấu / Cước biển', 'Structure / Freight'],
+      ['TÍN HIỆU THỊ TRƯỜNG', 'MARKET SIGNALS'],
+      ['Tin mới nhất & Lưu ý Vận hành', 'Latest News & Operational Notes'],
+      ['Đọc nguồn bài gốc', 'Read Original Source'],
+      ['Nhận định Vận hành • Ryan Nguyen', 'Operational Insight • Ryan Nguyen'],
+      ['Tác động:', 'Impact:'],
+      ['Khuyến nghị:', 'Recommendation:'],
+      ['CƠ CẤU MẶT HÀNG CHỦ LỰC 2026', '2026 KEY COMMODITY STRUCTURE'],
+      ['Top Nhóm Hàng Xuất Khẩu & Nhập Khẩu Chủ Lực Việt Nam', 'Vietnam Top Export & Import Commodity Groups'],
+      ['Đơn vị: Tỷ USD • Nguồn: Tổng cục Hải quan', 'Unit: Billion USD • Source: Vietnam Customs'],
+      ['CẬP NHẬT PHÁP LÝ HẢI QUAN (CHU KỲ 15 NGÀY)', 'CUSTOMS & REGULATORY UPDATES (15-DAY CYCLE)'],
+      ['Chính sách & Quy định Quan trọng trong Xuất Nhập Khẩu Hàng hóa', 'Key Trade & Customs Regulations in Import-Export'],
+      ['Văn bản / Nguồn', 'Document / Source'],
+      ['Phạm vi áp dụng', 'Scope of Application'],
+      ['Nội dung cốt lõi & Tác động doanh nghiệp', 'Core Provisions & Business Impact'],
+      ['Hiệu lực', 'Effective'],
+      ['Tra cứu', 'Reference'],
+      ['Chi tiết', 'Details'],
+      ['Nhóm ngành hàng:', 'Industry Sector:'],
+      ['01. Nông sản', '01. Agriculture'],
+      ['02. Dệt may', '02. Textiles & Apparel'],
+      ['03. Máy móc & Linh kiện', '03. Machinery & Components'],
+      ['Chiều giao dịch chuyên sâu:', 'Trade Flow Focus:'],
+      ['Xuất khẩu (Export)', 'Export Flow'],
+      ['Nhập khẩu (Import)', 'Import Flow'],
+      ['BẢNG XẾP HẠNG (BXH) TOP MẶT HÀNG & THỊ TRƯỜNG', 'TOP COMMODITIES & MARKETS RANKING'],
+      ['CẨM NANG NGHIỆP VỤ CHUYÊN SÂU', 'INDUSTRY OPERATIONS HANDBOOK'],
+      ['HỒ SƠ NĂNG LỰC THỰC TẾ TẠI H-CARGO', 'H-CARGO VERIFIED TRACK RECORD'],
+      ['Lô hàng Tiêu biểu Đã Triển khai trong Ngành', 'Featured Shipments Executed in This Sector'],
+      ['Xem tất cả dự án H-Cargo →', 'View All H-Cargo Projects →'],
+      ['Nhận phương án tương tự →', 'Request Similar Solution →'],
+      ['GLOBAL SEA LANES • MẠNG LƯỚI HÀNG HẢI', 'GLOBAL SEA LANES • MARITIME NETWORK'],
+      ['THÔNG SỐ TUYẾN ĐANG CHỌN', 'SELECTED ROUTE SPECIFICATIONS'],
+      ['Thời gian (Transit):', 'Transit Time:'],
+      ['Tần suất tàu:', 'Sailing Frequency:'],
+      ['Hãng tàu khai thác chính:', 'Main Operating Carriers:'],
+      ['Hỏi giá cước tuyến này', 'Inquire Freight Rate'],
+      ['Tuyến tàu mẹ trực tiếp (Direct Mother Vessel)', 'Direct Mother Vessel Route'],
+      ['Tuyến chuyển tải / Liên vận', 'Transshipment / Intermodal Route'],
+      ['Bấm vào cảng hoặc đường tuyến để xem hãng tàu & báo giá', 'Click any port or sea lane to view carriers & quote'],
+      ['Danh sách Tuyến & Lịch tàu Khu vực (Bấm để xem trên bản đồ)', 'Regional Routes & Schedules (Click to focus on map)'],
+      ['Xem & Hỏi giá →', 'View & Quote →'],
+      ['Xem thêm tại H-Cargo', 'More at H-Cargo'],
+      ['Đọc chi tiết bài viết', 'Read Full Article'],
+      ['Hỏi lịch tàu tuyến này →', 'Request Sailing Schedule →'],
+      ['Giải pháp Chuỗi cung ứng & Vận tải Quốc tế Toàn diện', 'Comprehensive Global Supply Chain & Freight Solutions'],
+      ['Thiết kế phương án vận chuyển tối ưu chi phí và thời gian cho từng đặc thù hàng hóa: từ container tiêu chuẩn FCL/LCL, hàng nông sản xuất khẩu đến thiết bị công nghiệp siêu trường siêu trọng.', 'Tailored cost- and time-efficient freight solutions for every cargo profile: from standard FCL/LCL containers and agricultural exports to oversized heavy project machinery.'],
+      ['Nhận báo giá ngay', 'Get Instant Quote'],
+      ['Tư vấn trực tiếp qua Zalo', 'Direct Consultation via Zalo'],
+      ['Vận tải Đường biển FCL / LCL', 'Ocean Freight FCL / LCL'],
+      ['Logistics Nông sản & Hàng Rời', 'Agricultural & Break-Bulk Logistics'],
+      ['Hàng Dự Án & Quá khổ (OOG)', 'Project & Out-of-Gauge (OOG) Cargo'],
+      ['Khai báo Hải quan & C/O Ưu đãi', 'Customs Brokerage & FTA C/O'],
+      ['Vận tải Hàng không (Air Freight)', 'Express Air Freight'],
+      ['Vận tải Nội địa & Kho bãi KCN', 'Inland Trucking & Industrial Zone Warehousing'],
+      ['Nhận báo giá →', 'Get Quote →'],
+      ['Tư vấn thủ tục →', 'Customs Inquiry →'],
+      ['Đặt xe ngay →', 'Book Trucking →'],
+      ['H-CARGO TRACK RECORD • DỰ ÁN THỰC CHIẾN', 'H-CARGO TRACK RECORD • REAL CASE STUDIES'],
+      ['Case Study Lô hàng Thực tế tại H-Cargo', 'Real-World Shipment Case Studies at H-Cargo'],
+      ['Tổng hợp các lô hàng tiêu biểu H-Cargo đã trực tiếp điều phối thông quan, đóng gói và vận chuyển quốc tế — ưu tiên nhóm ngành Nông sản, Dệt may và Máy móc thiết bị.', 'Curated flagship shipments directly coordinated by H-Cargo for customs clearance, lashing, and international transport — prioritizing Agriculture, Textiles, and Machinery.'],
+      ['Tất cả (6)', 'All (6)'],
+      ['Máy móc & Thiết bị', 'Machinery & Equipment'],
+      ['Nông sản', 'Agriculture'],
+      ['Dệt may', 'Textiles'],
+      ['Hàng Dự án lớn', 'Heavy Project Cargo'],
+      ['QUY TRÌNH VẬN HÀNH CHUẨN HÓA (SOP)', 'STANDARD OPERATING PROCEDURE (SOP)'],
+      ['5 Bước Triển khai Minh bạch & Chính xác', '5 Transparent & Accurate Execution Steps'],
+      ['Kiểm soát chặt chẽ từng điểm chạm chứng từ và hiện trường giúp doanh nghiệp chủ động kế hoạch sản xuất – giao nhận.', 'Strict control across every documentation and field touchpoint keeps your production and delivery schedule on track.'],
+      ['Tiếp nhận & Tư vấn', 'Inquiry & Advisory'],
+      ['Báo giá & Lịch tàu', 'Quotation & Schedule'],
+      ['Đóng hàng & Hải quan', 'Stuffing & Customs'],
+      ['Tracking Hành trình', 'Shipment Tracking'],
+      ['Giao hàng & Quyết toán', 'Delivery & Settlement'],
+      ['Gửi Thông tin Lô hàng Nhận Báo giá Nhanh', 'Submit Shipment Details for Instant Quote'],
+      ['Điền thông số cơ bản bên dưới để xuất nhanh yêu cầu báo giá gửi trực tiếp qua Zalo, WhatsApp hoặc Email của Ryan Nguyen.', 'Fill in the basic shipment parameters below to send an instant quote request directly to Ryan Nguyen via Zalo, WhatsApp, or Email.'],
+      ['Cảng đi (POL)', 'Port of Loading (POL)'],
+      ['Cảng đến (POD)', 'Port of Discharge (POD)'],
+      ['Tên hàng hóa (Commodity)', 'Commodity Description'],
+      ['Phương thức / Số lượng', 'Mode / Volume'],
+      ['Ghi chú thêm (Incoterms, ETD dự kiến, SĐT liên hệ)', 'Additional Notes (Incoterms, Target ETD, Contact Phone)'],
+      ['Chọn kênh gửi yêu cầu trực tiếp:', 'Select direct submission channel:'],
+      ['Gửi qua Zalo', 'Send via Zalo'],
+      ['Gửi qua WhatsApp', 'Send via WhatsApp'],
+      ['Gửi qua Email', 'Send via Email'],
+      ['Cổng thông tin phân tích thị trường XNK Việt Nam & Giải pháp Logistics quốc tế (FCL/LCL, Bulk, Project Cargo, Hải quan trọn gói).', 'Vietnam Trade Intelligence Portal & International Logistics Solutions (FCL/LCL, Bulk, Project Cargo, Full Customs Clearance).'],
+      ['Toàn cảnh Xuất Nhập Khẩu Việt Nam 2026 & Chuỗi cung ứng Quốc tế', 'Vietnam Import-Export Overview 2026 & Global Supply Chain'],
+      ['Tổng hợp số liệu kim ngạch từ Tổng cục Hải quan, biến động chỉ số cước container toàn cầu (WCI), cơ cấu ngành hàng chủ lực và cập nhật chính sách thông quan mới nhất.', 'Comprehensive trade turnover data from Vietnam Customs, global container freight index (WCI) trends, key sector structures, and latest customs policy updates.'],
+      ['Chính sách & Quy định', 'Policies & Regulations'],
+      ['Ngành hàng chủ lực', 'Key Commodity Groups'],
+      ['Tổng kim ngạch XNK 2026', 'Total Trade Turnover 2026'],
+      ['Cán cân thương mại', 'Trade Balance'],
+      ['Chỉ số cước WCI (40\'HQ)', 'WCI Freight Index (40\'HQ)'],
+      ['Xuất siêu ổn định', 'Stable Trade Surplus'],
+      ['tuần qua', 'past week'],
+      ['Châu Mỹ (6 tuyến)', 'Americas (6 lanes)'],
+      ['Châu Âu (5 tuyến)', 'Europe (5 lanes)'],
+      ['Trung Đông (4 tuyến)', 'Middle East (4 lanes)'],
+      ['Asia (6 tuyến)', 'Asia (6 lanes)'],
+      ['Trung Quốc (5 tuyến)', 'China (5 lanes)'],
+      ['Châu Úc (4 tuyến)', 'Oceania (4 lanes)'],
+      ['KHU VỰC ĐANG CHỌN', 'SELECTED REGION'],
+      ['Cảng cửa ngõ:', 'Gateway Ports:'],
+      ['Hàng tuần', 'Weekly'],
+      ['Hàng ngày (Daily)', 'Daily'],
+      ['ngày', 'days'],
+      ['chuyến / tuần', 'sailings / week'],
+      ['Tỷ USD', 'Billion USD'],
+      ['Mặt hàng chủ đạo:', 'Primary Commodities:']
+    ];
+
+    function translateTextContent(text, lang) {
+      let out = text;
+      for (const [viStr, enStr] of EN_TRANSLATION_MAP) {
+        if (lang === 'en') {
+          if (out.includes(viStr)) out = out.split(viStr).join(enStr);
+        } else {
+          if (out.includes(enStr)) out = out.split(enStr).join(viStr);
+        }
+      }
+      return out;
+    }
+
+    function applyFullPageTranslation(lang) {
+      const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+      let node;
+      while ((node = walker.nextNode())) {
+        const parentTag = node.parentElement ? node.parentElement.tagName : '';
+        if (parentTag === 'SCRIPT' || parentTag === 'STYLE') continue;
+        if (node.nodeValue && node.nodeValue.trim().length > 1) {
+          node.nodeValue = translateTextContent(node.nodeValue, lang);
+        }
+      }
+
+      const placeholders = {
+        vi: {
+          inpPol: 'VD: Cát Lái / Hải Phòng / Ningbo',
+          inpPod: 'VD: Los Angeles / Rotterdam / Busan',
+          inpCommodity: 'VD: Cà phê nhân / Vải cuộn / Máy CNC',
+          inpNote: 'VD: FOB Cát Lái, dự kiến đóng hàng tuần tới, SĐT...'
+        },
+        en: {
+          inpPol: 'e.g. Cat Lai / Hai Phong / Ningbo',
+          inpPod: 'e.g. Los Angeles / Rotterdam / Busan',
+          inpCommodity: 'e.g. Green Coffee / Fabric Rolls / CNC Machine',
+          inpNote: 'e.g. FOB Cat Lai, target stuffing next week, Phone...'
+        }
+      };
+      Object.entries(placeholders[lang]).forEach(([id, ph]) => {
+        const el = document.getElementById(id);
+        if (el) el.placeholder = ph;
       });
     }
 

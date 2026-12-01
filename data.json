@@ -1,22 +1,22 @@
 {
-  "updated_at": "01/12/2026 • 15:22 GMT+7",
+  "updated_at": "01/12/2026 • 21:00 GMT+7",
   "rates": {
     "usd_vnd": 25850,
     "eur_vnd": 28150,
     "cny_vnd": 3877
   },
   "policy_updated_at": "01/12/2026",
-  "policy_timestamp": 1796113348,
+  "policy_timestamp": 1796133620,
   "macro": [
     {
-      "title": "Hải quan khu vực IV: Đẩy mạnh cải cách, tạo thuận lợi cho doanh nghiệp",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMGFUQlhReUd0eC05Mjk1MFUwREd1clZDLTVfVG9kSWN6X0huclkzMWZER3d3R2ZIYXdHVEFfUjdxTFcyWE9HU2hNSFVPQzBuRzExN2lBY1A5NjQ1d0xwSWZIeGJWXzNBLWg4UTNGeVh3cjRJTW14RlZPcnEtZUlIb251Y3AtNnZrVjZtWm9Cal9saVpvZ2ZQX2xNelc5YnZIZ0dja1JURS15RnZ1VVBCN2lkamlodw?oc=5",
+      "title": "Hải quan khu vực V: Xử phạt 5 doanh nghiệp vi phạm liên quan đến hóa chất, tiền chất",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMjMzcllwYVZEY0E2TENGNTFJYURTc3Bka25kaVFWVmZwb2FYbHJ2WktCcG1Kc2dtNTFWYkhuMDBGODZTVVhoNWdxczdiSE9PemN5M0NRdTJmUXE2dU1ZSUI0UmV3RHp2aFpZZ2k4TjYydE5LSUoyMGthZW5FaGNmV1lsc0pTRm1DUC1OWnpFRHR0dkctazllM3JELTh4U2E0VTA1ajFmb2g4cTlHek80SHctbFRwTTlET0dGQ2pNRkp3b3ZKbnQwdg?oc=5",
       "source": "Thuonghieucongluan.com.vn",
       "time": "Tue, 01 Dec 2026"
     },
     {
-      "title": "Bài 1: Đồng hành cùng những “đại bàng xuất nhập khẩu”! - Tạp chí Kinh tế",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLTFfenZhUm5aS21WUVdoUmZDcy1jVlRNOTR0MU80VXlQck5zN3ZuemVHMzZQT2Q0VGtSOXJGUG1pT3FXeWlFUHZubHo3b29NTmQ2T3hLS1pCWW92SHVqTk9rbEloeDJ3OWVFY1hIcm9IaEZNQjR6cGY3MGsxV3NaVWl4ZlVEM0xxdUQ1dXMyMkdDc1JnMDQ1MXQ3c3BMVjl3ODN2NUViVXo2QQ?oc=5",
+      "title": "Xuất khẩu năm 2026 kỳ vọng vượt mốc 600 tỷ USD - Tạp chí Kinh tế",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWdZSENpVEIwd0wxc0VxZE5LZnUxSGdiaW5MY2VrZFFlNTJZUTFfZ1lRWmN6cnlxUTdXYVlkcElJak9zY1RQRDN0OTgxbTU4dGU2UkJJS0JQVm1ITU1wZlhUbGVPaGN3MVZiUFlocEhfVzlJU2RCaTBlVU1rRjRzQ1VnYjM4MWg1bUFWeUtFQVdCZXlXN0N6UHNoWElIWkRtYnFqNA?oc=5",
       "source": "Tạp chí Kinh tế - Tài chính Online",
       "time": "Tue, 01 Dec 2026"
     },
@@ -41,6 +41,12 @@
       "time": "Tue, 01 Dec 2026"
     },
     {
+      "title": "Việt Nam - Belarus thúc đẩy hợp tác nông nghiệp, mở rộng thị trường nông sản",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2dCclVBMDRZY2ZkbVdMTXNtQTc0V0wzNjlHLVAzemtua2kxVE9nMEF6MmxPV2FpXzNYckxSbkZPM2ZWSktTSG54SjRZdW9ZQnR6QXlyMVRKYjk0QTZUbDd5YkxXMzhjTC1pTEpOaG9RM2lmVGV1YnN4RC05c1JfQzZPUEY4YmprajZ3eEtaZEhSWm1HN19vamFKM0Rab2htdmhfdjRiLWlvNU5VTmd4WUkyU0YxUHBvTXFKR2RRRFFoejZ1THFB?oc=5",
+      "source": "dangcongsan.vn",
+      "time": "Tue, 01 Dec 2026"
+    },
+    {
       "title": "Giá nông sản hôm nay 1/12: Cà phê tiếp đà phục hồi, hồ tiêu đi ngang",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN245VjFkTm1hSmNrNml2Nklad0tnVkdPeFBrYmpaZjdPZDQ5azVjUnJ0Umd4SUZhc0s2Wkh5cGRuZVNMaHdtekdlNDNyM2xJOHh5LXBLY1VOVnl2MTZxdDFZd1F4UlBDR2s2YWxFSC1JTzZ0ZjJZNGxZQXI2TXFLTld2ai1jZGNlWm82SV93TmtaUExfeGtfdVdUQUZsTjBwZ3JITWl1aHBTSjctZ2NZ?oc=5",
       "source": "Tạp chí điện tử Thương Trường",
@@ -51,12 +57,6 @@
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1ZRVhFWWVOaDZPNFptMzJqZTRwX3VoN29Oem5rLUoxSjM2SlpYdUNpRHNraVo4LXZFNHlkdFdoSTI?oc=5",
       "source": "VTVgo",
       "time": "Sat, 28 Nov 2026"
-    },
-    {
-      "title": "Xuất khẩu nông sản: Rau quả bứt tốc, cà phê và gạo giảm kim ngạch",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQk5SbVJ2ejRhX1hSbk1hQTFoUnhMRE9aTDdyRnBkMS1mcmNSajZuS3ZXbnNxZXpGcS1GVDJfZ3B3cVo1Q3M3TkRvTjR1dGhCRURnd2ZhOWd4TUtxWC1xU3BGVG9xWTBFNTBfR1FaR3RicjlfLXdXbE9JMHRFSDRlWkx3WlRwa2lOeEpaeFZqVmRRSEJGd0VSMUZHWjk?oc=5",
-      "source": "Báo Công Lý",
-      "time": "Mon, 16 Nov 2026"
     }
   ],
   "textile": [
@@ -73,16 +73,16 @@
       "time": "Mon, 03 Aug 2026"
     },
     {
-      "title": "Dệt may Việt Nam: Gỡ điểm nghẽn nguyên liệu để khai thác lợi thế FTA",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMzJVRlRfTzJ3SUhuV2hvU1A5anA3NkJPMnQzdUtkOTBOYjdTeHRpU2paWmd0d1p1X0diQUJyeWtfSHdUajhKNjVUXzhiX0NfZlQ5NzNQWHRRN096dC1iNjFQaWFSME9oZDl1Z0tqT0VjTC1XdEtkWHJLZ0RKV0FVV0FWUEFrc2MzbTlrZnBDT2VOMVI0d2VDQWNhejhJU1dBVkVXeTVyd1R0dFc0N3NyWHRHeG0?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "time": "Sun, 15 Nov 2026"
-    },
-    {
       "title": "Ngành dệt may tái cấu trúc nguồn cung, bảo đảm yêu cầu xuất xứ",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2RVTVRnRW4zQjNRamh1VVJiVEtrMG5QQ0o5UGRXb0w2ZE1vazE5d2FkMTRZRTAtVWp4RmJxdkpiVENrdnc3V09VVUd3cWNMUjJGcWJidVBBSG0yUUxINVpsMlNJT09BYlJMX3phQzhmb3FjdHA4SVhVSHhtSGdwNVhuN3dVYkJrY2JKSm1WMFhLMV9yMUN0NUtfVlpzWS1yTzRzODJR?oc=5",
       "source": "Thông tấn xã Việt Nam",
       "time": "Tue, 03 Nov 2026"
+    },
+    {
+      "title": "Quy trình xuất nhập khẩu ngành dệt may – từ đặt hàng đến thông quan",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oYXluMWVqZDk4QVdhNEdKdmlib29fbDJNLU5pQ2tGUDFzN2NaT2QyOXlkY3BtYWltamU2c2NOSlNLdkpuVGZHS2plQXU5bm9Md3NKNk9zeFBuQmgxb2RCNUxHWE5qY1J5NWl1MTdEWU9oUUd5Ym1v?oc=5",
+      "source": "Innovative Hub",
+      "time": "Mon, 24 Aug 2026"
     }
   ],
   "machinery": [
@@ -91,12 +91,6 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjltRnFobWRVbXVVb29UOUMtOFRwQi1JWko1OXF4WFloYTdVWUwwRGNXU1djMFQyNU5wYnFtelZqOTNxQUxhTDg5U0ktdUgxak00MDVLYVdEMUdENGV6ZHQ2cFhiV1JTeHI2UXVldHRmRHJGYWFhaEc0OF9GcEs5UFpzcXd0TndqZXFPWTAwSEtoS2I1dHY3MzZMaUZZdw?oc=5",
       "source": "Tạp chí Công Thương",
       "time": "Wed, 18 Nov 2026"
-    },
-    {
-      "title": "Xuất siêu quay trở lại",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CZTVLdDNYT1U5YmZwYXQ2T2E3MUZkVnJ4STNKWk5qZ3RYMy1fM1lBQXZlVTk4Z1R1U0FRaEtpM0N3bXd1cHhCYjJBams0VWlZNHd5Vl9sX0hUYndUa3R5R3BhZWZzZXct?oc=5",
-      "source": "Báo Nhân Dân điện tử",
-      "time": "Fri, 09 Oct 2026"
     },
     {
       "title": "Xuất nhập khẩu của TP. Hải Phòng tiếp tục đà tăng trưởng hai con số - Tạp chí Kinh tế",
@@ -109,22 +103,28 @@
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2s3aWdzQVNXWXVjNjdIbG12TjZWNnNrblNJcFVzY256eUM3LWFXVXdzT0wtX090QVhxT0h5YU5uRHk1bTUzU3RUVVBLYWRDQ2c2UTU2TzFhWFdGMVg0aU0zZFFXcDJJNkNvOHRQUFJWSHFFXzA0T2FwX0JsTDlJZVlNdUdUNUVweERkZ0N5UTBKSXRneDgtbGUxYTlBQnRYcXk5cE01UVJNMk9qUDJRMUtfWU14UkVNaDFOREliVjlJcXo3eC1IWEtkZ3o5aHVWV010X01EVHhRTS15?oc=5",
       "source": "VOH",
       "time": "Wed, 18 Nov 2026"
+    },
+    {
+      "title": "TP. Đồng Nai: Tăng tốc phát triển logistics, hướng tới trung tâm cảng biển hiện đại",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZXA2Z2NEcDhueXJveEszMFlYN1FtTl9PM2JVM29pbzUya2VXVWYwTVpjMTNCeEdkaGhoOTdoTkg1ZThSeDY2WWphRWN2eHlpc2JYenZDUF9qcDRIOWpyLTNPOU9qRzF3WkpoNlV3M0dGVHJKY09hNXM1elFPOEtmX0hpSDNrd1kwckZTZGo1amVpTl81SThXU3pOZTlIZFZCT0t5U2tlaTVwY21xeGEzTEtJaGhfa0tlWmdaLQ?oc=5",
+      "source": "Báo Đại biểu Nhân dân",
+      "time": "Sat, 23 May 2026"
     }
   ],
   "policies": [
+    {
+      "code": "Thuonghieucongluan.com.vn",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Cục Hải quan: Buôn lậu, gian lận thương mại trong tháng 11 vẫn diễn biến phức tạp",
+      "effective": "Tue, 01 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX0JqWXA0eXZRVkpuRlpqbXFkbGg2ZWRlVTJESUNOUnZ1eXZYLWItalVUY3U3TXVzRnJMSHBGLVQ3OTc1bnVFLTMzU01MajI0ajlQaDQ2RlpfWTFZXzFHXzFYMXlVckpyM1pfdHZPUWYwWnFNRE5MZjlScnoyTGJEc1pVQTczLWRpa0lIWTdtaThLRnViU3FydXl1TGVJb2dmWW1LdU8tSE82eVVCOWt1bUkxenFxYnUya2l2UnBhN1VJVnRW?oc=5"
+    },
     {
       "code": "Tạp chí Điện tử Luật sư Việt Nam",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Các trường hợp hàng hóa xuất khẩu đã thông quan vẫn bị kiểm tra xuất xứ",
       "effective": "Sat, 28 Nov 2026",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdG9TMnBsNXR0RUo0VW9ncGE1N2pRNHl1R0VDMTFDcnRxdGprM2dRdWFzZjc3eHhBcVQ4enBSeHFQazlvc0k2Z25BSXV2djRLTm1TWEpLRllTU0ZQdUFWajlOSE40X2dORENmeGJZQmlreDg0Umlvb1BWTHRRZlVGRkpjWEM5RWsxMGVHQmJpR0R6ZTlYQkoxRGhBc3ZKLURMT0E?oc=5"
-    },
-    {
-      "code": "Tạp chí Kinh tế - Tài chính Online",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Tận dụng ưu đãi FTA: Doanh nghiệp cần chuẩn hóa hồ sơ xuất xứ hàng hóa - Tạp chí Kinh tế",
-      "effective": "Mon, 30 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUEo2QUttZHB2SGlmanJPTlBzY2tVcHlEQVg2anY4NTFEMTZ5ZWNfR1JxYnV3WDRzR1VmMjZrSTB3ZnlNSFZ4SVR0VGtuc3BGSEM3TV8tM0RIaGFZSVNpX041d3hkeEtCUERhaElFbmV2aEo0ajlsWU5TRTRmbW9hb3JmZUlEaW1Jc3RoUGtCdzVWVDN0SW9YRkZ6dFg2Q0gzckhDLUp2eFBHSFpmdmJiM2tkT05hRkdPbklaRGpaZGQxY1E?oc=5"
     },
     {
       "code": "vibonline",
@@ -141,11 +141,11 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNclRLcFRtcTZDdE1NYnlCV1NDdW5wa0tXR2VvckdjbTJzVTFaWWZRclZTWmluLXdlZFRVZXZFOFZNVEVhU0pXakxTa18tUEpXRS1aS2VaTUZ4LWYyX051ZXFEaElkUnlMZXFkQ0pfR2RnY3ZiZ3FmTFRmQ0dHQlhwUHhGTC1GT0dOV0V6ekhaRGZ6UWlBbmc5VElGYkUwZW5TUThLSnlvem9YME1OWUpEbXJsZHREaGxkd09PdGRMbkFxUEM3MDZkQVN3?oc=5"
     },
     {
-      "code": "thuonghieucongluan.com.vn",
+      "code": "Tạp chí Kinh tế - Tài chính Online",
       "scope": "Quy định XNK & Hải quan",
-      "summary": "Tận dụng ưu đãi thuế quan EVFTA: Doanh nghiệp cần nắm rõ quy tắc xuất xứ mới",
-      "effective": "Fri, 27 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGhuRTVrOW1vM2ZjVWc2N0c5T0xPYlc1SFVrN1VCUkJ3Mm5jN0VSalZrcUx6RDgzMVptV3ZOWDBLQjBzUHozUHNmcjVudFVRMmpqWHZJOXBUS3E3bExlTmVNZlcwNVp3Qm03blRNZ0pvRTRBcHR3STZidzBMOTJDVXBrS2hfaC1uT2h4Z2tQTUxseDN0eDJtR1ozbDBVdXV2ck5GRjcwemMzMVVVNFBBa0VfRkI2LUwtU3ZBdnhfdw?oc=5"
+      "summary": "Tận dụng ưu đãi FTA: Doanh nghiệp cần chuẩn hóa hồ sơ xuất xứ hàng hóa - Tạp chí Kinh tế",
+      "effective": "Mon, 30 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUEo2QUttZHB2SGlmanJPTlBzY2tVcHlEQVg2anY4NTFEMTZ5ZWNfR1JxYnV3WDRzR1VmMjZrSTB3ZnlNSFZ4SVR0VGtuc3BGSEM3TV8tM0RIaGFZSVNpX041d3hkeEtCUERhaElFbmV2aEo0ajlsWU5TRTRmbW9hb3JmZUlEaW1Jc3RoUGtCdzVWVDN0SW9YRkZ6dFg2Q0gzckhDLUp2eFBHSFpmdmJiM2tkT05hRkdPbklaRGpaZGQxY1E?oc=5"
     }
   ]
 }

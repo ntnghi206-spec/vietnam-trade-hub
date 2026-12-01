@@ -1,17 +1,23 @@
 {
-  "updated_at": "01/12/2026 • 02:00 GMT+7",
+  "updated_at": "01/12/2026 • 08:29 GMT+7",
   "rates": {
-    "usd_vnd": 25829,
-    "eur_vnd": 28249,
-    "cny_vnd": 3876
+    "usd_vnd": 25850,
+    "eur_vnd": 28150,
+    "cny_vnd": 3877
   },
   "policy_updated_at": "01/12/2026",
-  "policy_timestamp": 1796065207,
+  "policy_timestamp": 1796088559,
   "macro": [
     {
-      "title": "Hải quan cửa khẩu quốc tế Lệ Thanh: Tạo thuận lợi thương mại, giữ vững tuyến biên giới - Tạp chí Kinh tế",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU2w4SWJJaFowdU41LXVfQXdweVV1Njg2dnZocXNoVUFreHpBTGwtYnBOR2l3bkRNb0M1eGdiaF91TDFxcUxnQ3lSaF8zZVNHSmY2NDdPamlpLTEyV0pGT1YwUERxaExtcE0yX2p5N0JQSzl1U245XzY5OUFXWlhWaVZVd2x5dmZsZVdaTlNyZXI0Y1pndW1FRkdwQ3lXTHJibUhYcnBLNFk4bnYzSmpHWm1LSkdUM0NVYWg4bWZrbGFCbVlwNkJfWkFNemttWlVfeE1kUVRycw?oc=5",
+      "title": "Bài 1: Đồng hành cùng những “đại bàng xuất nhập khẩu”! - Tạp chí Kinh tế",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLTFfenZhUm5aS21WUVdoUmZDcy1jVlRNOTR0MU80VXlQck5zN3ZuemVHMzZQT2Q0VGtSOXJGUG1pT3FXeWlFUHZubHo3b29NTmQ2T3hLS1pCWW92SHVqTk9rbEloeDJ3OWVFY1hIcm9IaEZNQjR6cGY3MGsxV3NaVWl4ZlVEM0xxdUQ1dXMyMkdDc1JnMDQ1MXQ3c3BMVjl3ODN2NUViVXo2QQ?oc=5",
       "source": "Tạp chí Kinh tế - Tài chính Online",
+      "time": "Tue, 01 Dec 2026"
+    },
+    {
+      "title": "Hải quan cưỡng chế 3 doanh nghiệp nợ thuế xuất nhập khẩu hơn 70,9 tỷ đồng",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0ROeEFiUlpVaWhMRVJhT2ZjdXpfTDFXdElEOFdPSHNVdDEzYVlRZDVLcXBGRFdpaTVZWmp1OFBwTl81UHBFcG1BaDlLYXdmb0Q5VFVtVkxhU2xZRjNSRGVmNG5WX1IzWjdNODZxaUs5YWpmXzd3MWV2MUpfVkJaR3VGcUVIWVZXRVF5cVhzbkIzRHVpOGxWYmw3YkdRZTY3UlJvd09hbWVaMTVyaXNiVGp4bHRyNGZ6MGQ4?oc=5",
+      "source": "Thời báo Tài chính Việt Nam",
       "time": "Mon, 30 Nov 2026"
     },
     {
@@ -21,15 +27,9 @@
       "time": "Mon, 30 Nov 2026"
     },
     {
-      "title": "Hải quan cưỡng chế 3 doanh nghiệp nợ thuế xuất nhập khẩu hơn 70,9 tỷ đồng",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0ROeEFiUlpVaWhMRVJhT2ZjdXpfTDFXdElEOFdPSHNVdDEzYVlRZDVLcXBGRFdpaTVZWmp1OFBwTl81UHBFcG1BaDlLYXdmb0Q5VFVtVkxhU2xZRjNSRGVmNG5WX1IzWjdNODZxaUs5YWpmXzd3MWV2MUpfVkJaR3VGcUVIWVZXRVF5cVhzbkIzRHVpOGxWYmw3YkdRZTY3UlJvd09hbWVaMTVyaXNiVGp4bHRyNGZ6MGQ4?oc=5",
-      "source": "Thời báo Tài chính Việt Nam",
-      "time": "Mon, 30 Nov 2026"
-    },
-    {
-      "title": "Thứ trưởng Bộ Công thương: Xuất nhập khẩu năm nay dự kiến đạt kỷ lục 1.200 tỷ USD",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSzlCaGxjLVhEeVlhc2RYdzREc1Z4TWZZVHlNZ21WWGJaYU1PM1ZoaHRVUjNrVWZFMHhTVTBJa3A5MWNUaW9vTnI1OTJfdWc5MUlRcmVxS0lqWWJVUFpMNzNCQjFSd2F0Rk9wenNjRG5tbmFLeTI1RkFZVTVvWlJMX2pPbGVDMWswbUduSktNcTFZWDFRdmJiNVdpcjE4MmFfMVRXTW0tcjZQY1gtTzZQczFHaVc2dXlkYmNDTTBNWWI0MHh40gHEAUFVX3lxTE1LOUJobGMtWER5WWFzZFh3NERzVnhNZllUeU1nbVZYYlphTU8zVmhodFVSM2tVZkUweFNVMElrcDkxY1Rpb29OcjU5Ml91ZzkxSVFyZXFLSWpZYlVQWkw3M0JCMVJ3YXRGT3B6c2NEbm1uYUt5MjVGQVlVNW9aUkxfak9sZUMxazBtR25KS01xMVlYMVF2YmI1V2lyMTgyYV8xVFdNbS1yNlBjWC1PNlBzMUdpVzZ1eWRiY0NNME1ZYjQweHg?oc=5",
-      "source": "Tin nhanh chứng khoán",
+      "title": "Xuất nhập khẩu hướng tới kỷ lục 1.200 tỷ USD, áp lực quản trị rủi ro gia tăng",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbTROemszWmNveG11dkJVOElYeE1WM2VDRWROUWpRbWJmM0JnQnNPS1hjQ25fN1RqaWhocjVvYTRZSDJlemxKOGg2OTdLdWZBSTJUTUNwNGR1YnBrdFVRc2xzSWFDZWlUTktYazVRRzhBMzRNRDc4UzJSQ20wVnc2N01UaGtsb3dCS0tKR1BmVWlCT2ZGOUQ5ZGxVdW1hRGFhaEhCRXQ2NmlJQQ?oc=5",
+      "source": "Việt Báo",
       "time": "Mon, 30 Nov 2026"
     }
   ],
@@ -93,16 +93,16 @@
       "time": "Wed, 18 Nov 2026"
     },
     {
-      "title": "Bộ Công Thương gợi ý 5 giải pháp chiến lược để Cần Thơ trở thành trung tâm kết nối và logistics của ĐBSCL",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2s3aWdzQVNXWXVjNjdIbG12TjZWNnNrblNJcFVzY256eUM3LWFXVXdzT0wtX090QVhxT0h5YU5uRHk1bTUzU3RUVVBLYWRDQ2c2UTU2TzFhWFdGMVg0aU0zZFFXcDJJNkNvOHRQUFJWSHFFXzA0T2FwX0JsTDlJZVlNdUdUNUVweERkZ0N5UTBKSXRneDgtbGUxYTlBQnRYcXk5cE01UVJNMk9qUDJRMUtfWU14UkVNaDFOREliVjlJcXo3eC1IWEtkZ3o5aHVWV010X01EVHhRTS15?oc=5",
-      "source": "VOH",
-      "time": "Wed, 18 Nov 2026"
-    },
-    {
       "title": "Xuất siêu quay trở lại",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CZTVLdDNYT1U5YmZwYXQ2T2E3MUZkVnJ4STNKWk5qZ3RYMy1fM1lBQXZlVTk4Z1R1U0FRaEtpM0N3bXd1cHhCYjJBams0VWlZNHd5Vl9sX0hUYndUa3R5R3BhZWZzZXct?oc=5",
       "source": "Báo Nhân Dân điện tử",
       "time": "Fri, 09 Oct 2026"
+    },
+    {
+      "title": "Bộ Công Thương gợi ý 5 giải pháp chiến lược để Cần Thơ trở thành trung tâm kết nối và logistics của ĐBSCL",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2s3aWdzQVNXWXVjNjdIbG12TjZWNnNrblNJcFVzY256eUM3LWFXVXdzT0wtX090QVhxT0h5YU5uRHk1bTUzU3RUVVBLYWRDQ2c2UTU2TzFhWFdGMVg0aU0zZFFXcDJJNkNvOHRQUFJWSHFFXzA0T2FwX0JsTDlJZVlNdUdUNUVweERkZ0N5UTBKSXRneDgtbGUxYTlBQnRYcXk5cE01UVJNMk9qUDJRMUtfWU14UkVNaDFOREliVjlJcXo3eC1IWEtkZ3o5aHVWV010X01EVHhRTS15?oc=5",
+      "source": "VOH",
+      "time": "Wed, 18 Nov 2026"
     },
     {
       "title": "Xuất nhập khẩu của TP. Hải Phòng tiếp tục đà tăng trưởng hai con số - Tạp chí Kinh tế",
@@ -141,11 +141,11 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNclRLcFRtcTZDdE1NYnlCV1NDdW5wa0tXR2VvckdjbTJzVTFaWWZRclZTWmluLXdlZFRVZXZFOFZNVEVhU0pXakxTa18tUEpXRS1aS2VaTUZ4LWYyX051ZXFEaElkUnlMZXFkQ0pfR2RnY3ZiZ3FmTFRmQ0dHQlhwUHhGTC1GT0dOV0V6ekhaRGZ6UWlBbmc5VElGYkUwZW5TUThLSnlvem9YME1OWUpEbXJsZHREaGxkd09PdGRMbkFxUEM3MDZkQVN3?oc=5"
     },
     {
-      "code": "moit.gov.vn",
+      "code": "Thuonghieucongluan.com.vn",
       "scope": "Quy định XNK & Hải quan",
-      "summary": "Cục Xuất nhập khẩu thông tin quy định mới của Trung Quốc đối với đăng ký doanh nghiệp xuất khẩu, ...",
-      "effective": "Thu, 12 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQkhGQkFFeDQxalZFTHd3T3MxVDAyWHA1T0xvMDhVLXByamJrcUEwTmpmMEotUHVqTFlIbEZCemJyRXVlYjZpcXdvY0RGTnMxMmNTS1hYZTV6R3Fob1diZ1g3TTVKdFl1aERvU0duZEN1RndYN1hCMVlkZXFhTkdwc2FKclk1Nl9qTC1KMzdPOERVNzNlQk9VaFZNeXdLTGt3WHpLNU9ZSmRvdzNOLUNpSmsyNTRtSFNkUlhUZ1BiQmNGaWVOcUlvMnRXeXh5ZnU2UE1LSGJ3S3BMMFR0eGJEb1I3ZDB6Z0tBMHBHMkNPdkJLdktLV0E?oc=5"
+      "summary": "Tận dụng ưu đãi thuế quan EVFTA: Doanh nghiệp cần nắm rõ quy tắc xuất xứ mới",
+      "effective": "Fri, 27 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGhuRTVrOW1vM2ZjVWc2N0c5T0xPYlc1SFVrN1VCUkJ3Mm5jN0VSalZrcUx6RDgzMVptV3ZOWDBLQjBzUHozUHNmcjVudFVRMmpqWHZJOXBUS3E3bExlTmVNZlcwNVp3Qm03blRNZ0pvRTRBcHR3STZidzBMOTJDVXBrS2hfaC1uT2h4Z2tQTUxseDN0eDJtR1ozbDBVdXV2ck5GRjcwemMzMVVVNFBBa0VfRkI2LUwtU3ZBdnhfdw?oc=5"
     }
   ]
 }

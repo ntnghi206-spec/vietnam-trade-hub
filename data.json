@@ -1,13 +1,19 @@
 {
-  "updated_at": "04/12/2026 • 14:11 GMT+7",
+  "updated_at": "04/12/2026 • 20:14 GMT+7",
   "rates": {
     "usd_vnd": 26231,
     "eur_vnd": 28384,
     "cny_vnd": 3931
   },
   "policy_updated_at": "04/12/2026",
-  "policy_timestamp": 1796368314,
+  "policy_timestamp": 1796390058,
   "macro": [
+    {
+      "title": "Việt Nam xuất siêu 3 tháng liên tiếp, kịch bản nào để cả năm thặng dư? - Tạp chí Kinh tế",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObEFoNVhfU3VwMHNtejB4ZVBISEpMRlczWjBERXdRdFBHcml2MGRJV2NyeGpyc2VsdEhCZFZjMERaR1FNRWRzVHlsSTE3bVJDSUFORjhNcW5QQS02X0dxclhjNjlkMjJ3UG9zWllsWTN5U09tNDVuSDBoYmZxbUF4dWNYeGpNbDFPSlhwRGMycXFPMXRFemtTNEZtbDNhLTVXTS1iNnBDc1psTUZZekY4Rm5jdVh4bDhVakFSX0dJbnJJZw?oc=5",
+      "source": "Tạp chí Kinh tế - Tài chính Online",
+      "time": "Fri, 04 Dec 2026"
+    },
     {
       "title": "Hải quan khu vực X: Tạo thuận lợi cho doanh nghiệp, thu ngân sách vượt chỉ tiêu phấn đấu",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXFtYkJ2dEdHNDhJYzNYQmNlVlVZcG04NWZBNWFTRUZ4UW9PY1dxQlNuMHJBSlRkNzNQc1ozcWl6UTI1LVBaZ3JGTU1xMTQ1WWtob2FHZktHUlpQeGlsWWttSXdLckhXQ1hvenEyaE9OTThQcDVYcC1pU0dHbWo3YmphbHBrcVJlbjNQb0wwSTFWZGFGLXZVVHlGYTVKN2FKQlhHWi1HV0RhbklzS3ZtbndfNTk2QkNVbFFDODNvYm0tNTdBajIyd2FLTXdUVFVHOUl6RkhB?oc=5",
@@ -25,12 +31,6 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUtCMEVTem9BS3dnUGlLUnMwRjJYVzZuMXNWOGhNVkhTUXNKWUlkM3hGcjVnOTY5d2hURUQ2Rm9KN3NTMUlWbkJEZnplVkJyRms1bXlEUTlIUDZvbDI4OTJzYVZDSGIwQjJhdFQ3ZnNMYWpaM2NxVjVPV19EMjRiRFpiYjY4OUVHNllqTXFZSlppSHZNWHgtWjdaU1pWNHhn?oc=5",
       "source": "Vietnam+ (VietnamPlus)",
       "time": "Thu, 03 Dec 2026"
-    },
-    {
-      "title": "Chi cục Hải quan khu vực VII tạo dấu ấn tăng trưởng năm 2026 - Tạp chí Kinh tế",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUFB3N0JlbWZTSC1KOHhEbTdiWHE4bUg2NG54YmM1M2stQVQ0VEZrWWNDU0lwRkViTXB2YVZmS0RvVzJYNWdUYTQyZkN3djhFek10Y09WYmZvRGJBcUs4a0thMmdiSGJfWmg1dEF0QzhIb012ZTFsakVfZU1pY1Q1dlhMdHlhV1dpOU0tVk5tTTh3UXdBVk11YnRud1FacGE3VHJHV2NYWTNGWTViWGlkX1l3ZG9wMTg?oc=5",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "time": "Wed, 02 Dec 2026"
     }
   ],
   "agri": [
@@ -47,16 +47,16 @@
       "time": "Tue, 01 Dec 2026"
     },
     {
-      "title": "Giá nông sản hôm nay 1/12: Cà phê tiếp đà phục hồi, hồ tiêu đi ngang",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN245VjFkTm1hSmNrNml2Nklad0tnVkdPeFBrYmpaZjdPZDQ5azVjUnJ0Umd4SUZhc0s2Wkh5cGRuZVNMaHdtekdlNDNyM2xJOHh5LXBLY1VOVnl2MTZxdDFZd1F4UlBDR2s2YWxFSC1JTzZ0ZjJZNGxZQXI2TXFLTld2ai1jZGNlWm82SV93TmtaUExfeGtfdVdUQUZsTjBwZ3JITWl1aHBTSjctZ2NZ?oc=5",
-      "source": "Tạp chí điện tử Thương Trường",
-      "time": "Tue, 01 Dec 2026"
-    },
-    {
       "title": "Xuất khẩu nông sản: Rau quả bứt tốc, cà phê và gạo giảm kim ngạch",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQk5SbVJ2ejRhX1hSbk1hQTFoUnhMRE9aTDdyRnBkMS1mcmNSajZuS3ZXbnNxZXpGcS1GVDJfZ3B3cVo1Q3M3TkRvTjR1dGhCRURnd2ZhOWd4TUtxWC1xU3BGVG9xWTBFNTBfR1FaR3RicjlfLXdXbE9JMHRFSDRlWkx3WlRwa2lOeEpaeFZqVmRRSEJGd0VSMUZHWjk?oc=5",
       "source": "Báo Công Lý",
       "time": "Mon, 16 Nov 2026"
+    },
+    {
+      "title": "Giá nông sản hôm nay 1/12: Cà phê tiếp đà phục hồi, hồ tiêu đi ngang",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN245VjFkTm1hSmNrNml2Nklad0tnVkdPeFBrYmpaZjdPZDQ5azVjUnJ0Umd4SUZhc0s2Wkh5cGRuZVNMaHdtekdlNDNyM2xJOHh5LXBLY1VOVnl2MTZxdDFZd1F4UlBDR2s2YWxFSC1JTzZ0ZjJZNGxZQXI2TXFLTld2ai1jZGNlWm82SV93TmtaUExfeGtfdVdUQUZsTjBwZ3JITWl1aHBTSjctZ2NZ?oc=5",
+      "source": "Tạp chí điện tử Thương Trường",
+      "time": "Tue, 01 Dec 2026"
     }
   ],
   "textile": [
@@ -87,28 +87,28 @@
   ],
   "machinery": [
     {
-      "title": "5 giải pháp đưa Cần Thơ thành trung tâm logistics miền Tây",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjltRnFobWRVbXVVb29UOUMtOFRwQi1JWko1OXF4WFloYTdVWUwwRGNXU1djMFQyNU5wYnFtelZqOTNxQUxhTDg5U0ktdUgxak00MDVLYVdEMUdENGV6ZHQ2cFhiV1JTeHI2UXVldHRmRHJGYWFhaEc0OF9GcEs5UFpzcXd0TndqZXFPWTAwSEtoS2I1dHY3MzZMaUZZdw?oc=5",
-      "source": "Tạp chí Công Thương",
-      "time": "Wed, 18 Nov 2026"
-    },
-    {
       "title": "Xuất nhập khẩu của TP. Hải Phòng tiếp tục đà tăng trưởng hai con số - Tạp chí Kinh tế",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeENFM1kzMVcyN0FzZXVvLTVCYWNoU0JhV0YxQnQyT1pUUXRuQXFCZkNZT3RNZ2w5UExyc0F0MDBWZ3lyS0V4TUM3d1RRU0E4MmtDdElDMWdEdEExcGdtczNUVDJuNjZqR0VBQWxPam12b3U1OGxNZGxsZ2VaYWt3LWFobzlLMV9DM1BXMzVyMnBuM0V1MTh1VjhyRkJYRVhqaWFzOWpILTRTUnJqSUFjRHJoLVpvTHdDdkd0TGdlQQ?oc=5",
       "source": "Tạp chí Kinh tế - Tài chính Online",
       "time": "Wed, 16 Sep 2026"
     },
     {
-      "title": "Bộ Công Thương gợi ý 5 giải pháp chiến lược để Cần Thơ trở thành trung tâm kết nối và logistics của ĐBSCL",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2s3aWdzQVNXWXVjNjdIbG12TjZWNnNrblNJcFVzY256eUM3LWFXVXdzT0wtX090QVhxT0h5YU5uRHk1bTUzU3RUVVBLYWRDQ2c2UTU2TzFhWFdGMVg0aU0zZFFXcDJJNkNvOHRQUFJWSHFFXzA0T2FwX0JsTDlJZVlNdUdUNUVweERkZ0N5UTBKSXRneDgtbGUxYTlBQnRYcXk5cE01UVJNMk9qUDJRMUtfWU14UkVNaDFOREliVjlJcXo3eC1IWEtkZ3o5aHVWV010X01EVHhRTS15?oc=5",
-      "source": "VOH",
-      "time": "Wed, 18 Nov 2026"
+      "title": "Khảo sát, kết nối doanh nghiệp logistics Việt Nam - Trung Quốc: Khơi thông triển vọng và nhiều cơ hội hợp tác",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOckRyQjBtTWxqVE5VaVR6VWFiNTlqcGtpT2laUHYwUWFFaVpOVi13MzRvQVp6QUNxLTM5WkJVS3VycURxU0pDdm9fLVFWQ284MEFKQ0Jmd3RtcEdPbk1MTktNSFBlUzNxYUl2WWpCa21BNnpmUmJYdUVaVUJOd0RodnFhWFd0djY3V2pPcDZjNmliS1JNRS1nUERsZUdRYXN3RVRhQS1zZHA5cTR0R1h6YXlrMno3TjlJRGxaY29pbDRiYjVMcG5fMHRJZXNKSV9YSlEwb3VFTlZyVXJsQU9J?oc=5",
+      "source": "Tạp chí Công Thương",
+      "time": "Sun, 13 Sep 2026"
     },
     {
       "title": "TP. Đồng Nai: Tăng tốc phát triển logistics, hướng tới trung tâm cảng biển hiện đại",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZXA2Z2NEcDhueXJveEszMFlYN1FtTl9PM2JVM29pbzUya2VXVWYwTVpjMTNCeEdkaGhoOTdoTkg1ZThSeDY2WWphRWN2eHlpc2JYenZDUF9qcDRIOWpyLTNPOU9qRzF3WkpoNlV3M0dGVHJKY09hNXM1elFPOEtmX0hpSDNrd1kwckZTZGo1amVpTl81SThXU3pOZTlIZFZCT0t5U2tlaTVwY21xeGEzTEtJaGhfa0tlWmdaLQ?oc=5",
       "source": "Báo Đại biểu Nhân dân",
       "time": "Sat, 23 May 2026"
+    },
+    {
+      "title": "Định hình trụ cột logistics và dịch vụ cảng biển",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUU5mOHNKWk9kel9QbE16VHFjU0NVQkJUeFBCWTVDYmlJUkpVUlZWS2dyLWo5YU9RbGdFaWxjSnc2em1lYkdVdHBzNlIyc3kwSVdqWjF2aFd3QTIwd1htLUw2UUZxSC1Pbnd3cllyWXoxT1Bpd0R4MDJIT2lzUkZEMGtZTG9RNUwzVUE?oc=5",
+      "source": "Báo Thanh Hóa",
+      "time": "Sat, 25 Jul 2026"
     }
   ],
   "policies": [

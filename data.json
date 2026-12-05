@@ -1,12 +1,12 @@
 {
-  "updated_at": "05/12/2026 • 19:55 GMT+7",
+  "updated_at": "06/12/2026 • 01:46 GMT+7",
   "rates": {
     "usd_vnd": 26075,
     "eur_vnd": 28226,
     "cny_vnd": 3903
   },
-  "policy_updated_at": "05/12/2026",
-  "policy_timestamp": 1796475319,
+  "policy_updated_at": "06/12/2026",
+  "policy_timestamp": 1796496408,
   "macro": [
     {
       "title": "Đề xuất giảm ngưỡng miễn thuế hàng nhập khẩu giá trị nhỏ",
@@ -21,16 +21,16 @@
       "time": "Sat, 05 Dec 2026"
     },
     {
+      "title": "Kim ngạch xuất nhập khẩu qua Hải quan khu vực I tăng gần gấp đôi - Tạp chí Kinh tế",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWGpaODZxNWNVb1FUZzRmamU5T2JJaXpjbDZaSTQ5ZXhqWGpfaE1mNVpuVE9VQVhJdmpaN1pJdWZEVkZiYjZ3dVBiemdHY2RoVkdCeEdjaE9kbTVBVHhNVUdUQm1JdzRaT1JNRmtoWTVWZ3dDNm5OWm00NnlYU2NVZXRSczd6OVVzOWVOeW94dFpsU292OXF2S3BNX3R6RHZkY0ZjU1hTcXVJN2RGbmF4bU5icnRYenFmc0xuMA?oc=5",
+      "source": "Tạp chí Kinh tế - Tài chính Online",
+      "time": "Thu, 03 Dec 2026"
+    },
+    {
       "title": "Hải Phòng: Kim ngạch xuất nhập khẩu năm 2026 ước tăng 15,6%",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUtCMEVTem9BS3dnUGlLUnMwRjJYVzZuMXNWOGhNVkhTUXNKWUlkM3hGcjVnOTY5d2hURUQ2Rm9KN3NTMUlWbkJEZnplVkJyRms1bXlEUTlIUDZvbDI4OTJzYVZDSGIwQjJhdFQ3ZnNMYWpaM2NxVjVPV19EMjRiRFpiYjY4OUVHNllqTXFZSlppSHZNWHgtWjdaU1pWNHhn?oc=5",
       "source": "Vietnam+ (VietnamPlus)",
       "time": "Thu, 03 Dec 2026"
-    },
-    {
-      "title": "Việt Nam xuất siêu 3 tháng liên tiếp, kịch bản nào để cả năm thặng dư? - Tạp chí Kinh tế",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObEFoNVhfU3VwMHNtejB4ZVBISEpMRlczWjBERXdRdFBHcml2MGRJV2NyeGpyc2VsdEhCZFZjMERaR1FNRWRzVHlsSTE3bVJDSUFORjhNcW5QQS02X0dxclhjNjlkMjJ3UG9zWllsWTN5U09tNDVuSDBoYmZxbUF4dWNYeGpNbDFPSlhwRGMycXFPMXRFemtTNEZtbDNhLTVXTS1iNnBDc1psTUZZekY4Rm5jdVh4bDhVakFSX0dJbnJJZw?oc=5",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "time": "Fri, 04 Dec 2026"
     }
   ],
   "agri": [
@@ -73,10 +73,10 @@
       "time": "Mon, 30 Nov 2026"
     },
     {
-      "title": "Gỡ điểm nghẽn nguyên phụ liệu để ngành dệt may tận dụng hiệu quả các FTA",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUS1QbWE5cFBTdmV1Mk9NN25jVkRiMFpLTWs2bG5iNzhMb0FSaEhjVjVuTHhUMUdBSGFjR0tFM2lxWllOcHZVclBQUEtKNkVRNnktdnN5QXFhNHdZdGswbUVQVUU1TzdyRlpMQUhfSWpaQm51U1NJT29ybWUtR2lpSkJDaVN3Mmg2TGFYOU85NXZEZVZ1YTRaTEdLVUNJY1RuQVMwU0JWVFFkTGctVm96NjdFR2xLWkMy?oc=5",
-      "source": "Tạp chí điện tử Thương Trường",
-      "time": "Mon, 16 Nov 2026"
+      "title": "Xuất khẩu may mặc tăng chậm, xơ sợi dẫn dắt tăng trưởng ngành dệt may",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkJHTGo3Y2RDcWI1VlJDT1NnYnRaSnJTM3NyRnppS3d3Q2NFcHlyOHRQbkNJRkl6RVhMX0xrQkdRaGNvaGt0X0p6Z25jQ2E3Yk1hQ3dwWDVyYy0xZzRqX1ZBSXdpQmJFWnRET2VDcTdRNVhfVEFnWmhpaEhRVTRXZXEzYUFKeEViMDlqVWZJUHUxOHB0NHFlRVZlQ2RxLVFtSHdZb1ZvWUY5S0UtdzlYRGNwaw?oc=5",
+      "source": "Tạp chí Thương trường",
+      "time": "Tue, 17 Nov 2026"
     },
     {
       "title": "Đáp ứng quy tắc xuất xứ, gia tăng lợi thế cho dệt may Việt Nam",
@@ -93,12 +93,6 @@
       "time": "Wed, 18 Nov 2026"
     },
     {
-      "title": "Bộ Công Thương gợi ý 5 giải pháp chiến lược để Cần Thơ trở thành trung tâm kết nối và logistics của ĐBSCL",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2s3aWdzQVNXWXVjNjdIbG12TjZWNnNrblNJcFVzY256eUM3LWFXVXdzT0wtX090QVhxT0h5YU5uRHk1bTUzU3RUVVBLYWRDQ2c2UTU2TzFhWFdGMVg0aU0zZFFXcDJJNkNvOHRQUFJWSHFFXzA0T2FwX0JsTDlJZVlNdUdUNUVweERkZ0N5UTBKSXRneDgtbGUxYTlBQnRYcXk5cE01UVJNMk9qUDJRMUtfWU14UkVNaDFOREliVjlJcXo3eC1IWEtkZ3o5aHVWV010X01EVHhRTS15?oc=5",
-      "source": "VOH",
-      "time": "Wed, 18 Nov 2026"
-    },
-    {
       "title": "Xuất siêu quay trở lại",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CZTVLdDNYT1U5YmZwYXQ2T2E3MUZkVnJ4STNKWk5qZ3RYMy1fM1lBQXZlVTk4Z1R1U0FRaEtpM0N3bXd1cHhCYjJBams0VWlZNHd5Vl9sX0hUYndUa3R5R3BhZWZzZXct?oc=5",
       "source": "Báo Nhân Dân điện tử",
@@ -109,6 +103,12 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeENFM1kzMVcyN0FzZXVvLTVCYWNoU0JhV0YxQnQyT1pUUXRuQXFCZkNZT3RNZ2w5UExyc0F0MDBWZ3lyS0V4TUM3d1RRU0E4MmtDdElDMWdEdEExcGdtczNUVDJuNjZqR0VBQWxPam12b3U1OGxNZGxsZ2VaYWt3LWFobzlLMV9DM1BXMzVyMnBuM0V1MTh1VjhyRkJYRVhqaWFzOWpILTRTUnJqSUFjRHJoLVpvTHdDdkd0TGdlQQ?oc=5",
       "source": "Tạp chí Kinh tế - Tài chính Online",
       "time": "Wed, 16 Sep 2026"
+    },
+    {
+      "title": "Bộ Công Thương gợi ý 5 giải pháp chiến lược để Cần Thơ trở thành trung tâm kết nối và logistics của ĐBSCL",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2s3aWdzQVNXWXVjNjdIbG12TjZWNnNrblNJcFVzY256eUM3LWFXVXdzT0wtX090QVhxT0h5YU5uRHk1bTUzU3RUVVBLYWRDQ2c2UTU2TzFhWFdGMVg0aU0zZFFXcDJJNkNvOHRQUFJWSHFFXzA0T2FwX0JsTDlJZVlNdUdUNUVweERkZ0N5UTBKSXRneDgtbGUxYTlBQnRYcXk5cE01UVJNMk9qUDJRMUtfWU14UkVNaDFOREliVjlJcXo3eC1IWEtkZ3o5aHVWV010X01EVHhRTS15?oc=5",
+      "source": "VOH",
+      "time": "Wed, 18 Nov 2026"
     }
   ],
   "policies": [
@@ -141,11 +141,11 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdG9TMnBsNXR0RUo0VW9ncGE1N2pRNHl1R0VDMTFDcnRxdGprM2dRdWFzZjc3eHhBcVQ4enBSeHFQazlvc0k2Z25BSXV2djRLTm1TWEpLRllTU0ZQdUFWajlOSE40X2dORENmeGJZQmlreDg0Umlvb1BWTHRRZlVGRkpjWEM5RWsxMGVHQmJpR0R6ZTlYQkoxRGhBc3ZKLURMT0E?oc=5"
     },
     {
-      "code": "Vietnam+ (VietnamPlus)",
+      "code": "Báo Nhân Dân điện tử",
       "scope": "Quy định XNK & Hải quan",
-      "summary": "Hàng hóa nhập khẩu dưới 1 triệu đồng được miễn thuế nhập khẩu từ tháng 3/2027",
-      "effective": "Wed, 02 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORXhCUFVkLUN4UkViMzFhcDdULXI0U0lqWkNpM3FWd28zaXUwMW8tSjlaZ3BsZmhZQVBEbW1xOWl3NHRRYWxvOE5veHRhSFFuQUl6NF9lcHRMQjVXRnNDc3E1bndnTGJDNjJLaWpRQnIteVNnNHpUejBYamhNc1ZvcXJUYk11dGJyOUNWZV9xa3dNeEk1MHFONVRMenQyVEZfcnl2U0VvdDRYQS0zTk1FR183YmU4bFVwWjE0?oc=5"
+      "summary": "Giảm rủi ro trước biến động thuế quan: Thông tư 14/2026/TT- BCT và bài toán đa dạng hóa thị trường",
+      "effective": "Fri, 27 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNclRLcFRtcTZDdE1NYnlCV1NDdW5wa0tXR2VvckdjbTJzVTFaWWZRclZTWmluLXdlZFRVZXZFOFZNVEVhU0pXakxTa18tUEpXRS1aS2VaTUZ4LWYyX051ZXFEaElkUnlMZXFkQ0pfR2RnY3ZiZ3FmTFRmQ0dHQlhwUHhGTC1GT0dOV0V6ekhaRGZ6UWlBbmc5VElGYkUwZW5TUThLSnlvem9YME1OWUpEbXJsZHREaGxkd09PdGRMbkFxUEM3MDZkQVN3?oc=5"
     }
   ]
 }

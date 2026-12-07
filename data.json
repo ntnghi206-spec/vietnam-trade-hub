@@ -1,13 +1,19 @@
 {
-  "updated_at": "07/12/2026 • 01:44 GMT+7",
+  "updated_at": "07/12/2026 • 07:59 GMT+7",
   "rates": {
-    "usd_vnd": 26074,
-    "eur_vnd": 28223,
-    "cny_vnd": 3900
+    "usd_vnd": 26063,
+    "eur_vnd": 28202,
+    "cny_vnd": 3905
   },
   "policy_updated_at": "07/12/2026",
-  "policy_timestamp": 1796582684,
+  "policy_timestamp": 1796605197,
   "macro": [
+    {
+      "title": "Hải quan khu vực VII: Phát hiện, xử lý 485 vụ vi phạm pháp luật hải quan",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcU8xNF9QNnVaS1p6NGdhUFNFdDRERmtDaFJPQVRDRmx2dEFZNDFrMnI5OVktQ0x5ckpzOF91YmRtaGxnZ2g2NW1zQkgzRU92dUhuNnlXRlNBcll6RjJBTHBuVzI4Q0RaQ3VENjEyOTFmbUxOWnFXWVJVdERMbHJRRUF2SlpMNDh0aWdCWFVVZmpYUEVEVjFKQzlVNmI4SWxNUkY0WkxjclJJREZvcmE4OUtDTi15c3pi?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "time": "Sun, 06 Dec 2026"
+    },
     {
       "title": "Thu ngân sách hải quan bứt tốc chặng cuối năm 2026: Nhiều điểm sáng vượt chỉ tiêu pháp lệnh",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa1NHbVYtaU5oXzMwMWgtXzhsZnNnUkUyZWFkZnA4LXJtcUJUUjNJWEN5T2NCaGpLLTFUWGp1ZHFvRDFDaUVXWmh3Z3prNGpDdVJFTzBYOGtYRDZOQ3E2OWhuaHVyNzZFZm9QSXlEb2JTN3I0UVg3NkhGR0lHRkVfVi1HY1V6aDE3cnhYelVUQlFyb1BPUkc3dG5UYTRlTFpzVzNRcDgwTjlRR2pzUWFvOW1MMDRDX3E4by15NTB0U0FjTXhIS3Q1RXhkQQ?oc=5",
@@ -15,22 +21,16 @@
       "time": "Sun, 06 Dec 2026"
     },
     {
-      "title": "Hải quan khu vực I: Tổng kim ngạch xuất nhập khẩu tăng 91,8% so với cùng kỳ",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdHV3Q3k2YkgyUkpWZ2o3c3M3aEllc2MyUkhsaklfbWt4WXFjcllYZnZIclpjR1lJMTFfN3JiU1ZscEpXS3ljZmd5MDNoMFZEUWsyU2pDc056ZWVxSHdPNTJzLVZ4bVE5dFVGdlJoME5uTk5YVlowX0JiQ1JNUE5HRGw4X0tBT3kyemI2R2otZURUNGFvU3R4cE9KYWp0Y2stT2VTcnpHX2xFRWh1QVFBV2R6a3BHeFdZRW1RUw?oc=5",
-      "source": "thuonghieucongluan.com.vn",
-      "time": "Thu, 03 Dec 2026"
+      "title": "Hải quan khu vực X: Tạo thuận lợi cho doanh nghiệp, thu ngân sách vượt chỉ tiêu phấn đấu",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXFtYkJ2dEdHNDhJYzNYQmNlVlVZcG04NWZBNWFTRUZ4UW9PY1dxQlNuMHJBSlRkNzNQc1ozcWl6UTI1LVBaZ3JGTU1xMTQ1WWtob2FHZktHUlpQeGlsWWttSXdLckhXQ1hvenEyaE9OTThQcDVYcC1pU0dHbWo3YmphbHBrcVJlbjNQb0wwSTFWZGFGLXZVVHlGYTVKN2FKQlhHWi1HV0RhbklzS3ZtbndfNTk2QkNVbFFDODNvYm0tNTdBajIyd2FLTXdUVFVHOUl6RkhB?oc=5",
+      "source": "Thời báo Tài chính Việt Nam",
+      "time": "Fri, 04 Dec 2026"
     },
     {
       "title": "Hải Phòng: Kim ngạch xuất nhập khẩu năm 2026 ước tăng 15,6%",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUtCMEVTem9BS3dnUGlLUnMwRjJYVzZuMXNWOGhNVkhTUXNKWUlkM3hGcjVnOTY5d2hURUQ2Rm9KN3NTMUlWbkJEZnplVkJyRms1bXlEUTlIUDZvbDI4OTJzYVZDSGIwQjJhdFQ3ZnNMYWpaM2NxVjVPV19EMjRiRFpiYjY4OUVHNllqTXFZSlppSHZNWHgtWjdaU1pWNHhn?oc=5",
       "source": "Vietnam+ (VietnamPlus)",
       "time": "Thu, 03 Dec 2026"
-    },
-    {
-      "title": "Hải quan khu vực X: Tạo thuận lợi cho doanh nghiệp, thu ngân sách vượt chỉ tiêu phấn đấu",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXFtYkJ2dEdHNDhJYzNYQmNlVlVZcG04NWZBNWFTRUZ4UW9PY1dxQlNuMHJBSlRkNzNQc1ozcWl6UTI1LVBaZ3JGTU1xMTQ1WWtob2FHZktHUlpQeGlsWWttSXdLckhXQ1hvenEyaE9OTThQcDVYcC1pU0dHbWo3YmphbHBrcVJlbjNQb0wwSTFWZGFGLXZVVHlGYTVKN2FKQlhHWi1HV0RhbklzS3ZtbndfNTk2QkNVbFFDODNvYm0tNTdBajIyd2FLTXdUVFVHOUl6RkhB?oc=5",
-      "source": "Thời báo Tài chính Việt Nam",
-      "time": "Fri, 04 Dec 2026"
     }
   ],
   "agri": [
@@ -47,16 +47,16 @@
       "time": "Sat, 05 Dec 2026"
     },
     {
-      "title": "Giá nông sản hôm nay 6/12: Cà phê giảm thêm 500 đồng/kg, giá tiêu vững mốc 130.000 đồng/kg",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSzNXVi1zNjl1a1B5elRicXl3cndJR3NfUEtjc2t4SzdINWx3MWdZLWF5TDVza2U2MVZuWlVmQ2tFNjlVaE5reU45bDVGVHlKazU0eDgya1l3UDhXQ3BRTlBnWVYzcWdzTWNJcVhQWm5IbEdKSlNiSHVPYmJfNnJlRGVDTVdYTUxxVFNtMlp6U0p3cE9GeW9sT2pIamgyNTBQSVp2M25KUzYxSnpwb0RmVnNfd1I2eURPT1ItVEhMR3pVNlFxVEpnWGpB?oc=5",
-      "source": "Báo Dân Việt",
-      "time": "Sun, 06 Dec 2026"
-    },
-    {
       "title": "Xuất khẩu gạo sang Trung Quốc tăng mạnh trong 11 tháng năm 2026",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQblpXS0s0QVg3S3huTjc0YlJvSHpSRlhfSHJIcjJYZlc3U3dfUzF3d0RZVTQ4Y3loS09DSFp4bU1mTEotYmREaDVLdWdBdE5KVzRvbDJiSWpKal9sVWloWkRIa3I5VXNiVEFQVTdCSUJIOEF1dm1ZZkE1SFZoUUNHODBQenc0dVFodmRKOFV1TjV2eEpWMHdCeUppUkdGNFlNXzhOTW1LQXE?oc=5",
       "source": "Laodong.vn",
       "time": "Thu, 03 Dec 2026"
+    },
+    {
+      "title": "Giá nông sản hôm nay 6/12: Cà phê giảm thêm 500 đồng/kg, giá tiêu vững mốc 130.000 đồng/kg",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSzNXVi1zNjl1a1B5elRicXl3cndJR3NfUEtjc2t4SzdINWx3MWdZLWF5TDVza2U2MVZuWlVmQ2tFNjlVaE5reU45bDVGVHlKazU0eDgya1l3UDhXQ3BRTlBnWVYzcWdzTWNJcVhQWm5IbEdKSlNiSHVPYmJfNnJlRGVDTVdYTUxxVFNtMlp6U0p3cE9GeW9sT2pIamgyNTBQSVp2M25KUzYxSnpwb0RmVnNfd1I2eURPT1ItVEhMR3pVNlFxVEpnWGpB?oc=5",
+      "source": "Báo Dân Việt",
+      "time": "Sun, 06 Dec 2026"
     }
   ],
   "textile": [
@@ -79,10 +79,10 @@
       "time": "Mon, 16 Nov 2026"
     },
     {
-      "title": "Dệt may Việt Nam: Gỡ điểm nghẽn nguyên liệu để khai thác lợi thế FTA",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMzJVRlRfTzJ3SUhuV2hvU1A5anA3NkJPMnQzdUtkOTBOYjdTeHRpU2paWmd0d1p1X0diQUJyeWtfSHdUajhKNjVUXzhiX0NfZlQ5NzNQWHRRN096dC1iNjFQaWFSME9oZDl1Z0tqT0VjTC1XdEtkWHJLZ0RKV0FVV0FWUEFrc2MzbTlrZnBDT2VOMVI0d2VDQWNhejhJU1dBVkVXeTVyd1R0dFc0N3NyWHRHeG0?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "time": "Mon, 16 Nov 2026"
+      "title": "Xuất khẩu dệt may 7 tháng đạt trên 27 tỷ USD, duy trì đà tăng trưởng",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWgySzBtM0liNE56RzUwN1FBQU1ydnRQdjJPWERFZGVuVEY3emotNHFVV1JfQXcxamJrbjZ3MmQyblRFQWRaa3FBZWpVMVhCZDE3STBwTElWVlBlVUZPb3Z1dG84ZjdRcFo5RFZ5NEl4RTdqRl9DTXZhM00xcmoxNEpuYk1RZDJDQmdtWVBEM29tN21ESUdfc3V1OFF3Z0l3R2VRb0pIejFNaElQOWdz?oc=5",
+      "source": "Vietnam+ (VietnamPlus)",
+      "time": "Sun, 09 Aug 2026"
     }
   ],
   "machinery": [
@@ -127,6 +127,13 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX0lkM1FYZFA0S2ZORDFCelQtRTdyVUlQbjNKS3k1QjN6UGZBMTFGUGp0RVZZSjhaNzlrRGVELWdoU2dsOWR0d0c2VVFxT3dqVnBvMUFGSGJsWjRJd25uZzYwXzNKaVd4SjFWOE5hUEJEWVRGU3N4alFpX1RXclZhT20wN2EyOS0zOU9zWTFPZEplUWs4c1BMMnRYVnA3ejVfTW5UREZ5TmZlel9wNVNZ?oc=5"
     },
     {
+      "code": "thuonghieucongluan.com.vn",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Cục Hải quan: Buôn lậu, gian lận thương mại trong tháng 11 vẫn diễn biến phức tạp",
+      "effective": "Tue, 01 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX0JqWXA0eXZRVkpuRlpqbXFkbGg2ZWRlVTJESUNOUnZ1eXZYLWItalVUY3U3TXVzRnJMSHBGLVQ3OTc1bnVFLTMzU01MajI0ajlQaDQ2RlpfWTFZXzFHXzFYMXlVckpyM1pfdHZPUWYwWnFNRE5MZjlScnoyTGJEc1pVQTczLWRpa0lIWTdtaThLRnViU3FydXl1TGVJb2dmWW1LdU8tSE82eVVCOWt1bUkxenFxYnUya2l2UnBhN1VJVnRW?oc=5"
+    },
+    {
       "code": "moit.gov.vn",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Cục Xuất nhập khẩu thông tin quy định mới của Trung Quốc đối với đăng ký doanh nghiệp xuất khẩu, ...",
@@ -139,13 +146,6 @@
       "summary": "Các trường hợp hàng hóa xuất khẩu đã thông quan vẫn bị kiểm tra xuất xứ",
       "effective": "Sat, 28 Nov 2026",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdG9TMnBsNXR0RUo0VW9ncGE1N2pRNHl1R0VDMTFDcnRxdGprM2dRdWFzZjc3eHhBcVQ4enBSeHFQazlvc0k2Z25BSXV2djRLTm1TWEpLRllTU0ZQdUFWajlOSE40X2dORENmeGJZQmlreDg0Umlvb1BWTHRRZlVGRkpjWEM5RWsxMGVHQmJpR0R6ZTlYQkoxRGhBc3ZKLURMT0E?oc=5"
-    },
-    {
-      "code": "Thuonghieucongluan.com.vn",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Cục Hải quan thông tin về thuế nhập khẩu bổ sung với thiết bị tháp điện gió nhập khẩu",
-      "effective": "Thu, 19 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPR3o2RExFRThPN0lxdlFGQW5ibVdVSU9FVW1iS3gzVjREQ0VUWi1HLTA1WFFReTdNTHNnY0I3V3d5Vk9IS1BrUV9EMGtzUHhETDBfd1VQa0szTDg4WC1yRlp5OGJVOGZXTmJDOVdQYWktbkluUVRRajdWYW1aMEV0SFplNlBySENrSkkxeHlzSXN5a3BWdXhhOGFLRXVYVk96ZDlVcllqOWFjNnJKT2hTa1VSVmVLekdITlMwZnNrdHR2R2lEamFfWElFSHg?oc=5"
     }
   ]
 }

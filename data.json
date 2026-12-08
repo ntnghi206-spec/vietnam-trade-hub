@@ -1,12 +1,12 @@
 {
-  "updated_at": "08/12/2026 • 20:11 GMT+7",
+  "updated_at": "09/12/2026 • 01:56 GMT+7",
   "rates": {
     "usd_vnd": 26003,
     "eur_vnd": 28255,
     "cny_vnd": 3893
   },
-  "policy_updated_at": "08/12/2026",
-  "policy_timestamp": 1796735490,
+  "policy_updated_at": "09/12/2026",
+  "policy_timestamp": 1796756164,
   "macro": [
     {
       "title": "Hải quan dừng làm thủ tục xuất nhập khẩu của hai doanh nghiệp nợ thuế hơn 51 tỷ đồng",
@@ -27,13 +27,38 @@
       "time": "Tue, 08 Dec 2026"
     },
     {
-      "title": "Chính sách hải quan mới: Tăng minh bạch, mở rộng dư địa tận dụng FTA",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMTl6Y2pKeUxybjRZZmFkLUo2cE1pOGI2b0ZpWDRtRHhsb19NU2x1TldjbGx3cUtkMWRCQUlDMHE1bEdESnRfeWRJT1pWcG9lSGVvY0hiZzZCcHpwU0tYS0V3SUtCbTVWcWVDYWxDRlVpYkpOWi1TY1VKY0RZNmRqWjNYalkwYWkyNXRRam5JRE1pdmZVaWNtTXFOaTJyalRtQmVLTlNrdnhxTkphREdfMTFhOA?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
+      "title": "Quản lý hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử, những quy định mới Doanh nghiệp cần biết",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbDFpeVdvMU1TLS0zMnRQbkludlVHOHhPenF3R09mbDJIVUJUSWg1QUd0ZlBfVUZ5WHdjano1enJPeThZWmVTdXR3NzlkYjhKY3A3aDl4RkpveWFxekVjQlhzUXZ2R0pweGdjbkVXOFpEZnFVWEg2WHFGVDVoSmJCWVBNRllveGs5TE1RRll5WE5JQjBXendqMzJnTWVRUWVsczRFeUpGQ0tNVnZMTmtZREZkRDU0SlNLOW9EeVItQm9jQUpRRl9qQjNnN2MyM0Q2TXU0SEdHYUNRdVp6UW1iZnI2SFZWNEZadGZSa0RkcEZ4ODdCdGZN?oc=5",
+      "source": "lamdong.gov.vn",
       "time": "Mon, 07 Dec 2026"
     }
   ],
-  "agri": [],
+  "agri": [
+    {
+      "title": "Giá nông sản hôm nay 8/12: Hồ tiêu giữ đỉnh, cà phê phục hồi, gạo ổn định",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWjVLUXpFajJiUmh4cmtJNkQtYi1GbUpqb19sUkl6cFd6b09SX0d3SG9LbU5mNzlYZHE0dy1WVTFIaGE4WGt2cl90SmFSYlN1TVktMlY3dVB3QVJFM2FFQ0lHV2pvT1o2ZG91UTlPSDFfNnZoMmpsZ3lpSzhrVWs0ZFhvQnQtT3BQOExhOUdMcG1LOEpBVWd5cmw0WTUzVGhzVU1ucWVUbEtibWstYmtldG1pU3k?oc=5",
+      "source": "Tạp chí Thương trường",
+      "time": "Tue, 08 Dec 2026"
+    },
+    {
+      "title": "Giá nông sản hôm nay 8/12: Cà phê bật tăng tới 1.000 đồng/kg, giá tiêu đi ngang",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTI5RWRMcGpDellxVlM4SHdkVUdrNWd1Z1N3ZDdhRzRWRHA4U3hxeW8tSjk1TVItQ1ZLRTZNd2FyX1hKQ0hNQ2k3aGVkbVZXNU9QcEdNekFSU05VNHM2cE94MDczbGNsNmI0a2x5STJVZ21tLWFNbzZlMXNaZDVaZlNhYXFIOHdRb1lNeVRYc3RIRGlpNWlmQ2dBdm9wUFBRMFhjTEpjRXAxVWJLbzE3d1ltS2FpVjdSaG5Z?oc=5",
+      "source": "Báo Dân Việt",
+      "time": "Tue, 08 Dec 2026"
+    },
+    {
+      "title": "Giá cà phê hôm nay 8/12 'quay xe lao dốc' với tâm lý bi quan, Giá tiêu đồng loạt tăng mạnh; Lý do Trung Quốc tăng mạnh nhập nông sản Việt",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQM09ZWFVFeVRQN1Z4NFlVOWhPUUw2TUhMbm1ETXV1VkU0LTZVcjlSbWpKRE5reXlNMEJCZG1WQkt4cTR0a3Zjei1OTEl2eVU3SWc4UXhrZEhuNE1PbFFXbjZPR2o4eDEzSGh3QUI3ZDBmWWdYb3p6b1p4UG1lM2N2eFFydV9sbV9mZ0pwRjNCNkJaUmY1MHNYb3hjNDNhcC1waEVXNTVzRFJKVjF2RUFfZHNhNHdwYXZFYm1WczVwcDhVczFlcTFWNnNld1A0bEZ4TXBYal9kZjBBOUkzbHFIc2hCX2Y4VlZ4RU9xMg?oc=5",
+      "source": "Vietnam.vn",
+      "time": "Tue, 08 Dec 2026"
+    },
+    {
+      "title": "Vì sao Trung Quốc tăng mạnh nhập nông sản Việt?",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV09PSmRzc2hqZ0JpRnI1aG9zaS1Pd3llM1hUR3VMTThLNGd3VDBYV255NGNGMGZjT3lmMkM2ZTAwek5SVGtHMlk5YW93NHM2dzcxZy1vZHpqZFp3dVpfTUFzcUtGMTJidVRCaW5GMmhtOEw2RGUyY0NmQ3dtQ29oWmdDSzhuVV9n?oc=5",
+      "source": "VnExpress",
+      "time": "Sat, 05 Dec 2026"
+    }
+  ],
   "textile": [
     {
       "title": "[eMagazine] Từ sợi đến vải: Bài toán xuất xứ CPTPP và bước chuyển của ngành dệt may Việt Nam",
@@ -95,6 +120,13 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMTl6Y2pKeUxybjRZZmFkLUo2cE1pOGI2b0ZpWDRtRHhsb19NU2x1TldjbGx3cUtkMWRCQUlDMHE1bEdESnRfeWRJT1pWcG9lSGVvY0hiZzZCcHpwU0tYS0V3SUtCbTVWcWVDYWxDRlVpYkpOWi1TY1VKY0RZNmRqWjNYalkwYWkyNXRRam5JRE1pdmZVaWNtTXFOaTJyalRtQmVLTlNrdnhxTkphREdfMTFhOA?oc=5"
     },
     {
+      "code": "Tạp chí Điện tử Luật sư Việt Nam",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Xử lý vướng mắc của doanh nghiệp liên quan đến cấp Giấy chứng nhận xuất xứ hàng hóa",
+      "effective": "Tue, 08 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQkNLa2FzMllydmxVbm1mT1ZhUEZzdUx2VnJlaDIxSHVMVlBCa1h2TWppTVdRS2lHa3RhSEQ3S0xYZTd0RTlSbnE1NGJ1OVdLajdkazFlX0hSZ01BbUE0UllxVERTaUVVa0xKd3ZmSzhEY3RVTGpYbHlyaVJEMldLc3F2Ti05emItcE9WLTZSUUdpY0FDd2JXXzhkc2ExVUhIX2kxeWY4N3U4TGNzQVlvbWRR?oc=5"
+    },
+    {
       "code": "Cổng thông tin đài tiếng nói Việt Nam",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Xử lý dứt điểm vướng mắc cấp Giấy chứng nhận xuất xứ hàng hóa cho doanh nghiệp",
@@ -114,13 +146,6 @@
       "summary": "Xử lý vướng mắc của doanh nghiệp liên quan đến cấp Giấy chứng nhận xuất xứ hàng hóa",
       "effective": "Tue, 08 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSUZEemEwRnlEd2RDVHppZzVuRFdGTmR2YU56ZnVqRVNfc3dUWHhnSHo5SlExZlJhTXJwaWhDVkpaSmtNOGdwQUlUcWFnWjgxU0xfRDJlRUdIaURqNlI5dkxLSmZrNy1wQU5VYUl6STFickxOajZTSV9EdXlRSVU1RllDcHlqN2dfcF9YNDhBOTZKTDRRUVNtLXU4dzZEU3Bta1FLeGNCN0U3MnVuV3ZSZWEzT3Y0bFh1RG40TmpYbWw2WHlfUmZPeUF3?oc=5"
-    },
-    {
-      "code": "LuatVietnam",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Bản tin dành cho Kế toán tuần từ 30/11 - 06/12/2026",
-      "effective": "Mon, 07 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVZtQ29KSmw4eDBnNE5OQlFfUFBkYVNCVmRtd2hLZFppMmgtZmVLcUxuVDVhUTNnemQ0LThLdGlqUi1nYlNBaElBV1dXcndERzRsTUV0YkZTNEdBN3M5M0piaVlpN3NlSlkwOHJIdDhYakthdW1MVm1wR3I0d253S1drTkFEckJHcjRUS25KWEE0cGtIZS0td1BCVnZTdWN1UWJ0UXJ1WXlPbE5nWjEwVUZn?oc=5"
     }
   ]
 }

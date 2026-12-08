@@ -1,18 +1,24 @@
 {
-  "updated_at": "08/12/2026 • 08:02 GMT+7",
+  "updated_at": "08/12/2026 • 14:11 GMT+7",
   "rates": {
     "usd_vnd": 26003,
     "eur_vnd": 28255,
     "cny_vnd": 3893
   },
   "policy_updated_at": "08/12/2026",
-  "policy_timestamp": 1796691757,
+  "policy_timestamp": 1796713871,
   "macro": [
     {
-      "title": "Xuất nhập khẩu qua địa bàn Hải quan XIV tăng hơn 26%",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT2FmeVJUeERlSzQ0UGs1TEFvWFc4ckh2am55M2otQnlRZDJwNUlFV3duRmg4SURGR05sTFhlNjc1dWFUdkNBVHlqZktRS21wdThTV3RsSHRSenJsektrYloweWRSVGppUmp1ZTRMZGFWQnpHNWpjajVQZEdiTTRnZWktNTRSZ2wwVUVuWm5kbEpjUTRudG5VZTZkbGpZUQ?oc=5",
+      "title": "Hải quan dừng làm thủ tục xuất nhập khẩu của hai doanh nghiệp nợ thuế hơn 51 tỷ đồng",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTVdTdTluaGFfR3JRSTRuODlSMDM0b0RNRTMzcDdNR254VnJnQ3Q1d0lUcnA5emRMTUtSNjNmUnZpNDhBSmVrZ0szbk1OVHdpQ2pucVJxbHNWMENHV3kyeXNVMHhTUnhyRWZLNHR5Z0tSaVZLZ2NkUGlHUFVyaFlIVXdnVGNjUlY4eEFINzQzWjFlR0U3clVZRmZhcTVmcnFwb3JsT1hhcGJHU3c3Z2R3dFYtWWFfYTlnWVQ0ZzVJSlRZc1g2ajBPR3BB?oc=5",
       "source": "Thời báo Tài chính Việt Nam",
-      "time": "Mon, 07 Dec 2026"
+      "time": "Tue, 08 Dec 2026"
+    },
+    {
+      "title": "Dữ liệu thống kê xuất khẩu hàng hóa tháng 11/2026 - Tạp chí Kinh tế",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDc1SkpzaDFuWlJuSnY5eG9FS18wUlBNaWhwTHlVTEdPckx6b3VuelhERnhKODQ1ejEwQWJIT0F5bnFWWjJNRXdQaG9BbUZ2V2VLdnJKNzZSdGZTN3Y5QVN5bHc2aXNQemdSU2Jxd2VsUlZLZzFPUmhNSTBrRGk4TWdBQlA4ai1WSTNHQlJlOTlnUFZVUnlCdVRDelFaTUZzR1lGaDUzRHM?oc=5",
+      "source": "Tạp chí Kinh tế - Tài chính Online",
+      "time": "Tue, 08 Dec 2026"
     },
     {
       "title": "Chính sách hải quan mới: Tăng minh bạch, mở rộng dư địa tận dụng FTA",
@@ -25,20 +31,20 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONkpBV2ZpRzJISXBxUC1sTllCMURlWjRqTkpGYnR2ODhWLTlIVmJYWGVqV0pQc204YUprQ29SNDFkOXk4a3hPOEtfQlVuNXJjdHZRLVl1eDVZZF9Lb3MyeGdNUXhCR3hsTENDZ0E2OHJpNS1LRVlDZXZTQVNIZlhjOERiTVl4M1I5a1R3bFNLakJ4Smx0dU9UaUNiWQ?oc=5",
       "source": "Mekong ASEAN",
       "time": "Mon, 07 Dec 2026"
-    },
-    {
-      "title": "Hải quan Thái Bình nỗ lực thu ngân sách vượt chỉ tiêu phấn đấu - Tạp chí Kinh tế",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTUJ3VHlNMnR6OU9wR1gxZ0RDNzRLR2ljanBWX0I0b0Ffa1prSElUR0dVY2xEQmdnUVZnaktZaEh3RVpyZm5UOFZJVWJSbThBYWFrdkU3WGlRczMyd1RoME9PbWExWFF4QTdESE8zem0tdFNaUm0xRXZ1cXVlUkk1YkVJeUNOaVN4SV9MOFhZUHpJdFJCTkJJdUd3RzVKcDJPbzlDckFfdHBMUnB2NE5hdU5yMlh2Rmd3dmc?oc=5",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "time": "Mon, 07 Dec 2026"
     }
   ],
   "agri": [
     {
-      "title": "Giá nông sản hôm nay 6/12: Hồ tiêu giữ mốc 130.000 đồng/kg, cà phê tiếp tục giảm",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMm40TDVoVW81anRoRlZtZ0dPeWlEUkphcHVqSV9BdXJ2eHJFWkE1ZUhmSlVDdGFkODZmSHdOeVZYbDFMNXZPTG52ZlAzQ3ZGbEotWmhZcDV0SEdfcTZaSG5hV0ZPdDYxbHE0U0RtRjNuNnZfNmFJZUZWUUhCOGdfODVhT1NIZnJiZEMwTXhLTUlodzJOdGNEY2tRMEVVN3NHSEJuQ1dHWUtCZmhjdFBoSUxBX1FPQVdrY0NEdA?oc=5",
+      "title": "Giá nông sản hôm nay 8/12: Hồ tiêu giữ đỉnh, cà phê phục hồi, gạo ổn định",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWjVLUXpFajJiUmh4cmtJNkQtYi1GbUpqb19sUkl6cFd6b09SX0d3SG9LbU5mNzlYZHE0dy1WVTFIaGE4WGt2cl90SmFSYlN1TVktMlY3dVB3QVJFM2FFQ0lHV2pvT1o2ZG91UTlPSDFfNnZoMmpsZ3lpSzhrVWs0ZFhvQnQtT3BQOExhOUdMcG1LOEpBVWd5cmw0WTUzVGhzVU1ucWVUbEtibWstYmtldG1pU3k?oc=5",
       "source": "Tạp chí Thương trường",
-      "time": "Sun, 06 Dec 2026"
+      "time": "Tue, 08 Dec 2026"
+    },
+    {
+      "title": "Giá nông sản hôm nay 8/12: Cà phê bật tăng tới 1.000 đồng/kg, giá tiêu đi ngang",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTI5RWRMcGpDellxVlM4SHdkVUdrNWd1Z1N3ZDdhRzRWRHA4U3hxeW8tSjk1TVItQ1ZLRTZNd2FyX1hKQ0hNQ2k3aGVkbVZXNU9QcEdNekFSU05VNHM2cE94MDczbGNsNmI0a2x5STJVZ21tLWFNbzZlMXNaZDVaZlNhYXFIOHdRb1lNeVRYc3RIRGlpNWlmQ2dBdm9wUFBRMFhjTEpjRXAxVWJLbzE3d1ltS2FpVjdSaG5Z?oc=5",
+      "source": "Báo Dân Việt",
+      "time": "Tue, 08 Dec 2026"
     },
     {
       "title": "Vì sao Trung Quốc tăng mạnh nhập nông sản Việt?",
@@ -51,12 +57,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQblpXS0s0QVg3S3huTjc0YlJvSHpSRlhfSHJIcjJYZlc3U3dfUzF3d0RZVTQ4Y3loS09DSFp4bU1mTEotYmREaDVLdWdBdE5KVzRvbDJiSWpKal9sVWloWkRIa3I5VXNiVEFQVTdCSUJIOEF1dm1ZZkE1SFZoUUNHODBQenc0dVFodmRKOFV1TjV2eEpWMHdCeUppUkdGNFlNXzhOTW1LQXE?oc=5",
       "source": "Laodong.vn",
       "time": "Thu, 03 Dec 2026"
-    },
-    {
-      "title": "Thị trường nông sản: Giá càphê lao dốc, gạo Việt Nam chịu áp lực",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTk50WWg3QXp3dWJwMGJZNTZEOWJ3VjIzY3RTQkFiVDVqdkdkRm9hM1hJOXhfYXRrTG5NRVh2UzF5ckdSSTRsTjJWVnR6TlEyeTVhUVZFMzBIdHpfOTQwZ0wtWDVBWTBkc1VWbnMwNkNaTXR3MXRrRFltQi10cGd1Z05sYWhTTnpYTWc5NUVDcnhET2FvdlQ0Tk1oNFVuOXFkVENLdzhVS0c?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "time": "Sun, 22 Nov 2026"
     }
   ],
   "textile": [
@@ -67,22 +67,22 @@
       "time": "Sat, 05 Dec 2026"
     },
     {
-      "title": "Gỡ điểm nghẽn nguyên phụ liệu để ngành dệt may tận dụng hiệu quả các FTA",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUS1QbWE5cFBTdmV1Mk9NN25jVkRiMFpLTWs2bG5iNzhMb0FSaEhjVjVuTHhUMUdBSGFjR0tFM2lxWllOcHZVclBQUEtKNkVRNnktdnN5QXFhNHdZdGswbUVQVUU1TzdyRlpMQUhfSWpaQm51U1NJT29ybWUtR2lpSkJDaVN3Mmg2TGFYOU85NXZEZVZ1YTRaTEdLVUNJY1RuQVMwU0JWVFFkTGctVm96NjdFR2xLWkMy?oc=5",
-      "source": "Tạp chí Thương trường",
-      "time": "Mon, 16 Nov 2026"
-    },
-    {
       "title": "Trung Quốc tăng tốc mua một mặt hàng, Việt Nam thu về hơn 4,33 tỷ USD",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3NYcktvZFI2QzZYY3NaOHlTVUJRVFV1QVNYY3dET28xQlBjeHMtTURibE52MzktZV9XaUVvSkw4S2dTeGFERkhCTk1hNkExX0NSU0dhd2M4N2pNVVphUVpvb3RYTXNDMHgyejVUOGJZN3hQTXBXdW9FNFB5MU1QNmszeUtJb0dVZEFjUnR6ekZPVzUybnNJdEdmbjdwLW1CT2NFanhZd0J4MWNCSFE?oc=5",
       "source": "CafeBiz",
       "time": "Mon, 30 Nov 2026"
     },
     {
-      "title": "Xuất khẩu dệt may 7 tháng đạt trên 27 tỷ USD, duy trì đà tăng trưởng",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWgySzBtM0liNE56RzUwN1FBQU1ydnRQdjJPWERFZGVuVEY3emotNHFVV1JfQXcxamJrbjZ3MmQyblRFQWRaa3FBZWpVMVhCZDE3STBwTElWVlBlVUZPb3Z1dG84ZjdRcFo5RFZ5NEl4RTdqRl9DTXZhM00xcmoxNEpuYk1RZDJDQmdtWVBEM29tN21ESUdfc3V1OFF3Z0l3R2VRb0pIejFNaElQOWdz?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "time": "Sun, 09 Aug 2026"
+      "title": "Gỡ điểm nghẽn nguyên phụ liệu để ngành dệt may tận dụng hiệu quả các FTA",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUS1QbWE5cFBTdmV1Mk9NN25jVkRiMFpLTWs2bG5iNzhMb0FSaEhjVjVuTHhUMUdBSGFjR0tFM2lxWllOcHZVclBQUEtKNkVRNnktdnN5QXFhNHdZdGswbUVQVUU1TzdyRlpMQUhfSWpaQm51U1NJT29ybWUtR2lpSkJDaVN3Mmg2TGFYOU85NXZEZVZ1YTRaTEdLVUNJY1RuQVMwU0JWVFFkTGctVm96NjdFR2xLWkMy?oc=5",
+      "source": "Tạp chí Thương trường",
+      "time": "Mon, 16 Nov 2026"
+    },
+    {
+      "title": "Dệt may Việt Nam: Gỡ điểm nghẽn nguyên liệu để khai thác lợi thế FTA",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMzJVRlRfTzJ3SUhuV2hvU1A5anA3NkJPMnQzdUtkOTBOYjdTeHRpU2paWmd0d1p1X0diQUJyeWtfSHdUajhKNjVUXzhiX0NfZlQ5NzNQWHRRN096dC1iNjFQaWFSME9oZDl1Z0tqT0VjTC1XdEtkWHJLZ0RKV0FVV0FWUEFrc2MzbTlrZnBDT2VOMVI0d2VDQWNhejhJU1dBVkVXeTVyd1R0dFc0N3NyWHRHeG0?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "time": "Mon, 16 Nov 2026"
     }
   ],
   "machinery": [
@@ -120,18 +120,18 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMTl6Y2pKeUxybjRZZmFkLUo2cE1pOGI2b0ZpWDRtRHhsb19NU2x1TldjbGx3cUtkMWRCQUlDMHE1bEdESnRfeWRJT1pWcG9lSGVvY0hiZzZCcHpwU0tYS0V3SUtCbTVWcWVDYWxDRlVpYkpOWi1TY1VKY0RZNmRqWjNYalkwYWkyNXRRam5JRE1pdmZVaWNtTXFOaTJyalRtQmVLTlNrdnhxTkphREdfMTFhOA?oc=5"
     },
     {
-      "code": "LuatVietnam",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Bản tin dành cho Kế toán tuần từ 30/11 - 06/12/2026",
-      "effective": "Mon, 07 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVZtQ29KSmw4eDBnNE5OQlFfUFBkYVNCVmRtd2hLZFppMmgtZmVLcUxuVDVhUTNnemQ0LThLdGlqUi1nYlNBaElBV1dXcndERzRsTUV0YkZTNEdBN3M5M0piaVlpN3NlSlkwOHJIdDhYakthdW1MVm1wR3I0d253S1drTkFEckJHcjRUS25KWEE0cGtIZS0td1BCVnZTdWN1UWJ0UXJ1WXlPbE5nWjEwVUZn?oc=5"
-    },
-    {
       "code": "Thời báo Tài chính Việt Nam",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Luật số 11/2026/QH16: Tạo thuận lợi thương mại, thúc đẩy doanh nghiệp tận dụng ưu đãi FTA",
       "effective": "Sat, 05 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONkh4NFdMUndmZ3VvVFZLOTlFVU1PTW5YTmNrNFZuVmZ3dU0yYTBSS0tJOXh5bll5TnNSaDNsM0pkeWRPd2ExVEh5R3BOYzVSN0FtN0t4b0Y3UHNZTW9lWDNMTXN2dmEyMFI0X3p6cnh3bV9NeEV5QThVZG5mcF92LWxfMUhMdHc2aUNVMzl3d0txZFhKMUlrdlBZZG8xalp0NUw2UnVhaE5HbVFRaDlJTkt2WEF5MHBOUUloRjR2Qm9FSmMxWnZkZmF4MkY5aEgxYTh1V2pQaw?oc=5"
+    },
+    {
+      "code": "LuatVietnam",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Bản tin dành cho Kế toán tuần từ 30/11 - 06/12/2026",
+      "effective": "Mon, 07 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVZtQ29KSmw4eDBnNE5OQlFfUFBkYVNCVmRtd2hLZFppMmgtZmVLcUxuVDVhUTNnemQ0LThLdGlqUi1nYlNBaElBV1dXcndERzRsTUV0YkZTNEdBN3M5M0piaVlpN3NlSlkwOHJIdDhYakthdW1MVm1wR3I0d253S1drTkFEckJHcjRUS25KWEE0cGtIZS0td1BCVnZTdWN1UWJ0UXJ1WXlPbE5nWjEwVUZn?oc=5"
     },
     {
       "code": "moit.gov.vn",

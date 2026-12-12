@@ -1,13 +1,19 @@
 {
-  "updated_at": "12/12/2026 • 20:07 GMT+7",
+  "updated_at": "13/12/2026 • 02:00 GMT+7",
   "rates": {
     "usd_vnd": 26086,
     "eur_vnd": 28155,
     "cny_vnd": 3898
   },
-  "policy_updated_at": "12/12/2026",
-  "policy_timestamp": 1797080854,
+  "policy_updated_at": "13/12/2026",
+  "policy_timestamp": 1797102006,
   "macro": [
+    {
+      "title": "Hải quan khu vực I: Triển khai đồng bộ các giải pháp quản lý rủi ro, hỗ trợ doanh nghiệp",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUDZnS2JfOUo4YWtMbTFYNVZEUUdWRmt2OWRnV3VzQlBVUWVIOWNPTlZWMHN3a3VJTDFpQnp1UlhaR1pyZ3lUbGxqSUhlbUp1dkhialN2NWZBRmFkZFpjdkNTX0NEWnFnbTRDSW1aWFF2d3ZDcTdfSXkyc2s1Z0NaNjl6RUxHRjlUNGlkc0xXRWxUSVVSYldYTE9ZMkN4V0dLdVg2cnNJZVZlTUV6cW5aRE1wY0NYQVpjQVNkcEQ5QmhQV1ZTUUYzcmJQTG9wQQ?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "time": "Sat, 12 Dec 2026"
+    },
     {
       "title": "Chi cục Hải quan khu vực V: Kim ngạch xuất nhập khẩu vượt 300 tỷ USD",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQamVVNHJMV2c4bmZESEthQ1Vibk0xZkJFdUQxZ0oxZ0R3eEtwZndGWm5qbXBPdU1lQ2N5QU1EVGY4aHdZM0JfTGtFbWZKTlB0TnZ5YTV4bV9jeHdJVjVYZTF1YnBfaGdVQUU1OGlfdEEweWphOUZlS2dLRHFsS0w3VTdSdktPbDVwOXphSmZyYmRmQW53WUI3Vi15WVprM3BwblpQY3ZMMDVSTUk?oc=5",
@@ -18,12 +24,6 @@
       "title": "Chi cục Hải quan khu vực V: Kim ngạch xuất nhập khẩu vượt 300 tỷ USD",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSDhXUVZpOEdQWTFrLTkxZFJBMmdLQTUzQThJcGFuZlpiQklpVUdWdUsxekQzNnRJMUlLRDVySUcwVHJJREp0X19hX3F3Rzk1YXRNOENibmlCb0d5dmJTTEdwQXllV3ZEeFZNdkVsMVBXb0pGaDN1UHhfcGdmZTdGV3RZbTRleU9zbnJTSDdVeUpsTkg4TEVrZXhCc2dBNmRUYmEySmV3aw?oc=5",
       "source": "Báo Tiền Phong",
-      "time": "Sat, 12 Dec 2026"
-    },
-    {
-      "title": "Kim ngạch xuất nhập khẩu qua Chi cục Hải quan khu vực V lần đầu vượt mốc 300 tỷ USD",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRFg0cEZ2UEZ2VXVSZlE2elZaTlZBYmdyN2hXRmZHV0ZwMFItNjlla1J5Qml3MzZVRjdHRm52Z1A4RENTWWNJUFBPY2JwanViQkE5UXR4eFpLUkdQQW4tUzlVTmZVbWlhQmcyalk1MDhmUVh5NkxIakNGbktHQlgzdlRYeThuamFOLUpCdGpaUjk4Q0Z5VC1acjYwR3NMOVdqNnU2UGFjaHlzQndDa2RVTXJFaG0zT1NIdnAxajFFSHI5dDR0V1lHN0FR?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
       "time": "Sat, 12 Dec 2026"
     },
     {
@@ -67,16 +67,16 @@
       "time": "Sat, 05 Dec 2026"
     },
     {
-      "title": "Xuất khẩu dệt may 7 tháng đạt trên 27 tỷ USD, duy trì đà tăng trưởng",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWgySzBtM0liNE56RzUwN1FBQU1ydnRQdjJPWERFZGVuVEY3emotNHFVV1JfQXcxamJrbjZ3MmQyblRFQWRaa3FBZWpVMVhCZDE3STBwTElWVlBlVUZPb3Z1dG84ZjdRcFo5RFZ5NEl4RTdqRl9DTXZhM00xcmoxNEpuYk1RZDJDQmdtWVBEM29tN21ESUdfc3V1OFF3Z0l3R2VRb0pIejFNaElQOWdz?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "time": "Sun, 09 Aug 2026"
-    },
-    {
       "title": "Trung Quốc tăng tốc mua một mặt hàng, Việt Nam thu về hơn 4,33 tỷ USD",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3NYcktvZFI2QzZYY3NaOHlTVUJRVFV1QVNYY3dET28xQlBjeHMtTURibE52MzktZV9XaUVvSkw4S2dTeGFERkhCTk1hNkExX0NSU0dhd2M4N2pNVVphUVpvb3RYTXNDMHgyejVUOGJZN3hQTXBXdW9FNFB5MU1QNmszeUtJb0dVZEFjUnR6ekZPVzUybnNJdEdmbjdwLW1CT2NFanhZd0J4MWNCSFE?oc=5",
       "source": "CafeBiz",
       "time": "Mon, 30 Nov 2026"
+    },
+    {
+      "title": "Xuất khẩu dệt may 7 tháng đạt trên 27 tỷ USD, duy trì đà tăng trưởng",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWgySzBtM0liNE56RzUwN1FBQU1ydnRQdjJPWERFZGVuVEY3emotNHFVV1JfQXcxamJrbjZ3MmQyblRFQWRaa3FBZWpVMVhCZDE3STBwTElWVlBlVUZPb3Z1dG84ZjdRcFo5RFZ5NEl4RTdqRl9DTXZhM00xcmoxNEpuYk1RZDJDQmdtWVBEM29tN21ESUdfc3V1OFF3Z0l3R2VRb0pIejFNaElQOWdz?oc=5",
+      "source": "Vietnam+ (VietnamPlus)",
+      "time": "Sun, 09 Aug 2026"
     },
     {
       "title": "Tái cấu trúc nguồn cung, thỏa mãn quy tắc xuất xứ CPTPP",
@@ -115,9 +115,9 @@
     {
       "code": "Thuonghieucongluan.com.vn",
       "scope": "Quy định XNK & Hải quan",
-      "summary": "Xuất nhập khẩu thực phẩm: Gỡ nút thắt từ khâu kiểm tra chuyên ngành",
-      "effective": "Fri, 11 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTVktcE1QZl81aDFLMGl6QzloVHE1cjV0bDE1WEFMTTJFQTBQdEZqa2J4bzN6cTd3YjQwd1NqVGhVdWplMmdTUDBEanJFdjI1VnlMOEFERUpjclItMmlzTjFBRnVPVm8xYks4QTZsTVVFZVR3VU5heUV3TVI0YnMzQ3JER3Z2blNsb3hhN3Jpbk5IMHZUQzhYXzdGcFBvLVI0dmRMYTNleGlFS0ZENzBKSWFybw?oc=5"
+      "summary": "Chính phủ yêu cầu xử lý vướng mắc cấp C/O trước ngày 12/12",
+      "effective": "Wed, 09 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTXlyeDFvR0FiLVRHUWh2NXFCZUl1c28wdzI1X0F5MUlyOUdzeGZILXhxZmJsYzIwOThIdktKUDI3VnVKVGloQk9KREpBMUlReGRBa0x2SGtVSEI3R1hlTFFEdEY2a2s3WWJhVEc1WWQ5Qi1Tbk51VVhYcHVZanpDUW5LR2dWQm1adk01M1BmaTBOV1JzOWJWaExhaVNWQ1BRNzcxWmJscWg?oc=5"
     },
     {
       "code": "petrotimes.vn",
@@ -141,11 +141,11 @@
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUUg5NUxVaUdpR2RiUFZoWnlrMlRkNHNjS2U4WGp5NWdzWi1YYVQ2TzhFM0lQTWV0dHYxVmxSMVoxMzl3XzIyZXFpSE5NTmtPaUh4TzUxd3NRdUc3N2wwcllFUm9vdkNIaEY2QzJpajBTblpTNG9vTVF2TllJV2ZSRHhmOEZxTFM3Umc?oc=5"
     },
     {
-      "code": "moit.gov.vn",
+      "code": "Tạp chí Điện tử Luật sư Việt Nam",
       "scope": "Quy định XNK & Hải quan",
-      "summary": "Cục Xuất nhập khẩu thông tin quy định mới của Trung Quốc đối với đăng ký doanh nghiệp xuất khẩu, ...",
-      "effective": "Thu, 12 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQkhGQkFFeDQxalZFTHd3T3MxVDAyWHA1T0xvMDhVLXByamJrcUEwTmpmMEotUHVqTFlIbEZCemJyRXVlYjZpcXdvY0RGTnMxMmNTS1hYZTV6R3Fob1diZ1g3TTVKdFl1aERvU0duZEN1RndYN1hCMVlkZXFhTkdwc2FKclk1Nl9qTC1KMzdPOERVNzNlQk9VaFZNeXdLTGt3WHpLNU9ZSmRvdzNOLUNpSmsyNTRtSFNkUlhUZ1BiQmNGaWVOcUlvMnRXeXh5ZnU2UE1LSGJ3S3BMMFR0eGJEb1I3ZDB6Z0tBMHBHMkNPdkJLdktLV0E?oc=5"
+      "summary": "Các trường hợp hàng hóa xuất khẩu đã thông quan vẫn bị kiểm tra xuất xứ",
+      "effective": "Sat, 28 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdG9TMnBsNXR0RUo0VW9ncGE1N2pRNHl1R0VDMTFDcnRxdGprM2dRdWFzZjc3eHhBcVQ4enBSeHFQazlvc0k2Z25BSXV2djRLTm1TWEpLRllTU0ZQdUFWajlOSE40X2dORENmeGJZQmlreDg0Umlvb1BWTHRRZlVGRkpjWEM5RWsxMGVHQmJpR0R6ZTlYQkoxRGhBc3ZKLURMT0E?oc=5"
     }
   ]
 }

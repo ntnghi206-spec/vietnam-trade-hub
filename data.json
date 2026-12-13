@@ -1,13 +1,19 @@
 {
-  "updated_at": "13/12/2026 • 02:00 GMT+7",
+  "updated_at": "13/12/2026 • 08:32 GMT+7",
   "rates": {
-    "usd_vnd": 26086,
-    "eur_vnd": 28155,
-    "cny_vnd": 3898
+    "usd_vnd": 26075,
+    "eur_vnd": 28145,
+    "cny_vnd": 3894
   },
   "policy_updated_at": "13/12/2026",
-  "policy_timestamp": 1797102006,
+  "policy_timestamp": 1797125561,
   "macro": [
+    {
+      "title": "Kim ngạch xuất nhập khẩu trên địa bàn Chi cục Hải quan khu vực V quản lý lần đầu tiên vượt mốc 300 tỷ USD",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ3g4cl90a0VlYWRQcXJTZmd0VjkzSDJZQ3JrNUMzbnJwZ3gwb0dMdzNLQmtjUTJmRXRrYWFXT2lOLS1kcUYyOVZ0QjUwZ0puandncGpfV1JrbkxyeGxXeno4NWwxdzRTWnhzTllXcndvOWlQQ0lmbF9QSXFETXpxb3hVY21mbzZTTGJlZTh1NTlPeXJJbFdtMEh3RUpxNVREU0RJWXNqeEVTaGZvU1o4X1AtN2FobzByckZZTlV5MGJ6WUVLX3R6ank2WWJ2dw?oc=5",
+      "source": "Báo Pháp Luật Việt Nam",
+      "time": "Sat, 12 Dec 2026"
+    },
     {
       "title": "Hải quan khu vực I: Triển khai đồng bộ các giải pháp quản lý rủi ro, hỗ trợ doanh nghiệp",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUDZnS2JfOUo4YWtMbTFYNVZEUUdWRmt2OWRnV3VzQlBVUWVIOWNPTlZWMHN3a3VJTDFpQnp1UlhaR1pyZ3lUbGxqSUhlbUp1dkhialN2NWZBRmFkZFpjdkNTX0NEWnFnbTRDSW1aWFF2d3ZDcTdfSXkyc2s1Z0NaNjl6RUxHRjlUNGlkc0xXRWxUSVVSYldYTE9ZMkN4V0dLdVg2cnNJZVZlTUV6cW5aRE1wY0NYQVpjQVNkcEQ5QmhQV1ZTUUYzcmJQTG9wQQ?oc=5",
@@ -15,30 +21,24 @@
       "time": "Sat, 12 Dec 2026"
     },
     {
-      "title": "Chi cục Hải quan khu vực V: Kim ngạch xuất nhập khẩu vượt 300 tỷ USD",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQamVVNHJMV2c4bmZESEthQ1Vibk0xZkJFdUQxZ0oxZ0R3eEtwZndGWm5qbXBPdU1lQ2N5QU1EVGY4aHdZM0JfTGtFbWZKTlB0TnZ5YTV4bV9jeHdJVjVYZTF1YnBfaGdVQUU1OGlfdEEweWphOUZlS2dLRHFsS0w3VTdSdktPbDVwOXphSmZyYmRmQW53WUI3Vi15WVprM3BwblpQY3ZMMDVSTUk?oc=5",
+      "title": "Cục Hải quan: Xuất nhập khẩu 11 tháng năm 2026 tăng 35,2%, đạt 1,14 nghìn tỷ USD",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGVEUGpXOVJnNS1Qb3FnRmRMMlNVTjdVQng3LWVMVW8tczg0RDlhNXlWWGNBM0Q1TTlDVjVfcWpBcGRUWUJLanplUEc4dkRWbG9ZLVVyb0NWSS1nTUdOWHNaaUJabFhxMDhGcmNiZ3lwQmJjeFdsUlJ0RFE0X3VmWWFVNFlKSjF6ZXk3dWg3emNwaTZnSHAyWFZjSmtwcXBIdkxBTmk3TGxldWxFempRRlRVNGxEVF9z?oc=5",
       "source": "Tạp chí Công Thương",
-      "time": "Sat, 12 Dec 2026"
+      "time": "Fri, 11 Dec 2026"
     },
     {
       "title": "Chi cục Hải quan khu vực V: Kim ngạch xuất nhập khẩu vượt 300 tỷ USD",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSDhXUVZpOEdQWTFrLTkxZFJBMmdLQTUzQThJcGFuZlpiQklpVUdWdUsxekQzNnRJMUlLRDVySUcwVHJJREp0X19hX3F3Rzk1YXRNOENibmlCb0d5dmJTTEdwQXllV3ZEeFZNdkVsMVBXb0pGaDN1UHhfcGdmZTdGV3RZbTRleU9zbnJTSDdVeUpsTkg4TEVrZXhCc2dBNmRUYmEySmV3aw?oc=5",
       "source": "Báo Tiền Phong",
       "time": "Sat, 12 Dec 2026"
-    },
-    {
-      "title": "Nhập khẩu nông lâm thủy sản đạt 48,93 tỉ USD trong 11 tháng năm 2026",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT19PQUxaTTY4djhvRFpmd01ocU1RbGQ2NXFVWHpNcVVJNEQycGNfY1diNm5QT0hDaHFiNjF6b1lxZ2xxT3ctc05zalR4dGF4M0ZjS3lwS3ZldEdudnczMDdGUDBYSERRSkpnNlEzc1NqWGlFdnh2dTdtRzJwMjVCOUhabDJKeWp3cWdOeTFzT3ZtWS1iTFN3eEVTM3c4ZlVWWFJOUW1fSTZLM1VLcmdz?oc=5",
-      "source": "Laodong.vn",
-      "time": "Sat, 12 Dec 2026"
     }
   ],
   "agri": [
     {
-      "title": "Giá nông sản hôm nay 12/12: Hồ tiêu tăng nhẹ, cà phê lao dốc, gạo nguyên liệu giảm",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdVltaEJzcGlka0FJTFJuVXdFN3pOcXN2TnNKWVp1MWVZcWotaHNRRDFBTHlpZXFYRjVVZnhqdzVrN28yZWkyTXpKWkZZbU9XamF5dVpTMUVhX3ZoM1pBNWlvakFCeGtzZC1qWTdCMUJ0SnFhcjY5S2tMbVFtVDdwWGVmTkZjMXBCVl9CZHFrMmZjLVdnYkxIZVgtZUlQb25ERUV6TmhmSjN1Y3FFNWp3TWs0ZnZReXdod3I2N0dqNXU?oc=5",
+      "title": "Giá nông sản hôm nay 13/12: Cà phê giảm sâu, hồ tiêu đi ngang, giá lúa biến động nhẹ",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS0Zwa1hrM0hESktXNVpLNjFYVDBKcHhQcDVNcDAyT2lSQnlMdHpmZHF0Nl9JSy1mSGUtWjdOQlpHajdTdkFwdG1Oc1hham9wRU9sRkxRNERNZVUzOU1uT0hoTG11MFVuMUpHdFB1TTRReVRRTXk0MVNGeFpOQ0JUMHVpS2g5LXdVdDFJY0J5ZTMtT2lsRWFQa0NBZUJKcG50ZDZ5U0F3M01VdkV3TU1adGN1V1FldTFROGVQNDdxUXJOTzg?oc=5",
       "source": "Tạp chí Thương trường",
-      "time": "Sat, 12 Dec 2026"
+      "time": "Sun, 13 Dec 2026"
     },
     {
       "title": "Thị trường nông sản: Giá càphê lao dốc, gạo Việt Nam chịu áp lực",
@@ -127,18 +127,18 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGR1MzNUSmVIMklkOWVzd0t5cjJ4Tk1WY1BCVjk1YjJ1Rk9PcnJQTlJ4MkF0MzlqQXFsX1Jna3N1N2hFVTN0VjA4emlILXRMSGtpWTF4MmJMdVV3ZFdkX3lIZGdoNzZOelpwVWEzMm5qdVROSGQyUzBTOTlUanIzakJKcm91aTRZRy1CUnRjZkk3dUVDR0NhRkQ5UjlxUQ?oc=5"
     },
     {
-      "code": "Vietnam+ (VietnamPlus)",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Phân cấp cấp C/O: Tạo thuận lợi cho doanh nghiệp xuất nhập khẩu",
-      "effective": "Fri, 11 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVWtsWXhaWFNEeVZsRFpDSHB0QUlCUE5nTW1POXBSMHltUlRvdkNBOVg4SXd1YVhfOEJfZm5qTTFyN1RKeEk5c1MwOC1mNkhhVmVZcXM0LUdCTFRpR3BzSXV6ejRGSV8wb3JiQ05fR2QyVDUtejRjN3BEbmM0cUtyR2hJSXFYcEhmdDFPQU1DYzN2N0pLeWdRZ2FWT3h3NXJld0lSSDFnYw?oc=5"
-    },
-    {
       "code": "Vietnam.vn",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Nâng cao hiệu quả thực thi các quy định về xuất xứ hàng hóa",
       "effective": "Fri, 11 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUUg5NUxVaUdpR2RiUFZoWnlrMlRkNHNjS2U4WGp5NWdzWi1YYVQ2TzhFM0lQTWV0dHYxVmxSMVoxMzl3XzIyZXFpSE5NTmtPaUh4TzUxd3NRdUc3N2wwcllFUm9vdkNIaEY2QzJpajBTblpTNG9vTVF2TllJV2ZSRHhmOEZxTFM3Umc?oc=5"
+    },
+    {
+      "code": "Vietnam+ (VietnamPlus)",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Phân cấp cấp C/O: Tạo thuận lợi cho doanh nghiệp xuất nhập khẩu",
+      "effective": "Fri, 11 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHVqS2FsSEQ3ZFNROTJlN3JsQTdOSHEyMXJhSkVvUHE0NmFBc0lQWHZQdkVudFFaVHZUS2Z3aTVSNm9nNHdQYVZEMVZvSlhrMVd3cm1VeWp1cDhSeFJ4UmZVUk5yT3A5M1NNMld1cEdNZ3IwSzk4OEFyM2ZIdmRrNkxsZUJwSHpJOVIzSm5MNWlOWnZmNWlZU05YaGd1WlhJWVZ2OGNKNA?oc=5"
     },
     {
       "code": "Tạp chí Điện tử Luật sư Việt Nam",

@@ -1,12 +1,12 @@
 {
-  "updated_at": "14/12/2026 • 20:49 GMT+7",
+  "updated_at": "15/12/2026 • 02:20 GMT+7",
   "rates": {
     "usd_vnd": 26076,
     "eur_vnd": 28131,
     "cny_vnd": 3899
   },
-  "policy_updated_at": "14/12/2026",
-  "policy_timestamp": 1797256167,
+  "policy_updated_at": "15/12/2026",
+  "policy_timestamp": 1797276022,
   "macro": [
     {
       "title": "Hải quan khu vực VIII: Phát hiện, xử lý 661 vụ vi phạm trong năm 2026",
@@ -21,24 +21,24 @@
       "time": "Mon, 14 Dec 2026"
     },
     {
-      "title": "Cục Hải quan: Xuất nhập khẩu 11 tháng năm 2026 tăng 35,2%, đạt 1,14 nghìn tỷ USD",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGVEUGpXOVJnNS1Qb3FnRmRMMlNVTjdVQng3LWVMVW8tczg0RDlhNXlWWGNBM0Q1TTlDVjVfcWpBcGRUWUJLanplUEc4dkRWbG9ZLVVyb0NWSS1nTUdOWHNaaUJabFhxMDhGcmNiZ3lwQmJjeFdsUlJ0RFE0X3VmWWFVNFlKSjF6ZXk3dWg3emNwaTZnSHAyWFZjSmtwcXBIdkxBTmk3TGxldWxFempRRlRVNGxEVF9z?oc=5",
-      "source": "Tạp chí Công Thương",
-      "time": "Fri, 11 Dec 2026"
-    },
-    {
       "title": "Xuất nhập khẩu Việt Nam – Malaysia lập kỷ lục năm 2026",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeWVJT0xPbndwQUFGZzQzMnNUbnVnSFlSNlQ1Z1VuRDdnSzNjTS00dXFkNktwMEJDeXk2SF9tTVJCaUowOEZIMzZvZlJibFBzaU5zcTdPZV9zOVFPN1E3S1lhUkF1VWY3S2JpOWJWaFRYc3Y3bWdsUlkzRjQ1X3VuRnQzTUVONGw2RzhvWnhsMA?oc=5",
       "source": "Mekong ASEAN",
       "time": "Mon, 14 Dec 2026"
+    },
+    {
+      "title": "Cục Hải quan: Xuất nhập khẩu 11 tháng năm 2026 tăng 35,2%, đạt 1,14 nghìn tỷ USD",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGVEUGpXOVJnNS1Qb3FnRmRMMlNVTjdVQng3LWVMVW8tczg0RDlhNXlWWGNBM0Q1TTlDVjVfcWpBcGRUWUJLanplUEc4dkRWbG9ZLVVyb0NWSS1nTUdOWHNaaUJabFhxMDhGcmNiZ3lwQmJjeFdsUlJ0RFE0X3VmWWFVNFlKSjF6ZXk3dWg3emNwaTZnSHAyWFZjSmtwcXBIdkxBTmk3TGxldWxFempRRlRVNGxEVF9z?oc=5",
+      "source": "Tạp chí Công Thương",
+      "time": "Fri, 11 Dec 2026"
     }
   ],
   "agri": [
     {
-      "title": "Giá cà phê hôm nay 14/12 robusta mất mốc 2.700 USD/tấn, đà giảm sâu sớm chững lại? Trung Quốc dự báo giảm mạnh tiêu thụ dầu mỏ, ít hơn thời Covid-19",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZzBERGVyUVFzZGVoemZMX081SXEzc3ZQdmNZbXZNUy02c090RERGcTI0dl9abmZyU3loNm1WdFFTM2taNXBjY2lJS21ET3N2S1NjdHoyRk9ESkRQZUpEZ1hXSkRYbHBpanhxX3VhQUxUWWRaM2tjWGF0V1U1dWtWTXAwRGxRYkRiWUZBcVpFYVUzR3BycTZwaE1pa1F0VkZ6YWgySG1jbXpRREVndmJFUHFrcnB2Uk9TY1VFV1M5UGJjaHUtVTNSNXdvQ3RiMk9DbkF2UnIwTEdXTk0wSUIxdU82M29SNFQxaUFJdllPZTlDY25BeXJaSTZGNnk?oc=5",
-      "source": "Vietnam.vn",
-      "time": "Mon, 14 Dec 2026"
+      "title": "Bản tin thị trường hàng hóa ngày 13/12/2026: Vàng bạc biến động, nhiều nông sản chịu áp lực giảm giá",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaTVsWkZneTJJaWN0REk3Q0pEaTFuNlFEZTJSOXhkYXJjRVZreTZBMml0b0dGVGtsc0NzdldoOU1TWEZxanJUMVd3QWEwbFhCNW1YUEtfbk91dTVGZVRjbmNWd19aVkRxQTdNa2VwS3F4U3dabnNkdWxzclRLRDZwb19hc1luWHJ4Wl9GVUJ3a1ExbzdYSzROdXRJRGM3cFRYRzlGb2RnVzZIczFyZW56WEZhWnowU1UwZTNER2N3LWxVUFhRck0zaXcyTF9uM085ZS1fR0tOTW1tbFE?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "time": "Sun, 13 Dec 2026"
     },
     {
       "title": "Giá nông sản hôm nay 13/12: Cà phê giảm sâu, hồ tiêu đi ngang, giá lúa biến động nhẹ",
@@ -47,16 +47,16 @@
       "time": "Sun, 13 Dec 2026"
     },
     {
-      "title": "Bản tin thị trường hàng hóa ngày 13/12/2026: Vàng bạc biến động, nhiều nông sản chịu áp lực giảm giá",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaTVsWkZneTJJaWN0REk3Q0pEaTFuNlFEZTJSOXhkYXJjRVZreTZBMml0b0dGVGtsc0NzdldoOU1TWEZxanJUMVd3QWEwbFhCNW1YUEtfbk91dTVGZVRjbmNWd19aVkRxQTdNa2VwS3F4U3dabnNkdWxzclRLRDZwb19hc1luWHJ4Wl9GVUJ3a1ExbzdYSzROdXRJRGM3cFRYRzlGb2RnVzZIczFyZW56WEZhWnowU1UwZTNER2N3LWxVUFhRck0zaXcyTF9uM085ZS1fR0tOTW1tbFE?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "time": "Sun, 13 Dec 2026"
+      "title": "Giá cà phê hôm nay 14/12 robusta mất mốc 2.700 USD/tấn, đà giảm sâu sớm chững lại? Trung Quốc dự báo giảm mạnh tiêu thụ dầu mỏ, ít hơn thời Covid-19",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZzBERGVyUVFzZGVoemZMX081SXEzc3ZQdmNZbXZNUy02c090RERGcTI0dl9abmZyU3loNm1WdFFTM2taNXBjY2lJS21ET3N2S1NjdHoyRk9ESkRQZUpEZ1hXSkRYbHBpanhxX3VhQUxUWWRaM2tjWGF0V1U1dWtWTXAwRGxRYkRiWUZBcVpFYVUzR3BycTZwaE1pa1F0VkZ6YWgySG1jbXpRREVndmJFUHFrcnB2Uk9TY1VFV1M5UGJjaHUtVTNSNXdvQ3RiMk9DbkF2UnIwTEdXTk0wSUIxdU82M29SNFQxaUFJdllPZTlDY25BeXJaSTZGNnk?oc=5",
+      "source": "Vietnam.vn",
+      "time": "Mon, 14 Dec 2026"
     },
     {
-      "title": "Giá càphê trong nước giảm sâu, mất mốc 70.000 đồng mỗi kg",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS3BZUTFscnktOTMwaUw1dE9qdlpzVEExU1lFVnM3WXU3RHZ2QWU1ZjcxMElKc21qcVBoSFRXWGVUSGZKMGlJcHpEWEZhUzBBYmU2dUh2MGlXWGVpbkVYV1B2UXVweG43Zm81dmNBZW9WejdSRFU1eUo4SGowZnFOYjNRREtLYUdreEtwM2FZT2JpMkFpVkJNa2d3RTNnenc?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "time": "Sun, 13 Dec 2026"
+      "title": "Giá nông sản hôm nay 12/12: Cà phê giảm sâu tới 1.300 đồng/kg, hồ tiêu đi ngang",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYXVnRlFrU1lTcVdzeFB3ekRGNVZkdHdRV2xPMHp5QnJWODU4ZldlQldwUWx3QmRiQjNWSkZBSTliOHdXVE5ZaHczcGVDNGVudmpNN2ZLcFlPTzctQ2t6bXpneENGUW9iUmpVQ3R2Q2RuM1ZQcllxVVVLM0dJODBzYTlPZXdfbjFRellNZnRfd1FINUdWMV8tTFZPd1JuYmxJakJPdlVfTmh3QTAwY08zMy1xVGFacWdUUE1F?oc=5",
+      "source": "Báo Dân Việt",
+      "time": "Sat, 12 Dec 2026"
     }
   ],
   "textile": [
@@ -73,16 +73,16 @@
       "time": "Sun, 09 Aug 2026"
     },
     {
-      "title": "Tái cấu trúc nguồn cung, thỏa mãn quy tắc xuất xứ CPTPP",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdi1hQ3lKRGs2QXZpNFJzWDVPeUtsLTdrYl9NU3hsWk5FanVNbWp0a3pRRUdPeVRoSXRqUHRLbldpRHFTLWFSLWNiamFTZkk5RWlqbW9Ka3FzaHl5YU5zSnlWUk56TGt0RVkxRGJoVkxaSWl6VHZfbF9MSmtiQmdWcHdkU1Q0bHVFYThUSnd0aWo?oc=5",
-      "source": "Baodautu.vn",
-      "time": "Mon, 05 Oct 2026"
-    },
-    {
       "title": "Trung Quốc tăng tốc mua một mặt hàng, Việt Nam thu về hơn 4,33 tỷ USD",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3NYcktvZFI2QzZYY3NaOHlTVUJRVFV1QVNYY3dET28xQlBjeHMtTURibE52MzktZV9XaUVvSkw4S2dTeGFERkhCTk1hNkExX0NSU0dhd2M4N2pNVVphUVpvb3RYTXNDMHgyejVUOGJZN3hQTXBXdW9FNFB5MU1QNmszeUtJb0dVZEFjUnR6ekZPVzUybnNJdEdmbjdwLW1CT2NFanhZd0J4MWNCSFE?oc=5",
       "source": "CafeBiz",
       "time": "Mon, 30 Nov 2026"
+    },
+    {
+      "title": "Tái cấu trúc nguồn cung, thỏa mãn quy tắc xuất xứ CPTPP",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdi1hQ3lKRGs2QXZpNFJzWDVPeUtsLTdrYl9NU3hsWk5FanVNbWp0a3pRRUdPeVRoSXRqUHRLbldpRHFTLWFSLWNiamFTZkk5RWlqbW9Ka3FzaHl5YU5zSnlWUk56TGt0RVkxRGJoVkxaSWl6VHZfbF9MSmtiQmdWcHdkU1Q0bHVFYThUSnd0aWo?oc=5",
+      "source": "Baodautu.vn",
+      "time": "Mon, 05 Oct 2026"
     }
   ],
   "machinery": [
@@ -120,13 +120,6 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3hHSGxpV0NTVjhOdHoxWlNDbmkybHBjTFBvc24yc3p4cnFYY1p5VVpNNy1aMFNaQmFuOGpzT1VVSnNVZ05lNDZHdjI4c25JaWhEWW9USENXN2FUYjdMc2RlYzlubTBHQmZOcVp3OXhtRmwzZnNTdXVLQUgzaGt1SjdvNU5nZkpSQUQ5QlBRUmJuUDFrUnYwLU5qS29WMUpMUk15TnpBY3VKdGs0Qm0yazhDUkpJbU4teG5KaG1pc2dNVmYzQ3pYY3JuT1gyeWc?oc=5"
     },
     {
-      "code": "Vietnam+ (VietnamPlus)",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Phân cấp cấp C/O: Tạo thuận lợi cho doanh nghiệp xuất nhập khẩu",
-      "effective": "Fri, 11 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVWtsWXhaWFNEeVZsRFpDSHB0QUlCUE5nTW1POXBSMHltUlRvdkNBOVg4SXd1YVhfOEJfZm5qTTFyN1RKeEk5c1MwOC1mNkhhVmVZcXM0LUdCTFRpR3BzSXV6ejRGSV8wb3JiQ05fR2QyVDUtejRjN3BEbmM0cUtyR2hJSXFYcEhmdDFPQU1DYzN2N0pLeWdRZ2FWT3h3NXJld0lSSDFnYw?oc=5"
-    },
-    {
       "code": "thuonghieucongluan.com.vn",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Chính phủ yêu cầu xử lý vướng mắc cấp C/O trước ngày 12/12",
@@ -141,11 +134,18 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGR1MzNUSmVIMklkOWVzd0t5cjJ4Tk1WY1BCVjk1YjJ1Rk9PcnJQTlJ4MkF0MzlqQXFsX1Jna3N1N2hFVTN0VjA4emlILXRMSGtpWTF4MmJMdVV3ZFdkX3lIZGdoNzZOelpwVWEzMm5qdVROSGQyUzBTOTlUanIzakJKcm91aTRZRy1CUnRjZkk3dUVDR0NhRkQ5UjlxUQ?oc=5"
     },
     {
-      "code": "Tạp chí Điện tử Luật sư Việt Nam",
+      "code": "Vietnam+ (VietnamPlus)",
       "scope": "Quy định XNK & Hải quan",
-      "summary": "Các trường hợp hàng hóa xuất khẩu đã thông quan vẫn bị kiểm tra xuất xứ",
-      "effective": "Sat, 28 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdG9TMnBsNXR0RUo0VW9ncGE1N2pRNHl1R0VDMTFDcnRxdGprM2dRdWFzZjc3eHhBcVQ4enBSeHFQazlvc0k2Z25BSXV2djRLTm1TWEpLRllTU0ZQdUFWajlOSE40X2dORENmeGJZQmlreDg0Umlvb1BWTHRRZlVGRkpjWEM5RWsxMGVHQmJpR0R6ZTlYQkoxRGhBc3ZKLURMT0E?oc=5"
+      "summary": "Phân cấp cấp C/O: Tạo thuận lợi cho doanh nghiệp xuất nhập khẩu",
+      "effective": "Fri, 11 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVWtsWXhaWFNEeVZsRFpDSHB0QUlCUE5nTW1POXBSMHltUlRvdkNBOVg4SXd1YVhfOEJfZm5qTTFyN1RKeEk5c1MwOC1mNkhhVmVZcXM0LUdCTFRpR3BzSXV6ejRGSV8wb3JiQ05fR2QyVDUtejRjN3BEbmM0cUtyR2hJSXFYcEhmdDFPQU1DYzN2N0pLeWdRZ2FWT3h3NXJld0lSSDFnYw?oc=5"
+    },
+    {
+      "code": "moit.gov.vn",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Cục Xuất nhập khẩu thông tin quy định mới của Trung Quốc đối với đăng ký doanh nghiệp xuất khẩu, ...",
+      "effective": "Thu, 12 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQkhGQkFFeDQxalZFTHd3T3MxVDAyWHA1T0xvMDhVLXByamJrcUEwTmpmMEotUHVqTFlIbEZCemJyRXVlYjZpcXdvY0RGTnMxMmNTS1hYZTV6R3Fob1diZ1g3TTVKdFl1aERvU0duZEN1RndYN1hCMVlkZXFhTkdwc2FKclk1Nl9qTC1KMzdPOERVNzNlQk9VaFZNeXdLTGt3WHpLNU9ZSmRvdzNOLUNpSmsyNTRtSFNkUlhUZ1BiQmNGaWVOcUlvMnRXeXh5ZnU2UE1LSGJ3S3BMMFR0eGJEb1I3ZDB6Z0tBMHBHMkNPdkJLdktLV0E?oc=5"
     }
   ]
 }

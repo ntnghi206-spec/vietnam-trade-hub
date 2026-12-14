@@ -1,24 +1,18 @@
 {
-  "updated_at": "14/12/2026 • 08:26 GMT+7",
+  "updated_at": "14/12/2026 • 15:09 GMT+7",
   "rates": {
     "usd_vnd": 26076,
     "eur_vnd": 28131,
     "cny_vnd": 3899
   },
   "policy_updated_at": "14/12/2026",
-  "policy_timestamp": 1797211599,
+  "policy_timestamp": 1797235797,
   "macro": [
     {
-      "title": "Hải quan khu vực VIII tăng thu ngân sách gần 20%, tạo đà cho năm 2027",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU083OEZZei1JaFNxZV84MW5NYkxib09iOEhYZUNMUGdmYUo1aDhkNWdMV19WUHoyYlZWU21nQ25DcjhJWGxBZGQ3SlgyWXQ0MlNMd0x5T1F5NWZIVE9KanJGRXdjQ3ljUWE0QnZoX2FzLS1vT3ZaVVNmVE1tNTB4alYyQWpkUjBvTDBXdENzUlJ5WGZVQkZ3TGhTSmxKazlxSTZnRVBLQlZ0c2hpbGpYZDRaSQ?oc=5",
-      "source": "Thời báo Tài chính Việt Nam",
-      "time": "Sun, 13 Dec 2026"
-    },
-    {
-      "title": "Hải quan khu vực X: Thu ngân sách đến ngày 30/11 đạt 26.561,49 tỷ đồng",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS1doMGRHQnh4eW1SbFJQVlFKX0M5MFBsendCOUdDYWF0Vkswa1NVcnNmTGRkaHRqamRRaFNhaUVwaXVISlZ1QWpRRlBhZnNhTHhjVXRVeWo1WHhZMVA2bmNWeGNkNlBnU21sanZXQllsRzA2UFBQQ1Ezb1pCYnRBY3k0NEJUcG5wM21yekMtNkRaeEUtVjRrQ25CaEFjeUFaMnVsc1pCUVU2UDhObzJpOHZPdUVhUzQ?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "time": "Sun, 13 Dec 2026"
+      "title": "Nhập khẩu quặng từ Lào trong 11 tháng năm 2026 tăng mạnh",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdktnNWI0TFY0cktrZzVsM1IxYmhlYWVtc0tlSjEyR2U4cmFzYmFoay1aMG4xa2owQlBEeHFqcFpQcmdZc09malRpcnE3d19VVzlta20wUlNqZDdqaGUxMGo3SlJwOHdfbzZDcVItUnMzOUFnRHJvb2NZN3JoOVFoSnFqZFh3X0ljdmlJeEdXMUIwSFhv?oc=5",
+      "source": "Mekong ASEAN",
+      "time": "Mon, 14 Dec 2026"
     },
     {
       "title": "Cục Hải quan: Xuất nhập khẩu 11 tháng năm 2026 tăng 35,2%, đạt 1,14 nghìn tỷ USD",
@@ -27,9 +21,15 @@
       "time": "Fri, 11 Dec 2026"
     },
     {
-      "title": "Xuất nhập khẩu tăng tốc, gian lận thương mại dịch chuyển về những vụ việc giá trị lớn",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc2NTREpCNHFOWW5HX1ByR29LYzE2b1BiclhTRzI2LUJPZXg3c1lrVVhHTWRRSmVDNDFsUWFwMnZ4U0NiWE9yWVl3dmhua2NyVlNiclVBTFFibVd4XzMwbkRlaGQ5Ym94N01YNW1BQ0dMYzNjcHVrM0pVM0VpQ25BdWVTYXd6RThCRFhIVG1qV3AtcDdRUTBpNTl0Vjg0b212LTJ6cVBJbkVPUlc4Slk3MkUyTnFoYm5Y?oc=5",
+      "title": "Xuất nhập khẩu của Bắc Ninh, TP.HCM, Phú Thọ vượt 600 tỷ USD, dẫn đầu cả nước",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOG1VZnhGWFNhWFUxYVlMZ2RxRFVZSGt6MmZxY0RnbzFoaUg2MFhiZmJjeFhFNlNENFFFN19vcVFJZ1lXQWlfaktPd1lTTFFSRk96VTJscHRwQkpIUEE2RTVRTGZWSVVwMm9QYlRmU2Y2T1ZXanFDMUotR0hLSnkySTd6RERMTkM2akRqb3N3UFFpVy1lWThhZy1MaXBna21QY3Q1WWpHT2pkZw?oc=5",
       "source": "Baodautu.vn",
+      "time": "Mon, 14 Dec 2026"
+    },
+    {
+      "title": "Hải quan khu vực VIII tăng thu ngân sách gần 20%, tạo đà cho năm 2027",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU083OEZZei1JaFNxZV84MW5NYkxib09iOEhYZUNMUGdmYUo1aDhkNWdMV19WUHoyYlZWU21nQ25DcjhJWGxBZGQ3SlgyWXQ0MlNMd0x5T1F5NWZIVE9KanJGRXdjQ3ljUWE0QnZoX2FzLS1vT3ZaVVNmVE1tNTB4alYyQWpkUjBvTDBXdENzUlJ5WGZVQkZ3TGhTSmxKazlxSTZnRVBLQlZ0c2hpbGpYZDRaSQ?oc=5",
+      "source": "Thời báo Tài chính Việt Nam",
       "time": "Sun, 13 Dec 2026"
     }
   ],
@@ -41,15 +41,15 @@
       "time": "Sun, 13 Dec 2026"
     },
     {
-      "title": "Giá càphê trong nước giảm sâu, mất mốc 70.000 đồng mỗi kg",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS3BZUTFscnktOTMwaUw1dE9qdlpzVEExU1lFVnM3WXU3RHZ2QWU1ZjcxMElKc21qcVBoSFRXWGVUSGZKMGlJcHpEWEZhUzBBYmU2dUh2MGlXWGVpbkVYV1B2UXVweG43Zm81dmNBZW9WejdSRFU1eUo4SGowZnFOYjNRREtLYUdreEtwM2FZT2JpMkFpVkJNa2d3RTNnenc?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "time": "Sun, 13 Dec 2026"
-    },
-    {
       "title": "Giá nông sản hôm nay 13/12: Cà phê giảm sâu, hồ tiêu đi ngang, giá lúa biến động nhẹ",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS0Zwa1hrM0hESktXNVpLNjFYVDBKcHhQcDVNcDAyT2lSQnlMdHpmZHF0Nl9JSy1mSGUtWjdOQlpHajdTdkFwdG1Oc1hham9wRU9sRkxRNERNZVUzOU1uT0hoTG11MFVuMUpHdFB1TTRReVRRTXk0MVNGeFpOQ0JUMHVpS2g5LXdVdDFJY0J5ZTMtT2lsRWFQa0NBZUJKcG50ZDZ5U0F3M01VdkV3TU1adGN1V1FldTFROGVQNDdxUXJOTzg?oc=5",
       "source": "Tạp chí Thương trường",
+      "time": "Sun, 13 Dec 2026"
+    },
+    {
+      "title": "Giá càphê trong nước giảm sâu, mất mốc 70.000 đồng mỗi kg",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS3BZUTFscnktOTMwaUw1dE9qdlpzVEExU1lFVnM3WXU3RHZ2QWU1ZjcxMElKc21qcVBoSFRXWGVUSGZKMGlJcHpEWEZhUzBBYmU2dUh2MGlXWGVpbkVYV1B2UXVweG43Zm81dmNBZW9WejdSRFU1eUo4SGowZnFOYjNRREtLYUdreEtwM2FZT2JpMkFpVkJNa2d3RTNnenc?oc=5",
+      "source": "Vietnam+ (VietnamPlus)",
       "time": "Sun, 13 Dec 2026"
     },
     {
@@ -127,13 +127,6 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGR1MzNUSmVIMklkOWVzd0t5cjJ4Tk1WY1BCVjk1YjJ1Rk9PcnJQTlJ4MkF0MzlqQXFsX1Jna3N1N2hFVTN0VjA4emlILXRMSGtpWTF4MmJMdVV3ZFdkX3lIZGdoNzZOelpwVWEzMm5qdVROSGQyUzBTOTlUanIzakJKcm91aTRZRy1CUnRjZkk3dUVDR0NhRkQ5UjlxUQ?oc=5"
     },
     {
-      "code": "Vietnam.vn",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Nâng cao hiệu quả thực thi các quy định về xuất xứ hàng hóa",
-      "effective": "Fri, 11 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUUg5NUxVaUdpR2RiUFZoWnlrMlRkNHNjS2U4WGp5NWdzWi1YYVQ2TzhFM0lQTWV0dHYxVmxSMVoxMzl3XzIyZXFpSE5NTmtPaUh4TzUxd3NRdUc3N2wwcllFUm9vdkNIaEY2QzJpajBTblpTNG9vTVF2TllJV2ZSRHhmOEZxTFM3Umc?oc=5"
-    },
-    {
       "code": "Vietnam+ (VietnamPlus)",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Phân cấp cấp C/O: Tạo thuận lợi cho doanh nghiệp xuất nhập khẩu",
@@ -146,6 +139,13 @@
       "summary": "Các trường hợp hàng hóa xuất khẩu đã thông quan vẫn bị kiểm tra xuất xứ",
       "effective": "Sat, 28 Nov 2026",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdG9TMnBsNXR0RUo0VW9ncGE1N2pRNHl1R0VDMTFDcnRxdGprM2dRdWFzZjc3eHhBcVQ4enBSeHFQazlvc0k2Z25BSXV2djRLTm1TWEpLRllTU0ZQdUFWajlOSE40X2dORENmeGJZQmlreDg0Umlvb1BWTHRRZlVGRkpjWEM5RWsxMGVHQmJpR0R6ZTlYQkoxRGhBc3ZKLURMT0E?oc=5"
+    },
+    {
+      "code": "vibonline",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Góp ý Dự thảo Thông tư quy định cấp Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa",
+      "effective": "Fri, 27 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMUFnODRodU9VRXRoOGJPN3lqLUM0QVdiT0lvaWpqVjcyYUMyQ1dPZUpuU2lwejd3Qy12ZEJyTUFoTTBJT2N2UHk3ZnlzanA2MXpDX3cxQzRnNVNjOG5UbWZ0d0FIbXdjLUZNblo4WlBwNFZzdTN4V0JnRmd4d29oV1BkVjhNQTZPZ1c1OVprc1o2QTJtSlhsbVVVQW9rU2RpWHljXzFsTVVlVUx4YzhkYU5Vel9NaGdLRHV0Q3kzeUFaSnBlbE5DY3Mtb2VzcGZjQjR3eFVxWGVRWHdaQk9XLUttRQ?oc=5"
     }
   ]
 }

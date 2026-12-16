@@ -1,151 +1,15 @@
 {
-  "updated_at": "16/12/2026 • 08:02 GMT+7",
+  "updated_at": "16/12/2026 • 13:49 GMT+7",
   "rates": {
     "usd_vnd": 26037,
     "eur_vnd": 28004,
     "cny_vnd": 3882
   },
-  "policy_updated_at": "16/12/2026",
-  "policy_timestamp": 1797382936,
-  "macro": [
-    {
-      "title": "Từ 01/3/2027, sàn thương mại điện tử phải cung cấp thông tin đơn hàng xuất nhập khẩu cho cơ quan hải quan vào thời điểm nào?",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPLWtmaW1CVU5DWGNKdDNjMmMyT3YwQjVZanJwNXlFYU1nd0s4VGNLT3pSdEdSajFlQUcxNTRRNDNoQXVtdVg0cWxXQ1c2RUpXNWMwZ2xmc1lJckxENTBfdFlkUnpBUXRGeTdCVFBlNU9EdXcxQ0RWS2hrakZrUzZIc3B6TmtSUm9TaVlkNzNjMXRxdElMSXBVbXliNkl2c1puRnQzOTY1OG1IR3JiNFVBUHF0U01KZ2x0U3hZeG03Ri1iMjExU252SVpVQ3g5SDFKU1Y4TWJ5ZnpkSlFPSHZLNzg4ME9TNmJfSGtaQlBaU3ZRVEhFOGZqcmxtUFEzSEVKX3Fhelo5bU1qSnBYa1R5ag?oc=5",
-      "source": "LuatVietnam",
-      "time": "Tue, 15 Dec 2026"
-    },
-    {
-      "title": "Hải quan khu vực VIII: Phát hiện, xử lý 661 vụ vi phạm trong năm 2026",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNzY4eGpMRGp1SVY2YmNHQmlFbDVmNVpBajhscnh6Q2hiRTM5QVZMYjNma0VrSE1Od1JZRlRDUmduUVJNNnpzdG1Yb1NPWTJOOXMtMXNzbGR4Q2Y3dllGVFlfbHRHeVhGOE9LT0RURjVpNlgwNkpyMFBDYVpIUjlpX0hJVWdTTVU2MXY3Q3BmSS0zTS1fQmROcm1sOHFyWFFYWlJGVFQySjRMNjNrSzAwdWtLYnY?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "time": "Mon, 14 Dec 2026"
-    },
-    {
-      "title": "Thương mại Việt Nam - Trung Quốc lập mốc mới, xuất khẩu tăng hơn 43%",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSF9mdDd6am9QYXh3UmJGSVJ3OUFYd1BoU09wU1BxTkc2cHFLWFRseFFoVlMxZWtnckRoejZNYzRtNUtINGp6aW5ybm00MHlaSUhQNDlzTFREWEp0OU05TGxQZ3RLeXA2TXk4TUtCWkN1MjJray1XSkFtTUxxOWtoQUNUT19mdjJkVEEwM041aW5uWUtrUjlDbzlmOTN0RFBvb1UtUENRbWxNSTVPNkE?oc=5",
-      "source": "Tạp chí Thương trường",
-      "time": "Tue, 15 Dec 2026"
-    },
-    {
-      "title": "Thương mại Việt Nam - Trung Quốc dự báo vượt 350 tỷ USD năm 2026",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTHdMMmlWeDdSbjlNcWVSMkJMekRkM2ZfN0lwUTF2b0tXU2d4U0Jhc2szZmxkVEJnT05XcV9lcnNodTBFWU05V1NQUkpkSVoybGJzajdlcG9lbkUzNU1HWDVJMVZsZUlGVDZWdmpTN1FZT3dVLXFLdmVob0thQ3A4QlJoY2VoeG9nVDlnLVdDTnQ2cTZXdTZNOXNlMjNpTVN0WTJ4d0xDMjBoSjQyYkVGX2hLcGVJZw?oc=5",
-      "source": "Doanh nghiệp và Tiếp thị",
-      "time": "Tue, 15 Dec 2026"
-    }
-  ],
-  "agri": [
-    {
-      "title": "Xuất khẩu nông sản hữu cơ trước những 'luật chơi' mới",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ09UWjNHRlVqaVJ6Z2ZwakxrUGQ1emRHMWVtRlhjM20yYnhpRl8zS3c2VHgtVkF4d0RJQTdvRkRGcmZrdWxLSTMwaGhzcHVlanlNS0lKMlFUQXFtblR5UlA1Qmx5NGx6clJQQnV3dGRoQ3VDQk1kX0JnUlpmUGkyVHppdmdyQmVROVlzU2QxOWJCS2Q0Wl9JVVMwbUVqd1BSWTZkZ21mOGk0aU0?oc=5",
-      "source": "Hangthat.vn",
-      "time": "Tue, 15 Dec 2026"
-    },
-    {
-      "title": "Nông sản hữu cơ Việt Nam: Đa dạng hóa thị trường từ năng lực nội - Tạp chí Kinh tế",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWZVVXltVjNibU9ROGdqeWV2Ymx3cmVBX09UZW80NklJM0NaN0pOdVpLU21oLUwxUmdZVlY0bmlsakRQYzFXREFLY2htZU1ELXM3X1BuemxvcldId015aXQ5ZFlVZ2QwcFRiMzM5OTBUWDY5SU9SekdsMmM1cndUTGZrNnJhd3BuaGtfRC1HLVpFZEJVT2tVMDBYRXVic3pJQXh1OW95Ym0wSDg2QW5xcjUxLTdhVmhHMHVj?oc=5",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "time": "Tue, 15 Dec 2026"
-    },
-    {
-      "title": "Hội nghị giao ban xúc tiến thương mại tháng 12/2026: Hướng tới nâng cao giá trị và năng lực cạnh ...",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRmxqU1lfcFRCLTJpa1FvQUFzNlpUbE9NWFJVNy1CYUZQbFVWZm10bldLWGswZ0VUUk1XQ3ltVXluTGFDU0RRa1FSaEpyNWpPQktNR3UwWmxjNjhkXzYtamFwVFlTeUpTZEl4MW5sSFd3b2lKdnJCS1pWM3NZUzVwcVlkdDBGalRCa2VIeFNxWXgxSE8wNXJlQm42WHF1cl9FdnRxOWx1MkRBaXBsTFFyMjNheWNrWDFoTzMtUkR3cmRELWNtTGVFTDZ6LXpIZ3V6djlyeFl5dnNVZjdxMmt3Z19lSF9PTmdacTNlZ0tEX0F1cE1qdGdSZl95OGZUdlFBU0V3NHJ5SnRUMU0?oc=5",
-      "source": "dangcongsan.vn",
-      "time": "Tue, 15 Dec 2026"
-    },
-    {
-      "title": "Nâng sức cạnh tranh cho nông sản hữu cơ Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWmZBZG52X1c4dWFuLUNpenhaWXNiWGw1Y3BQUWJaeGxWa1kyVjJOQVRMWTdPcUNzVVctbWZNdGpHQk1vLVpRTGM4Z1gxUm5mMzRQdUlSM01wY3dNc1lId1ZsZGk3Ym1jM3p5LUJJQWZFcUJVYlNsYlJteUstRW1RRDdmODZOQzI3RHJqcFBXaVQydw?oc=5",
-      "source": "BÁO SÀI GÒN GIẢI PHÓNG",
-      "time": "Tue, 15 Dec 2026"
-    }
-  ],
-  "textile": [
-    {
-      "title": "[eMagazine] Từ sợi đến vải: Bài toán xuất xứ CPTPP và bước chuyển của ngành dệt may Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUktNVGtsVUt1UmpZVGtMejd3amFQUW55Q29DS0FvNWo1bEdNV094dE9ZM0FPVG1PNUlmdnNRQTBnLTFrN000OFYtRWdJQ2ZUMFRXVG5xbkg3VE01VmZLRjlQV0xFQkJkZUxXME5DZmUySC1wcjV1bnVaZnBiNFludldxUFh3bXdEMFlBTnJkY3NrOUlfVVF6QzFLQ2NBM29BR0ZsWmN5d0J5RkVJWEo3bW5abHZRNlFjTDU5VXZCTHdvbUUyaVEtbXlnckxQMmZBMFRZS1R3?oc=5",
-      "source": "Tạp chí Công Thương",
-      "time": "Sat, 05 Dec 2026"
-    },
-    {
-      "title": "Trung Quốc tăng tốc mua một mặt hàng, Việt Nam thu về hơn 4,33 tỷ USD",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3NYcktvZFI2QzZYY3NaOHlTVUJRVFV1QVNYY3dET28xQlBjeHMtTURibE52MzktZV9XaUVvSkw4S2dTeGFERkhCTk1hNkExX0NSU0dhd2M4N2pNVVphUVpvb3RYTXNDMHgyejVUOGJZN3hQTXBXdW9FNFB5MU1QNmszeUtJb0dVZEFjUnR6ekZPVzUybnNJdEdmbjdwLW1CT2NFanhZd0J4MWNCSFE?oc=5",
-      "source": "CafeBiz",
-      "time": "Mon, 30 Nov 2026"
-    },
-    {
-      "title": "Xuất khẩu dệt may 7 tháng đạt trên 27 tỷ USD, duy trì đà tăng trưởng",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWgySzBtM0liNE56RzUwN1FBQU1ydnRQdjJPWERFZGVuVEY3emotNHFVV1JfQXcxamJrbjZ3MmQyblRFQWRaa3FBZWpVMVhCZDE3STBwTElWVlBlVUZPb3Z1dG84ZjdRcFo5RFZ5NEl4RTdqRl9DTXZhM00xcmoxNEpuYk1RZDJDQmdtWVBEM29tN21ESUdfc3V1OFF3Z0l3R2VRb0pIejFNaElQOWdz?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "time": "Sun, 09 Aug 2026"
-    },
-    {
-      "title": "Tái cấu trúc nguồn cung, thỏa mãn quy tắc xuất xứ CPTPP",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdi1hQ3lKRGs2QXZpNFJzWDVPeUtsLTdrYl9NU3hsWk5FanVNbWp0a3pRRUdPeVRoSXRqUHRLbldpRHFTLWFSLWNiamFTZkk5RWlqbW9Ka3FzaHl5YU5zSnlWUk56TGt0RVkxRGJoVkxaSWl6VHZfbF9MSmtiQmdWcHdkU1Q0bHVFYThUSnd0aWo?oc=5",
-      "source": "Baodautu.vn",
-      "time": "Mon, 05 Oct 2026"
-    }
-  ],
-  "machinery": [
-    {
-      "title": "Logistics 4.0: Khi AI và Smart Manufacturing tái định nghĩa ngành nhập khẩu",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNGtqTlY3M3VwVWREOFV6UGlpTVB4WjFuM0pIOGZqRnA0X01TT3BRc3VHQm1XVnRZMy1Ta3JRVjNQd3ppZm1TdkN0RVF6TUVfQWVPM1ZmM1BHMXJrcEExTTBGcEp6R2lyd1UzZ1M5NGVVanRpdXhpMFVZNEFsMDhLcDRxekZGTnM?oc=5",
-      "source": "Trường Đại học Quốc tế Hồng Bàng",
-      "time": "Thu, 03 Dec 2026"
-    },
-    {
-      "title": "5 giải pháp đưa Cần Thơ thành trung tâm logistics miền Tây",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjltRnFobWRVbXVVb29UOUMtOFRwQi1JWko1OXF4WFloYTdVWUwwRGNXU1djMFQyNU5wYnFtelZqOTNxQUxhTDg5U0ktdUgxak00MDVLYVdEMUdENGV6ZHQ2cFhiV1JTeHI2UXVldHRmRHJGYWFhaEc0OF9GcEs5UFpzcXd0TndqZXFPWTAwSEtoS2I1dHY3MzZMaUZZdw?oc=5",
-      "source": "Tạp chí Công Thương",
-      "time": "Wed, 18 Nov 2026"
-    },
-    {
-      "title": "Xuất siêu quay trở lại",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CZTVLdDNYT1U5YmZwYXQ2T2E3MUZkVnJ4STNKWk5qZ3RYMy1fM1lBQXZlVTk4Z1R1U0FRaEtpM0N3bXd1cHhCYjJBams0VWlZNHd5Vl9sX0hUYndUa3R5R3BhZWZzZXct?oc=5",
-      "source": "Báo Nhân Dân điện tử",
-      "time": "Fri, 09 Oct 2026"
-    },
-    {
-      "title": "Xuất nhập khẩu của TP. Hải Phòng tiếp tục đà tăng trưởng hai con số - Tạp chí Kinh tế",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeENFM1kzMVcyN0FzZXVvLTVCYWNoU0JhV0YxQnQyT1pUUXRuQXFCZkNZT3RNZ2w5UExyc0F0MDBWZ3lyS0V4TUM3d1RRU0E4MmtDdElDMWdEdEExcGdtczNUVDJuNjZqR0VBQWxPam12b3U1OGxNZGxsZ2VaYWt3LWFobzlLMV9DM1BXMzVyMnBuM0V1MTh1VjhyRkJYRVhqaWFzOWpILTRTUnJqSUFjRHJoLVpvTHdDdkd0TGdlQQ?oc=5",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "time": "Wed, 16 Sep 2026"
-    }
-  ],
-  "policies": [
-    {
-      "code": "Tạp chí Công Thương",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Bộ Công Thương xây dựng Chương trình Chuyển đổi số trong lĩnh vực logistics giai đoạn 2026-2030",
-      "effective": "Mon, 14 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3hHSGxpV0NTVjhOdHoxWlNDbmkybHBjTFBvc24yc3p4cnFYY1p5VVpNNy1aMFNaQmFuOGpzT1VVSnNVZ05lNDZHdjI4c25JaWhEWW9USENXN2FUYjdMc2RlYzlubTBHQmZOcVp3OXhtRmwzZnNTdXVLQUgzaGt1SjdvNU5nZkpSQUQ5QlBRUmJuUDFrUnYwLU5qS29WMUpMUk15TnpBY3VKdGs0Qm0yazhDUkpJbU4teG5KaG1pc2dNVmYzQ3pYY3JuT1gyeWc?oc=5"
-    },
-    {
-      "code": "Vietnam+ (VietnamPlus)",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Phân cấp cấp C/O: Tạo thuận lợi cho doanh nghiệp xuất nhập khẩu",
-      "effective": "Fri, 11 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVWtsWXhaWFNEeVZsRFpDSHB0QUlCUE5nTW1POXBSMHltUlRvdkNBOVg4SXd1YVhfOEJfZm5qTTFyN1RKeEk5c1MwOC1mNkhhVmVZcXM0LUdCTFRpR3BzSXV6ejRGSV8wb3JiQ05fR2QyVDUtejRjN3BEbmM0cUtyR2hJSXFYcEhmdDFPQU1DYzN2N0pLeWdRZ2FWT3h3NXJld0lSSDFnYw?oc=5"
-    },
-    {
-      "code": "thuonghieucongluan.com.vn",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Chính phủ yêu cầu xử lý vướng mắc cấp C/O trước ngày 12/12",
-      "effective": "Wed, 09 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTXlyeDFvR0FiLVRHUWh2NXFCZUl1c28wdzI1X0F5MUlyOUdzeGZILXhxZmJsYzIwOThIdktKUDI3VnVKVGloQk9KREpBMUlReGRBa0x2SGtVSEI3R1hlTFFEdEY2a2s3WWJhVEc1WWQ5Qi1Tbk51VVhYcHVZanpDUW5LR2dWQm1adk01M1BmaTBOV1JzOWJWaExhaVNWQ1BRNzcxWmJscWg?oc=5"
-    },
-    {
-      "code": "Tạp chí Điện tử Luật sư Việt Nam",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Các trường hợp hàng hóa xuất khẩu đã thông quan vẫn bị kiểm tra xuất xứ",
-      "effective": "Sat, 28 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdG9TMnBsNXR0RUo0VW9ncGE1N2pRNHl1R0VDMTFDcnRxdGprM2dRdWFzZjc3eHhBcVQ4enBSeHFQazlvc0k2Z25BSXV2djRLTm1TWEpLRllTU0ZQdUFWajlOSE40X2dORENmeGJZQmlreDg0Umlvb1BWTHRRZlVGRkpjWEM5RWsxMGVHQmJpR0R6ZTlYQkoxRGhBc3ZKLURMT0E?oc=5"
-    },
-    {
-      "code": "vibonline",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Góp ý Dự thảo Thông tư quy định cấp Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa",
-      "effective": "Fri, 27 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMUFnODRodU9VRXRoOGJPN3lqLUM0QVdiT0lvaWpqVjcyYUMyQ1dPZUpuU2lwejd3Qy12ZEJyTUFoTTBJT2N2UHk3ZnlzanA2MXpDX3cxQzRnNVNjOG5UbWZ0d0FIbXdjLUZNblo4WlBwNFZzdTN4V0JnRmd4d29oV1BkVjhNQTZPZ1c1OVprc1o2QTJtSlhsbVVVQW9rU2RpWHljXzFsTVVlVUx4YzhkYU5Vel9NaGdLRHV0Q3kzeUFaSnBlbE5DY3Mtb2VzcGZjQjR3eFVxWGVRWHdaQk9XLUttRQ?oc=5"
-    }
-  ]
+  "policy_updated_at": "",
+  "policy_timestamp": 0,
+  "macro": [],
+  "agri": [],
+  "textile": [],
+  "machinery": [],
+  "policies": []
 }

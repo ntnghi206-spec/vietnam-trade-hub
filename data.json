@@ -1,12 +1,12 @@
 {
-  "updated_at": "19/12/2026 • 19:38 GMT+7",
+  "updated_at": "20/12/2026 • 01:31 GMT+7",
   "rates": {
     "usd_vnd": 26026,
     "eur_vnd": 27828,
     "cny_vnd": 3879
   },
-  "policy_updated_at": "19/12/2026",
-  "policy_timestamp": 1797683901,
+  "policy_updated_at": "20/12/2026",
+  "policy_timestamp": 1797705094,
   "macro": [
     {
       "title": "Hải quan khu vực IV: Đạt kết quả tích cực, quyết liệt chống hàng giả, hàng lậu",
@@ -27,10 +27,10 @@
       "time": "Sat, 19 Dec 2026"
     },
     {
-      "title": "Công tác Hải quan năm 2026 tại Lạng Sơn đạt nhiều kết quả tích cực",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRENxUmJPbXpyTWdmVGYyaWZCb0dMeDNPRWpfY3hQUkZTZm9JNTVzTDdWbktOWURjb1h0d0dSeXJmV0VkUjRCSWd5M3h5VVJZNlg5RVBIZUxSRnlkYm1oaDFCZWl6cnVBR2hPelRDUmNxR0t0X0ZHRHVXNzBDc2t0bWlfUXhJVXhDWWtrOHEyUXVReER4Si11WFhvYWlpYk9jRkYzdA?oc=5",
-      "source": "Báo Nhân Dân điện tử",
-      "time": "Wed, 16 Dec 2026"
+      "title": "Làm sạch dữ liệu tài khoản khai hải quan điện tử trước ngày 31/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVnA1Mm5pemU4WWd5T2xzR2RTaHlSblpLQ3pvSDhlbTd6VlQwU3ZoTVJpZTVKUW8wbU1RdllSNWRwTEZrWGhYbXhSMUZyZ2FCcXo4dU9ma0ptX0pFa3czbUxwX0hnVXlMcG9OQ3ZKd0JsMkNrUTlRd1d1T3p0ZElUUmx2S1F6M1NIZ3VhZ3c2bmdiRm1Ydzl4Vg?oc=5",
+      "source": "Vietnam.vn",
+      "time": "Sat, 19 Dec 2026"
     }
   ],
   "agri": [
@@ -59,32 +59,7 @@
       "time": "Wed, 16 Dec 2026"
     }
   ],
-  "textile": [
-    {
-      "title": "[eMagazine] Từ sợi đến vải: Bài toán xuất xứ CPTPP và bước chuyển của ngành dệt may Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUktNVGtsVUt1UmpZVGtMejd3amFQUW55Q29DS0FvNWo1bEdNV094dE9ZM0FPVG1PNUlmdnNRQTBnLTFrN000OFYtRWdJQ2ZUMFRXVG5xbkg3VE01VmZLRjlQV0xFQkJkZUxXME5DZmUySC1wcjV1bnVaZnBiNFludldxUFh3bXdEMFlBTnJkY3NrOUlfVVF6QzFLQ2NBM29BR0ZsWmN5d0J5RkVJWEo3bW5abHZRNlFjTDU5VXZCTHdvbUUyaVEtbXlnckxQMmZBMFRZS1R3?oc=5",
-      "source": "Tạp chí Công Thương",
-      "time": "Sat, 05 Dec 2026"
-    },
-    {
-      "title": "Xuất khẩu dệt may 7 tháng đạt trên 27 tỷ USD, duy trì đà tăng trưởng",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWgySzBtM0liNE56RzUwN1FBQU1ydnRQdjJPWERFZGVuVEY3emotNHFVV1JfQXcxamJrbjZ3MmQyblRFQWRaa3FBZWpVMVhCZDE3STBwTElWVlBlVUZPb3Z1dG84ZjdRcFo5RFZ5NEl4RTdqRl9DTXZhM00xcmoxNEpuYk1RZDJDQmdtWVBEM29tN21ESUdfc3V1OFF3Z0l3R2VRb0pIejFNaElQOWdz?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "time": "Sun, 09 Aug 2026"
-    },
-    {
-      "title": "Tái cấu trúc nguồn cung, thỏa mãn quy tắc xuất xứ CPTPP",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdi1hQ3lKRGs2QXZpNFJzWDVPeUtsLTdrYl9NU3hsWk5FanVNbWp0a3pRRUdPeVRoSXRqUHRLbldpRHFTLWFSLWNiamFTZkk5RWlqbW9Ka3FzaHl5YU5zSnlWUk56TGt0RVkxRGJoVkxaSWl6VHZfbF9MSmtiQmdWcHdkU1Q0bHVFYThUSnd0aWo?oc=5",
-      "source": "Baodautu.vn",
-      "time": "Mon, 05 Oct 2026"
-    },
-    {
-      "title": "Ngành dệt may đồng bộ nhiều giải pháp để đạt mục tiêu xuất khẩu 48 tỷ USD - Tạp chí Kinh tế",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb3ZIOGxGVW9VRzJNWjFyMzhRTlg2b2FyUzFkRzBFQXQyaXFOcHZNRXdMRmdLSFhSeGZYS0dBaHJDNjVzTldaUklsc19JdkV4MW43ZUFGRU5IZnNsTHB4QjYwLTJxVWdMQnlYVVVFNjNONmdxLTV4V2Q5M1pjMDNWQzdsZGZxMkg5T3dJeU9uT0hYVlY1VTE3cTZsdUtuNjhuUU1abVd5eWt5VUVBemU1U2lyTlBYUnVUVmRHaExrOC03dWtWY3NfZw?oc=5",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "time": "Fri, 20 Nov 2026"
-    }
-  ],
+  "textile": [],
   "machinery": [
     {
       "title": "Xuất siêu quay trở lại",

@@ -1,13 +1,19 @@
 {
-  "updated_at": "20/12/2026 • 13:43 GMT+7",
+  "updated_at": "20/12/2026 • 19:41 GMT+7",
   "rates": {
     "usd_vnd": 26020,
     "eur_vnd": 27811,
     "cny_vnd": 3876
   },
   "policy_updated_at": "20/12/2026",
-  "policy_timestamp": 1797749038,
+  "policy_timestamp": 1797770519,
   "macro": [
+    {
+      "title": "Doanh nghiệp cần gì từ hoạt động hỗ trợ của cơ quan Hải quan? - Tạp chí Kinh tế",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQWxBX3djMUd5dFB1dGhQQ0s4LTJVMFFWR1dlbE8zTnkzeW5XZGlsY29raDdDTkw5Wktlb2NIZU90eEwyWVdCNnB3WERfblliT1NWRmZtUFJteFRrS0loZGxzdF9SeGhjaFV4Nl9aQ1ZEOTBReFlQWDNUblVKS01vMDZ4T21aTk43Y0dsUjR6NkdtdldYRHMzd3pOWjFXNEJLRExjWW5NdV9hSTZWZEVJdEtSQlp4VUk?oc=5",
+      "source": "Tạp chí Kinh tế - Tài chính Online",
+      "time": "Sun, 20 Dec 2026"
+    },
     {
       "title": "Hải quan tăng tốc hỗ trợ doanh nghiệp làm sạch dữ liệu xuất nhập khẩu",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZFdnbWhJU0tvZWUzdGp2Q2dxRW9kbGpVaUN4dFZRUnhCTmZZQ2drNXFhNk9zanFROVhhTVBVUWp4RWRvUTNtSWhwcUdOV0ExRWx2c0pYdmRSYkRFN2QyOWlHM0xQOUxSTkd5TEtvc1kyekk0NklTTXFUSjZLYXljeC1vVnFlOGVqZTRfUk9qV1h2U0JpbWFzeTdmc282MDRoNkhMa2Ywb0tLbkRiZ1ZrSUUyVlNFUzFOdVZSVUxwQQ?oc=5",
@@ -15,22 +21,16 @@
       "time": "Sat, 19 Dec 2026"
     },
     {
-      "title": "Xuất nhập khẩu bứt phá, mở rộng dư địa tăng trưởng",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZFctOVRUMmhXU0lQY0hYak4zRGlCUFpnYUt3LUpqZnpaUURwcW8xelhIMUdaZ0k1NmhtNXVaMUNfZXdHemlMVVFvMFM5ckJjdmZKX0l3clFvWXVqOG92MEF5N2NFV2dRVE8tZ0RpMGhSek1RTDVmQWRBcWctcjB3OXoxczQ0cHlGWG9GTnRTZEY0dzJpOXU2WlhoWkI?oc=5",
+      "title": "Xuất nhập khẩu Việt Nam chạm mốc 1.255 tỷ USD trong năm 2026",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZV9OSUk0UHpLbm1TRGFXWHp2U3JHRVM2TGNqTlJDQ0FpSm12elFiWWlrSVU0a2lxa3FmQXdobHhpNzNRX0hCcTdGSkFCQ0VHN1BFRFdmT3B4TElDZnU4VVI1NHBCSzNremFFU2c5bmctakluM3VrZnEzQXYtRXhqUl9CbmdfZXNheE1zM2pNcVZKRGdjUEk3clFPMlBWb3BMWks1RQ?oc=5",
+      "source": "Vietnam+ (VietnamPlus)",
+      "time": "Sun, 20 Dec 2026"
+    },
+    {
+      "title": "Xuất nhập khẩu lập kỷ lục mới, nâng tầm vị thế thương mại Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS1BXX3VxOHljWGN0bGVpUmUyQjJjLWRvZWVDSGNhall4VGVEdUFVNU9mX3RBYWtaY2w0Mm1yaC1BaHdGRF9aX2pJanMwSkh2T0hlck5BN1FGTkVJNU9kbDRzR0RoOWpJaHNiYW9wUzhBTDBuRmdMWlJXUExHTjRUNlowWEl6eF9kQnI1YjFuRDN3YmU0bVZFVVQ0eUcyeDlKNjA1S1gzQVRtZmtPLURaQlJ3?oc=5",
       "source": "Thuonghieucongluan.com.vn",
       "time": "Sun, 20 Dec 2026"
-    },
-    {
-      "title": "Chỉ còn 10 ngày để làm sạch dữ liệu tài khoản hải quan điện tử: Doanh nghiệp xuất nhập khẩu cần làm gì?",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONEowRmZ2NmxxTGZ5UXFUb2t0dS1wZ3E3dFlYRDRSMlJBWUpVV3FLWkVjQkd6YjB1RXkyZGpPTTk3QXgzR0tndTNLa0FtdVd1VXRxc2JJM3pTVDd3NHpScFdTdFh3aXBtbXI0d201TEd1R2NsNWxSbHNNVjBTcEctM3RnckQ3cUxfZjBuMUNwWWN4eFZXUVBxOWRBTG9aR0o5aFliQ3Z4Ymt4VUFjTEFMS0w3OEJCRkJEOUo3Zl9kb0J6QQ?oc=5",
-      "source": "Vietnam.vn",
-      "time": "Sun, 20 Dec 2026"
-    },
-    {
-      "title": "Hải quan cắt giảm thủ tục, tạo thuận lợi cho doanh nghiệp xuất nhập khẩu",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOVotY2J2eGUxaEtIMXJ0YVhvLTlZejV0Vk9PUW12dnAtV1JJcXF5UnVtTVQzcEJ0eTNweURhU2tVUEtOZ3A1d0MyUTJxYzlrV2hodGo1M1hvMmI2WUhuQmI3WmV4bjJ1WUk2d0UyUUVDSldoY29YZDV5amF2ZnlSQmVicHRpOFFQU0RpRG5PZldZTWZXZXROZi00YjVzSENWdW9tVmMwcFdNcHFoNlRUaWlJb1JJd2pFdndyRW5FRGlNdw?oc=5",
-      "source": "Thời báo Tài chính Việt Nam",
-      "time": "Sat, 19 Dec 2026"
     }
   ],
   "agri": [
@@ -38,6 +38,12 @@
       "title": "Giá nông sản hôm nay 20/12: Cà phê tăng mạnh, hồ tiêu giữ đỉnh 132.000 đồng/kg, gạo nguyên liệu giảm",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX1ZTMlFDbG1WY2FjQUE0VHpGNEd5VlMtbURjcEdNaFd2OW92YnZpU3NxU0Q2VlkwLWtFa3hlYm9fLWgxOS1XbWQtQ0pXbEJGU0tJcS1FUEUwZno0QkIybmo4Tm5sU1hPQ2RhRUtpZ0ZUMGxndERZbmNJUmttYWdwVndrOGFXbVoxZW5LTTJweVBBak5rX01KOTNZb0VkNkFtR25Yc1l3X1dtNDV3azFwV3Bma0dUemtlWUZFNVBUa2xocTlvMnpDSGpCUlNjYjFlN1FsTldR?oc=5",
       "source": "Tạp chí Thương trường",
+      "time": "Sun, 20 Dec 2026"
+    },
+    {
+      "title": "Triển vọng thị trường Trung Đông năm 2027",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYmlfTTVEZnR5eEFHSk1VTWlZVWRPYVRXNjlFN2dFWnI0WGdGQzN3aXlJSDNyTG5SMHczeU5fNEh5cnlscC0tVmpBQl9ER2FmV3gzWFR4NmRSS2dKODRqQ19tLUlWVmpHMWRZN3MyX2wyZnp0WFBRR3hZUnZCVkIzaFVVOGlFZnM?oc=5",
+      "source": "VOH",
       "time": "Sun, 20 Dec 2026"
     },
     {
@@ -51,40 +57,9 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVm1hMjFQLVN5SzNkeWhKTjFFdlVLbTI2V1I3djZSdFJnb0xzOGNGMTlGTXBhcUs0MVY0V0dmS0YxeXFKUWsxdnlKMGN0d1ZPdm1KajRNSVRtb1VLbkVZbXppalc3cWs2dlFaNjlyZUZ6bmVyalhvWnRCMkxvNGZRUUs4c0ZCOXRDbWlhWXBITXU3eHl2WV9oQ1VuRjlLUDgzbmFMdG1XQlEyR1BSVVphZWp1TFZJRGNBWVE?oc=5",
       "source": "Báo Sơn La",
       "time": "Fri, 18 Dec 2026"
-    },
-    {
-      "title": "Nông sản hữu cơ Việt Nam: Đổi cách xúc tiến để mở rộng thị trường",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWVlDdXNaUXYtUkJaM012OF8ya25aTmFUMnlFb044Qm5xb2xyUnZmaUdJTzRYZl9SNnJ1Qng1MHRtWGFVOVJzazk3bm5iRjVwR1ZWYVNLZW1aaGtEYWZreUhUblFuSjB2U1FPUkdRbjlEbmpnMFdGMF9DZzhvOFB2MkMtVzdnTzdLdGF5MUxZXzBOM2Jac1NSeHpoY0FtZ2JEWlV3SlFtY3pBa0p4RFFFbA?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "time": "Wed, 16 Dec 2026"
     }
   ],
-  "textile": [
-    {
-      "title": "[eMagazine] Từ sợi đến vải: Bài toán xuất xứ CPTPP và bước chuyển của ngành dệt may Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUktNVGtsVUt1UmpZVGtMejd3amFQUW55Q29DS0FvNWo1bEdNV094dE9ZM0FPVG1PNUlmdnNRQTBnLTFrN000OFYtRWdJQ2ZUMFRXVG5xbkg3VE01VmZLRjlQV0xFQkJkZUxXME5DZmUySC1wcjV1bnVaZnBiNFludldxUFh3bXdEMFlBTnJkY3NrOUlfVVF6QzFLQ2NBM29BR0ZsWmN5d0J5RkVJWEo3bW5abHZRNlFjTDU5VXZCTHdvbUUyaVEtbXlnckxQMmZBMFRZS1R3?oc=5",
-      "source": "Tạp chí Công Thương",
-      "time": "Sat, 05 Dec 2026"
-    },
-    {
-      "title": "Xuất khẩu dệt may 7 tháng đạt trên 27 tỷ USD, duy trì đà tăng trưởng",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWgySzBtM0liNE56RzUwN1FBQU1ydnRQdjJPWERFZGVuVEY3emotNHFVV1JfQXcxamJrbjZ3MmQyblRFQWRaa3FBZWpVMVhCZDE3STBwTElWVlBlVUZPb3Z1dG84ZjdRcFo5RFZ5NEl4RTdqRl9DTXZhM00xcmoxNEpuYk1RZDJDQmdtWVBEM29tN21ESUdfc3V1OFF3Z0l3R2VRb0pIejFNaElQOWdz?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "time": "Sun, 09 Aug 2026"
-    },
-    {
-      "title": "Tái cấu trúc nguồn cung, thỏa mãn quy tắc xuất xứ CPTPP",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdi1hQ3lKRGs2QXZpNFJzWDVPeUtsLTdrYl9NU3hsWk5FanVNbWp0a3pRRUdPeVRoSXRqUHRLbldpRHFTLWFSLWNiamFTZkk5RWlqbW9Ka3FzaHl5YU5zSnlWUk56TGt0RVkxRGJoVkxaSWl6VHZfbF9MSmtiQmdWcHdkU1Q0bHVFYThUSnd0aWo?oc=5",
-      "source": "Baodautu.vn",
-      "time": "Mon, 05 Oct 2026"
-    },
-    {
-      "title": "Quy trình xuất nhập khẩu ngành dệt may – từ đặt hàng đến thông quan",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oYXluMWVqZDk4QVdhNEdKdmlib29fbDJNLU5pQ2tGUDFzN2NaT2QyOXlkY3BtYWltamU2c2NOSlNLdkpuVGZHS2plQXU5bm9Md3NKNk9zeFBuQmgxb2RCNUxHWE5qY1J5NWl1MTdEWU9oUUd5Ym1v?oc=5",
-      "source": "Innovative Hub",
-      "time": "Mon, 24 Aug 2026"
-    }
-  ],
+  "textile": [],
   "machinery": [
     {
       "title": "Xuất siêu quay trở lại",

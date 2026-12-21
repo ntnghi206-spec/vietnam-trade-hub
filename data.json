@@ -1,29 +1,29 @@
 {
-  "updated_at": "21/12/2026 • 08:11 GMT+7",
+  "updated_at": "21/12/2026 • 14:12 GMT+7",
   "rates": {
     "usd_vnd": 26057,
     "eur_vnd": 27837,
     "cny_vnd": 3884
   },
   "policy_updated_at": "21/12/2026",
-  "policy_timestamp": 1797815512,
+  "policy_timestamp": 1797837135,
   "macro": [
+    {
+      "title": "Hải quan khu vực IX xử lý gần 800 vụ vi phạm về buôn lậu, gian lận thương mại và ma túy",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQzdONzI1aG9KT2QzMEFFQVo0NTdNVF9BWjJtYmNkRHBCZjNVMFRaOVpRS2lSLTd2bGUxdWlwUWQyZnV5S1NKMW1zV1RqY253VlNlTUtMOTBTYURMcExzT1dIbVNhd0cyTHRYZWNhX1hSMnFjOXI1WGtNZjlGNlBuMDl5bDdzSVR5bmxlSVV4S3ZRV3RTSERBSENmQkVPYXFKcjJneTZaZWhzYnFZQlBNN01JbnllaFlqU21KX2xTNWEwbGcxQ0trZ3pEaUZPdw?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "time": "Mon, 21 Dec 2026"
+    },
+    {
+      "title": "Hộ kinh doanh không xuất nhập khẩu vẫn phải đi xác nhận hải quan?",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXBhQko3ZWdSMmk0SzZGTnViWTRxYTRhMUxzUVgwMHpuanJQMXEtbF9GR3VUTEV0N3JmcnRZZUZIQ0JrdGNKNUMtQ0xCdG96RjlWRGw4Yl9CTC00NVRGVDMwRnc5ckxqaDg1QzdrY1Izd1ltajh3YkRQQVVtZW93SWpLUERtQVktbDRvNVVFc19iUWtnSmc0N2UyRng2Y3JJV1dGdHVzWm4?oc=5",
+      "source": "Báo Thanh Niên",
+      "time": "Mon, 21 Dec 2026"
+    },
     {
       "title": "Doanh nghiệp cần gì từ hoạt động hỗ trợ của cơ quan Hải quan? - Tạp chí Kinh tế",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQWxBX3djMUd5dFB1dGhQQ0s4LTJVMFFWR1dlbE8zTnkzeW5XZGlsY29raDdDTkw5Wktlb2NIZU90eEwyWVdCNnB3WERfblliT1NWRmZtUFJteFRrS0loZGxzdF9SeGhjaFV4Nl9aQ1ZEOTBReFlQWDNUblVKS01vMDZ4T21aTk43Y0dsUjR6NkdtdldYRHMzd3pOWjFXNEJLRExjWW5NdV9hSTZWZEVJdEtSQlp4VUk?oc=5",
       "source": "Tạp chí Kinh tế - Tài chính Online",
-      "time": "Sun, 20 Dec 2026"
-    },
-    {
-      "title": "Xuất nhập khẩu Việt Nam chạm mốc 1.255 tỷ USD trong năm 2026",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZV9OSUk0UHpLbm1TRGFXWHp2U3JHRVM2TGNqTlJDQ0FpSm12elFiWWlrSVU0a2lxa3FmQXdobHhpNzNRX0hCcTdGSkFCQ0VHN1BFRFdmT3B4TElDZnU4VVI1NHBCSzNremFFU2c5bmctakluM3VrZnEzQXYtRXhqUl9CbmdfZXNheE1zM2pNcVZKRGdjUEk3clFPMlBWb3BMWks1RQ?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "time": "Sun, 20 Dec 2026"
-    },
-    {
-      "title": "Xuất nhập khẩu lập kỷ lục mới, nâng tầm vị thế thương mại Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS1BXX3VxOHljWGN0bGVpUmUyQjJjLWRvZWVDSGNhall4VGVEdUFVNU9mX3RBYWtaY2w0Mm1yaC1BaHdGRF9aX2pJanMwSkh2T0hlck5BN1FGTkVJNU9kbDRzR0RoOWpJaHNiYW9wUzhBTDBuRmdMWlJXUExHTjRUNlowWEl6eF9kQnI1YjFuRDN3YmU0bVZFVVQ0eUcyeDlKNjA1S1gzQVRtZmtPLURaQlJ3?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
       "time": "Sun, 20 Dec 2026"
     },
     {
@@ -85,7 +85,32 @@
       "time": "Mon, 24 Aug 2026"
     }
   ],
-  "machinery": [],
+  "machinery": [
+    {
+      "title": "Xuất siêu quay trở lại",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CZTVLdDNYT1U5YmZwYXQ2T2E3MUZkVnJ4STNKWk5qZ3RYMy1fM1lBQXZlVTk4Z1R1U0FRaEtpM0N3bXd1cHhCYjJBams0VWlZNHd5Vl9sX0hUYndUa3R5R3BhZWZzZXct?oc=5",
+      "source": "Báo Nhân Dân điện tử",
+      "time": "Fri, 09 Oct 2026"
+    },
+    {
+      "title": "Khảo sát, kết nối doanh nghiệp logistics Việt Nam - Trung Quốc: Khơi thông triển vọng và nhiều cơ hội hợp tác",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOckRyQjBtTWxqVE5VaVR6VWFiNTlqcGtpT2laUHYwUWFFaVpOVi13MzRvQVp6QUNxLTM5WkJVS3VycURxU0pDdm9fLVFWQ284MEFKQ0Jmd3RtcEdPbk1MTktNSFBlUzNxYUl2WWpCa21BNnpmUmJYdUVaVUJOd0RodnFhWFd0djY3V2pPcDZjNmliS1JNRS1nUERsZUdRYXN3RVRhQS1zZHA5cTR0R1h6YXlrMno3TjlJRGxaY29pbDRiYjVMcG5fMHRJZXNKSV9YSlEwb3VFTlZyVXJsQU9J?oc=5",
+      "source": "Tạp chí Công Thương",
+      "time": "Sun, 13 Sep 2026"
+    },
+    {
+      "title": "Doanh nghiệp logistics đón sóng lợi nhuận tăng",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHFBSnhkVkpha3hyTzlCd3hMTzR5QWVkenRuaXNENkFFdG4xM3hkLWNxamhaT1l4dW1Ic2htcHFjVGpyRHFLZTdkZ1VOQkxFQU5wR195WWI2RXhraDV4cjdQUjJUMUxxZldmcldacTFicm5WTVlWbDB0azNmc2V1VE9uZTJHQ2t6QWxCREFpbVdscThHMUwwaUdlbDdiaXd2?oc=5",
+      "source": "Thời báo Tài chính Việt Nam",
+      "time": "Sat, 03 Oct 2026"
+    },
+    {
+      "title": "TP. Hồ Chí Minh: Tạo động lực mới để gia tăng xuất nhập khẩu và logistics - Tạp chí Kinh tế",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZmNxdVBnX2J3Y19OTVdNYVczQjZyckZJM1cxam9hZTRmNUpJUHBSMzM1UXczOFo2VE1mYlhPcl9XblRkNURYRkZfT3FkM1dFN1V1ckg3ZllSQzAzQnJhaUpkWG82bFkzd3UxcE5lTlpFTWhJOThETU1LRnlNY1NaYlVNMC1BY1JmWFRiS1ZMSjZ4dnF0blg2dmlZaU53dVRlb0k0dEZ4MGt4dFdFSzBMTFdXOUNieHczVkU4a2FRZW5MenpVUXc?oc=5",
+      "source": "Tạp chí Kinh tế - Tài chính Online",
+      "time": "Sat, 15 Aug 2026"
+    }
+  ],
   "policies": [
     {
       "code": "moit.gov.vn",
@@ -109,18 +134,18 @@
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRklBMXVOU1NzRVRJV1plalgyY1dqOE1nM3dVOUx0ZE1VeV9iRnNFUHpseUlNaGVzRjJjZEVRZVNpRlZnXzFaVmZYdWVVQUxXYTdjQlNlVUJwMWxjejRsSnpaeFA3eVNRZUw5cW5kNEp2V2lNV05ZUk9JbnZmY0ZYV3h3ZkRGNXJyWG5KUEcyRW43Uk9pdUtFZHFrU1RvemRiSGNRRTBNU0NBc0VWcURBalp0NGhpTEFycTdyaUZXQnlIY204SEJoOFlYVU5MQk1uaVlHekpvSnVMZ2hHZ0FIcjZ3?oc=5"
     },
     {
-      "code": "Vietnam+ (VietnamPlus)",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Phân cấp cấp C/O: Tạo thuận lợi cho doanh nghiệp xuất nhập khẩu",
-      "effective": "Fri, 11 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVWtsWXhaWFNEeVZsRFpDSHB0QUlCUE5nTW1POXBSMHltUlRvdkNBOVg4SXd1YVhfOEJfZm5qTTFyN1RKeEk5c1MwOC1mNkhhVmVZcXM0LUdCTFRpR3BzSXV6ejRGSV8wb3JiQ05fR2QyVDUtejRjN3BEbmM0cUtyR2hJSXFYcEhmdDFPQU1DYzN2N0pLeWdRZ2FWT3h3NXJld0lSSDFnYw?oc=5"
-    },
-    {
       "code": "Tạp chí Kinh tế - Tài chính Online",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Hàng mua gom của cư dân biên giới áp dụng thủ tục hải quan mới từ 2027 - Tạp chí Kinh tế",
       "effective": "Wed, 21 Oct 2026",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUmpFc0NROGdzRXFHZTUwcDJDZmNZZldzb0J5WHhTVXhjNzItVlZGUDZ5X2l4RmlFd29pc0JGNGlTSWwyWHBEazNMcjB6bDRiWTBlbFdjaV8zbnVZVm5KdENCd1VDRkh5VmFoTlhNQmdwd19ncExMenpaamlHVEhhV3pXMHdndWQ2VUVETllfeUFsV0Z0VE5jdHU0T2NscEhfUl94Y0VzMlVlYzFCZjFVcnRBbzY4TkxXeEhQc3pJYUxfSHdM?oc=5"
+    },
+    {
+      "code": "Vietnam+ (VietnamPlus)",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Phân cấp cấp C/O: Tạo thuận lợi cho doanh nghiệp xuất nhập khẩu",
+      "effective": "Fri, 11 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVWtsWXhaWFNEeVZsRFpDSHB0QUlCUE5nTW1POXBSMHltUlRvdkNBOVg4SXd1YVhfOEJfZm5qTTFyN1RKeEk5c1MwOC1mNkhhVmVZcXM0LUdCTFRpR3BzSXV6ejRGSV8wb3JiQ05fR2QyVDUtejRjN3BEbmM0cUtyR2hJSXFYcEhmdDFPQU1DYzN2N0pLeWdRZ2FWT3h3NXJld0lSSDFnYw?oc=5"
     }
   ]
 }

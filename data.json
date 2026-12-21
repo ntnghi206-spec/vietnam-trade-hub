@@ -1,12 +1,12 @@
 {
-  "updated_at": "21/12/2026 • 01:42 GMT+7",
+  "updated_at": "21/12/2026 • 08:11 GMT+7",
   "rates": {
-    "usd_vnd": 26020,
-    "eur_vnd": 27811,
-    "cny_vnd": 3876
+    "usd_vnd": 26057,
+    "eur_vnd": 27837,
+    "cny_vnd": 3884
   },
   "policy_updated_at": "21/12/2026",
-  "policy_timestamp": 1797792146,
+  "policy_timestamp": 1797815512,
   "macro": [
     {
       "title": "Doanh nghiệp cần gì từ hoạt động hỗ trợ của cơ quan Hải quan? - Tạp chí Kinh tế",
@@ -15,15 +15,15 @@
       "time": "Sun, 20 Dec 2026"
     },
     {
-      "title": "Xuất nhập khẩu lập kỷ lục mới, nâng tầm vị thế thương mại Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS1BXX3VxOHljWGN0bGVpUmUyQjJjLWRvZWVDSGNhall4VGVEdUFVNU9mX3RBYWtaY2w0Mm1yaC1BaHdGRF9aX2pJanMwSkh2T0hlck5BN1FGTkVJNU9kbDRzR0RoOWpJaHNiYW9wUzhBTDBuRmdMWlJXUExHTjRUNlowWEl6eF9kQnI1YjFuRDN3YmU0bVZFVVQ0eUcyeDlKNjA1S1gzQVRtZmtPLURaQlJ3?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "time": "Sun, 20 Dec 2026"
-    },
-    {
       "title": "Xuất nhập khẩu Việt Nam chạm mốc 1.255 tỷ USD trong năm 2026",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZV9OSUk0UHpLbm1TRGFXWHp2U3JHRVM2TGNqTlJDQ0FpSm12elFiWWlrSVU0a2lxa3FmQXdobHhpNzNRX0hCcTdGSkFCQ0VHN1BFRFdmT3B4TElDZnU4VVI1NHBCSzNremFFU2c5bmctakluM3VrZnEzQXYtRXhqUl9CbmdfZXNheE1zM2pNcVZKRGdjUEk3clFPMlBWb3BMWks1RQ?oc=5",
       "source": "Vietnam+ (VietnamPlus)",
+      "time": "Sun, 20 Dec 2026"
+    },
+    {
+      "title": "Xuất nhập khẩu lập kỷ lục mới, nâng tầm vị thế thương mại Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS1BXX3VxOHljWGN0bGVpUmUyQjJjLWRvZWVDSGNhall4VGVEdUFVNU9mX3RBYWtaY2w0Mm1yaC1BaHdGRF9aX2pJanMwSkh2T0hlck5BN1FGTkVJNU9kbDRzR0RoOWpJaHNiYW9wUzhBTDBuRmdMWlJXUExHTjRUNlowWEl6eF9kQnI1YjFuRDN3YmU0bVZFVVQ0eUcyeDlKNjA1S1gzQVRtZmtPLURaQlJ3?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
       "time": "Sun, 20 Dec 2026"
     },
     {
@@ -34,12 +34,6 @@
     }
   ],
   "agri": [
-    {
-      "title": "Giá nông sản hôm nay 20/12: Cà phê tăng mạnh, hồ tiêu giữ đỉnh 132.000 đồng/kg, gạo nguyên liệu giảm",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX1ZTMlFDbG1WY2FjQUE0VHpGNEd5VlMtbURjcEdNaFd2OW92YnZpU3NxU0Q2VlkwLWtFa3hlYm9fLWgxOS1XbWQtQ0pXbEJGU0tJcS1FUEUwZno0QkIybmo4Tm5sU1hPQ2RhRUtpZ0ZUMGxndERZbmNJUmttYWdwVndrOGFXbVoxZW5LTTJweVBBak5rX01KOTNZb0VkNkFtR25Yc1l3X1dtNDV3azFwV3Bma0dUemtlWUZFNVBUa2xocTlvMnpDSGpCUlNjYjFlN1FsTldR?oc=5",
-      "source": "Tạp chí Thương trường",
-      "time": "Sun, 20 Dec 2026"
-    },
     {
       "title": "Khơi thông dòng chảy nông sản Việt sang Trung Đông",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNazRldVJlRjh1YTNLcExZaVlzYlRFdlQyOU0tRHVZU21QVDcwUG5QZVNWUDdEeTdHdFdPN1VjU2hCMlhNalpBMXJueWlqNkhsY1gtV1I0MFM0U2hLUUdhZldVTTZJRkQ1dHpmMkdCbWdjWW9aZXVQQUZMbnJJZmVQVWgxRWhRX1RJUGpUemoxNU1oV01RVldvWmpn?oc=5",
@@ -53,9 +47,15 @@
       "time": "Fri, 18 Dec 2026"
     },
     {
+      "title": "Giá nông sản hôm nay 17/12: Cà phê phục hồi, hồ tiêu phân hóa, giá gạo xuất khẩu neo cao",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbzU4bDFxMGRxdVk1NExqYUtNLTYzY3hwZDV4S055cmY5aGFGN2UxT25wT3E3Z0U2NTJ0dVpDOXV1cUI0NTJpQS1aZm9wdFZCN3JhVmVFbWNSX0tKYzRHV2tPN0JGd0hPclQxaUxuci1GTGc0SHRKd2ppTmlhQllDcUxaRXVrZERYaHZfNURuUlJlTklxWHh3d0NEdDNnY3BxQXBHbjZocUtDNzFHcncyVWRtQS1SSlNXajN2eDlmNGVHRXRJbUVqOA?oc=5",
+      "source": "Tạp chí Thương trường",
+      "time": "Thu, 17 Dec 2026"
+    },
+    {
       "title": "Nông sản hữu cơ Việt Nam: Đổi cách xúc tiến để mở rộng thị trường",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWVlDdXNaUXYtUkJaM012OF8ya25aTmFUMnlFb044Qm5xb2xyUnZmaUdJTzRYZl9SNnJ1Qng1MHRtWGFVOVJzazk3bm5iRjVwR1ZWYVNLZW1aaGtEYWZreUhUblFuSjB2U1FPUkdRbjlEbmpnMFdGMF9DZzhvOFB2MkMtVzdnTzdLdGF5MUxZXzBOM2Jac1NSeHpoY0FtZ2JEWlV3SlFtY3pBa0p4RFFFbA?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
+      "source": "thuonghieucongluan.com.vn",
       "time": "Wed, 16 Dec 2026"
     }
   ],
@@ -85,32 +85,7 @@
       "time": "Mon, 24 Aug 2026"
     }
   ],
-  "machinery": [
-    {
-      "title": "Xuất siêu quay trở lại",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CZTVLdDNYT1U5YmZwYXQ2T2E3MUZkVnJ4STNKWk5qZ3RYMy1fM1lBQXZlVTk4Z1R1U0FRaEtpM0N3bXd1cHhCYjJBams0VWlZNHd5Vl9sX0hUYndUa3R5R3BhZWZzZXct?oc=5",
-      "source": "Báo Nhân Dân điện tử",
-      "time": "Fri, 09 Oct 2026"
-    },
-    {
-      "title": "5 giải pháp đưa Cần Thơ thành trung tâm logistics miền Tây",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjltRnFobWRVbXVVb29UOUMtOFRwQi1JWko1OXF4WFloYTdVWUwwRGNXU1djMFQyNU5wYnFtelZqOTNxQUxhTDg5U0ktdUgxak00MDVLYVdEMUdENGV6ZHQ2cFhiV1JTeHI2UXVldHRmRHJGYWFhaEc0OF9GcEs5UFpzcXd0TndqZXFPWTAwSEtoS2I1dHY3MzZMaUZZdw?oc=5",
-      "source": "Tạp chí Công Thương",
-      "time": "Wed, 18 Nov 2026"
-    },
-    {
-      "title": "Doanh nghiệp logistics đón sóng lợi nhuận tăng",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHFBSnhkVkpha3hyTzlCd3hMTzR5QWVkenRuaXNENkFFdG4xM3hkLWNxamhaT1l4dW1Ic2htcHFjVGpyRHFLZTdkZ1VOQkxFQU5wR195WWI2RXhraDV4cjdQUjJUMUxxZldmcldacTFicm5WTVlWbDB0azNmc2V1VE9uZTJHQ2t6QWxCREFpbVdscThHMUwwaUdlbDdiaXd2?oc=5",
-      "source": "Thời báo Tài chính Việt Nam",
-      "time": "Sat, 03 Oct 2026"
-    },
-    {
-      "title": "Xuất nhập khẩu của TP. Hải Phòng tiếp tục đà tăng trưởng hai con số - Tạp chí Kinh tế",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeENFM1kzMVcyN0FzZXVvLTVCYWNoU0JhV0YxQnQyT1pUUXRuQXFCZkNZT3RNZ2w5UExyc0F0MDBWZ3lyS0V4TUM3d1RRU0E4MmtDdElDMWdEdEExcGdtczNUVDJuNjZqR0VBQWxPam12b3U1OGxNZGxsZ2VaYWt3LWFobzlLMV9DM1BXMzVyMnBuM0V1MTh1VjhyRkJYRVhqaWFzOWpILTRTUnJqSUFjRHJoLVpvTHdDdkd0TGdlQQ?oc=5",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "time": "Wed, 16 Sep 2026"
-    }
-  ],
+  "machinery": [],
   "policies": [
     {
       "code": "moit.gov.vn",

@@ -1,13 +1,19 @@
 {
-  "updated_at": "21/12/2026 • 19:51 GMT+7",
+  "updated_at": "22/12/2026 • 01:40 GMT+7",
   "rates": {
     "usd_vnd": 26057,
     "eur_vnd": 27837,
     "cny_vnd": 3884
   },
-  "policy_updated_at": "21/12/2026",
-  "policy_timestamp": 1797857482,
+  "policy_updated_at": "22/12/2026",
+  "policy_timestamp": 1797878452,
   "macro": [
+    {
+      "title": "Việt Nam nhập siêu gần 150 tỉ USD từ Trung Quốc sau 11 tháng",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHhJODRza05ESUZLVHUweVdHVVdMVnM0ckpkSmZTQkVHbGhEMVZlYTU5MDQwVGdTM3E1X05WdUp2R0kzemlZakpqamhQMk9DekJBSnRzRU9iNHllVG1EQWUwQ2pEME04dHVoYy1kNThKQ3AwaWg2czFJTUdpUFFHR2ZndkFKY1VzSmh4OUpuNA?oc=5",
+      "source": "Báo Văn Hóa",
+      "time": "Mon, 21 Dec 2026"
+    },
     {
       "title": "INFOGRAPHIC: Xuất nhập khẩu Việt Nam - Trung Quốc đạt 330 tỷ USD trong 11 tháng - Tạp chí Kinh tế",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcEgtSHBOeVlmVjRNX3RyaEl0SGtXb0RCUXhuVl9nandval96enBTNjFFc0xHSE1JZUZTQUZFQ1d2UFBteWxkVFl1dGdKVUpmalhfWm5NemJMcDlOTkNEejJpWjdydi1yYXo4M0djTWNkUzhhRDF6Wjd6a1U1ZWk1ZG5CM1BkQUUtUmFmZktneVpZczR5ZWtrWmlETzFiTWVfTVozdURwVTNjVlEyRDE2Y3RHeDY2MC1iODFrQmhTRXB5akNFX1JNTUxQUDk?oc=5",
@@ -18,12 +24,6 @@
       "title": "Hải quan khu vực IX xử lý gần 800 vụ vi phạm về buôn lậu, gian lận thương mại và ma túy",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQzdONzI1aG9KT2QzMEFFQVo0NTdNVF9BWjJtYmNkRHBCZjNVMFRaOVpRS2lSLTd2bGUxdWlwUWQyZnV5S1NKMW1zV1RqY253VlNlTUtMOTBTYURMcExzT1dIbVNhd0cyTHRYZWNhX1hSMnFjOXI1WGtNZjlGNlBuMDl5bDdzSVR5bmxlSVV4S3ZRV3RTSERBSENmQkVPYXFKcjJneTZaZWhzYnFZQlBNN01JbnllaFlqU21KX2xTNWEwbGcxQ0trZ3pEaUZPdw?oc=5",
       "source": "Thuonghieucongluan.com.vn",
-      "time": "Mon, 21 Dec 2026"
-    },
-    {
-      "title": "Hộ kinh doanh không xuất nhập khẩu vẫn phải đi xác nhận hải quan?",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXBhQko3ZWdSMmk0SzZGTnViWTRxYTRhMUxzUVgwMHpuanJQMXEtbF9GR3VUTEV0N3JmcnRZZUZIQ0JrdGNKNUMtQ0xCdG96RjlWRGw4Yl9CTC00NVRGVDMwRnc5ckxqaDg1QzdrY1Izd1ltajh3YkRQQVVtZW93SWpLUERtQVktbDRvNVVFc19iUWtnSmc0N2UyRng2Y3JJV1dGdHVzWm4?oc=5",
-      "source": "Báo Thanh Niên",
       "time": "Mon, 21 Dec 2026"
     },
     {
@@ -134,18 +134,18 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVWtsWXhaWFNEeVZsRFpDSHB0QUlCUE5nTW1POXBSMHltUlRvdkNBOVg4SXd1YVhfOEJfZm5qTTFyN1RKeEk5c1MwOC1mNkhhVmVZcXM0LUdCTFRpR3BzSXV6ejRGSV8wb3JiQ05fR2QyVDUtejRjN3BEbmM0cUtyR2hJSXFYcEhmdDFPQU1DYzN2N0pLeWdRZ2FWT3h3NXJld0lSSDFnYw?oc=5"
     },
     {
-      "code": "PetroTimes",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Chuẩn bị cho \"làn sóng\" quy định mới về xuất xứ hàng hóa năm 2027",
-      "effective": "Fri, 11 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGR1MzNUSmVIMklkOWVzd0t5cjJ4Tk1WY1BCVjk1YjJ1Rk9PcnJQTlJ4MkF0MzlqQXFsX1Jna3N1N2hFVTN0VjA4emlILXRMSGtpWTF4MmJMdVV3ZFdkX3lIZGdoNzZOelpwVWEzMm5qdVROSGQyUzBTOTlUanIzakJKcm91aTRZRy1CUnRjZkk3dUVDR0NhRkQ5UjlxUQ?oc=5"
-    },
-    {
       "code": "Tạp chí Điện tử Luật sư Việt Nam",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Các trường hợp hàng hóa xuất khẩu đã thông quan vẫn bị kiểm tra xuất xứ",
       "effective": "Sat, 28 Nov 2026",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdG9TMnBsNXR0RUo0VW9ncGE1N2pRNHl1R0VDMTFDcnRxdGprM2dRdWFzZjc3eHhBcVQ4enBSeHFQazlvc0k2Z25BSXV2djRLTm1TWEpLRllTU0ZQdUFWajlOSE40X2dORENmeGJZQmlreDg0Umlvb1BWTHRRZlVGRkpjWEM5RWsxMGVHQmJpR0R6ZTlYQkoxRGhBc3ZKLURMT0E?oc=5"
+    },
+    {
+      "code": "PetroTimes",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Chuẩn bị cho \"làn sóng\" quy định mới về xuất xứ hàng hóa năm 2027",
+      "effective": "Fri, 11 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGR1MzNUSmVIMklkOWVzd0t5cjJ4Tk1WY1BCVjk1YjJ1Rk9PcnJQTlJ4MkF0MzlqQXFsX1Jna3N1N2hFVTN0VjA4emlILXRMSGtpWTF4MmJMdVV3ZFdkX3lIZGdoNzZOelpwVWEzMm5qdVROSGQyUzBTOTlUanIzakJKcm91aTRZRy1CUnRjZkk3dUVDR0NhRkQ5UjlxUQ?oc=5"
     }
   ]
 }

@@ -1,29 +1,23 @@
 {
-  "updated_at": "22/12/2026 • 01:40 GMT+7",
+  "updated_at": "22/12/2026 • 07:49 GMT+7",
   "rates": {
-    "usd_vnd": 26057,
-    "eur_vnd": 27837,
-    "cny_vnd": 3884
+    "usd_vnd": 26082,
+    "eur_vnd": 27907,
+    "cny_vnd": 3886
   },
   "policy_updated_at": "22/12/2026",
-  "policy_timestamp": 1797878452,
+  "policy_timestamp": 1797900560,
   "macro": [
     {
-      "title": "Việt Nam nhập siêu gần 150 tỉ USD từ Trung Quốc sau 11 tháng",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHhJODRza05ESUZLVHUweVdHVVdMVnM0ckpkSmZTQkVHbGhEMVZlYTU5MDQwVGdTM3E1X05WdUp2R0kzemlZakpqamhQMk9DekJBSnRzRU9iNHllVG1EQWUwQ2pEME04dHVoYy1kNThKQ3AwaWg2czFJTUdpUFFHR2ZndkFKY1VzSmh4OUpuNA?oc=5",
-      "source": "Báo Văn Hóa",
-      "time": "Mon, 21 Dec 2026"
-    },
-    {
-      "title": "INFOGRAPHIC: Xuất nhập khẩu Việt Nam - Trung Quốc đạt 330 tỷ USD trong 11 tháng - Tạp chí Kinh tế",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcEgtSHBOeVlmVjRNX3RyaEl0SGtXb0RCUXhuVl9nandval96enBTNjFFc0xHSE1JZUZTQUZFQ1d2UFBteWxkVFl1dGdKVUpmalhfWm5NemJMcDlOTkNEejJpWjdydi1yYXo4M0djTWNkUzhhRDF6Wjd6a1U1ZWk1ZG5CM1BkQUUtUmFmZktneVpZczR5ZWtrWmlETzFiTWVfTVozdURwVTNjVlEyRDE2Y3RHeDY2MC1iODFrQmhTRXB5akNFX1JNTUxQUDk?oc=5",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "time": "Mon, 21 Dec 2026"
-    },
-    {
-      "title": "Hải quan khu vực IX xử lý gần 800 vụ vi phạm về buôn lậu, gian lận thương mại và ma túy",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQzdONzI1aG9KT2QzMEFFQVo0NTdNVF9BWjJtYmNkRHBCZjNVMFRaOVpRS2lSLTd2bGUxdWlwUWQyZnV5S1NKMW1zV1RqY253VlNlTUtMOTBTYURMcExzT1dIbVNhd0cyTHRYZWNhX1hSMnFjOXI1WGtNZjlGNlBuMDl5bDdzSVR5bmxlSVV4S3ZRV3RTSERBSENmQkVPYXFKcjJneTZaZWhzYnFZQlBNN01JbnllaFlqU21KX2xTNWEwbGcxQ0trZ3pEaUZPdw?oc=5",
+      "title": "Hải quan Lào Cai siết kỷ cương, tập trung ngăn chặn buôn lậu",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3YwbWI3YU03NWtTSTRHYm5rOFViQlQ2TlN0Nkw4ZDl2ZC1NNGg3eFZleXFWT1VZbUpiWUZZYk00WEg5TzRiZVU3SFNvNmxnZVNBRXpTRnhNUTh0ZF9VX3BfVHFpVV9JZjRyWUFxbWwxeTg0ZzdJaC1pMjh0dHIyX3U3M0xGaDFfcXdPQWhVMTFfZDR0RTlpcXI0ak5zM0NkMFZKS0Y3eTZMUQ?oc=5",
       "source": "Thuonghieucongluan.com.vn",
+      "time": "Mon, 21 Dec 2026"
+    },
+    {
+      "title": "Hải quan cửa khẩu quốc tế Lào Cai tăng cường kiểm soát hoạt động xuất nhập khẩu qua biên giới - Tạp chí Kinh tế",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYmY3X2t5Mm5nRm1zbzNtckNwb0tvdXpQZ1U1WWF5TG1YekwwX2VDMnZoa2V4c0JNYU9nMXlPMlBMSmJSMUtWQnV3ekNFc3ItejV6U3dJWVBqR0tqVDNOTEgzdllBczNtQW1OVjhUdHFsVWh0a1VTbHVUckE2Vm9EMGxmNmF4dmtoQWlKTHRkRDA0X19SWGN0Rl92NlRwV25JUzJaQ2ttSDJSbnF4MVo0SERJRFBIaEQ0SEtRUUVOR21SY3Z4RUhMaTN4U0lTWl9hYzdBZUhJcmdyQXN0RVBTMVhySQ?oc=5",
+      "source": "Tạp chí Kinh tế - Tài chính Online",
       "time": "Mon, 21 Dec 2026"
     },
     {
@@ -31,6 +25,12 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZFdnbWhJU0tvZWUzdGp2Q2dxRW9kbGpVaUN4dFZRUnhCTmZZQ2drNXFhNk9zanFROVhhTVBVUWp4RWRvUTNtSWhwcUdOV0ExRWx2c0pYdmRSYkRFN2QyOWlHM0xQOUxSTkd5TEtvc1kyekk0NklTTXFUSjZLYXljeC1vVnFlOGVqZTRfUk9qV1h2U0JpbWFzeTdmc282MDRoNkhMa2Ywb0tLbkRiZ1ZrSUUyVlNFUzFOdVZSVUxwQQ?oc=5",
       "source": "Thời báo Tài chính Việt Nam",
       "time": "Sat, 19 Dec 2026"
+    },
+    {
+      "title": "Hộ kinh doanh không xuất nhập khẩu vẫn phải đi xác nhận hải quan?",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXBhQko3ZWdSMmk0SzZGTnViWTRxYTRhMUxzUVgwMHpuanJQMXEtbF9GR3VUTEV0N3JmcnRZZUZIQ0JrdGNKNUMtQ0xCdG96RjlWRGw4Yl9CTC00NVRGVDMwRnc5ckxqaDg1QzdrY1Izd1ltajh3YkRQQVVtZW93SWpLUERtQVktbDRvNVVFc19iUWtnSmc0N2UyRng2Y3JJV1dGdHVzWm4?oc=5",
+      "source": "Thanh Niên",
+      "time": "Mon, 21 Dec 2026"
     }
   ],
   "agri": [
@@ -93,6 +93,12 @@
       "time": "Fri, 09 Oct 2026"
     },
     {
+      "title": "Xuất nhập khẩu của TP. Hải Phòng tiếp tục đà tăng trưởng hai con số - Tạp chí Kinh tế",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeENFM1kzMVcyN0FzZXVvLTVCYWNoU0JhV0YxQnQyT1pUUXRuQXFCZkNZT3RNZ2w5UExyc0F0MDBWZ3lyS0V4TUM3d1RRU0E4MmtDdElDMWdEdEExcGdtczNUVDJuNjZqR0VBQWxPam12b3U1OGxNZGxsZ2VaYWt3LWFobzlLMV9DM1BXMzVyMnBuM0V1MTh1VjhyRkJYRVhqaWFzOWpILTRTUnJqSUFjRHJoLVpvTHdDdkd0TGdlQQ?oc=5",
+      "source": "Tạp chí Kinh tế - Tài chính Online",
+      "time": "Wed, 16 Sep 2026"
+    },
+    {
       "title": "5 giải pháp đưa Cần Thơ thành trung tâm logistics miền Tây",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjltRnFobWRVbXVVb29UOUMtOFRwQi1JWko1OXF4WFloYTdVWUwwRGNXU1djMFQyNU5wYnFtelZqOTNxQUxhTDg5U0ktdUgxak00MDVLYVdEMUdENGV6ZHQ2cFhiV1JTeHI2UXVldHRmRHJGYWFhaEc0OF9GcEs5UFpzcXd0TndqZXFPWTAwSEtoS2I1dHY3MzZMaUZZdw?oc=5",
       "source": "Tạp chí Công Thương",
@@ -103,21 +109,15 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHFBSnhkVkpha3hyTzlCd3hMTzR5QWVkenRuaXNENkFFdG4xM3hkLWNxamhaT1l4dW1Ic2htcHFjVGpyRHFLZTdkZ1VOQkxFQU5wR195WWI2RXhraDV4cjdQUjJUMUxxZldmcldacTFicm5WTVlWbDB0azNmc2V1VE9uZTJHQ2t6QWxCREFpbVdscThHMUwwaUdlbDdiaXd2?oc=5",
       "source": "Thời báo Tài chính Việt Nam",
       "time": "Sat, 03 Oct 2026"
-    },
-    {
-      "title": "Xuất nhập khẩu của TP. Hải Phòng tiếp tục đà tăng trưởng hai con số - Tạp chí Kinh tế",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeENFM1kzMVcyN0FzZXVvLTVCYWNoU0JhV0YxQnQyT1pUUXRuQXFCZkNZT3RNZ2w5UExyc0F0MDBWZ3lyS0V4TUM3d1RRU0E4MmtDdElDMWdEdEExcGdtczNUVDJuNjZqR0VBQWxPam12b3U1OGxNZGxsZ2VaYWt3LWFobzlLMV9DM1BXMzVyMnBuM0V1MTh1VjhyRkJYRVhqaWFzOWpILTRTUnJqSUFjRHJoLVpvTHdDdkd0TGdlQQ?oc=5",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "time": "Wed, 16 Sep 2026"
     }
   ],
   "policies": [
     {
       "code": "Thuonghieucongluan.com.vn",
       "scope": "Quy định XNK & Hải quan",
-      "summary": "Chính sách hải quan mới: Tăng minh bạch, mở rộng dư địa tận dụng FTA",
-      "effective": "Tue, 08 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMTl6Y2pKeUxybjRZZmFkLUo2cE1pOGI2b0ZpWDRtRHhsb19NU2x1TldjbGx3cUtkMWRCQUlDMHE1bEdESnRfeWRJT1pWcG9lSGVvY0hiZzZCcHpwU0tYS0V3SUtCbTVWcWVDYWxDRlVpYkpOWi1TY1VKY0RZNmRqWjNYalkwYWkyNXRRam5JRE1pdmZVaWNtTXFOaTJyalRtQmVLTlNrdnhxTkphREdfMTFhOA?oc=5"
+      "summary": "Chuẩn hóa dữ liệu logistics, tăng cường giám sát hàng hóa xuất nhập khẩu",
+      "effective": "Mon, 21 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHN6TWx5dEtEVEJibXJpTlJhTmVjUXNJWkdlUEVPS2hacEtJMWpLSUo0dGlRVXRHNEYta1JTaGNLajVJQzZwMkgtcHhvWlUtWWg1ZkZaSDR0cGVfeC03VEZJclNBYnlUVVhlLWJYdTR2VTJNWEkyS2NMc2xlR2RSYnVwQmRhZGttcUdOSGtNcjBWckxhczhIeUJITVFDRGgtak1Yd0pubzlCMW9QeDJjSnhCcmNCdXF2MEE?oc=5"
     },
     {
       "code": "moit.gov.vn",

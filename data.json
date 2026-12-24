@@ -1,13 +1,38 @@
 {
-  "updated_at": "24/12/2026 • 13:54 GMT+7",
+  "updated_at": "24/12/2026 • 19:48 GMT+7",
   "rates": {
     "usd_vnd": 26045,
     "eur_vnd": 27811,
     "cny_vnd": 3881
   },
   "policy_updated_at": "24/12/2026",
-  "policy_timestamp": 1798095292,
-  "macro": [],
+  "policy_timestamp": 1798116534,
+  "macro": [
+    {
+      "title": "Xuất nhập khẩu qua Hải quan Thái Nguyên năm 2026 đạt hơn 62 tỷ USD - Tạp chí Kinh tế",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeGFpY3hOa2lMMXoybzM2Y0pvQ21uXzdndC1nVHFnc3AxeGxnMFh3dS1wR1E0M21wQlNwejZieXhyTnRNal9hcDJGVkJTRTZrbl96ci1FZlExT1MtMDU3Z3dpMkMwa2ZYTmd5LTNzTVdZQ0tPeWRWR19IRGFzRUE0SHRVaGs0TkJ0ckMtWG1kMURSczZXZjI1N0R4RUhPMEk0R1BiSGR4d2lZMHFVcTNNQW5lR19JQ2huNWxWdW5fSQ?oc=5",
+      "source": "Tạp chí Kinh tế - Tài chính Online",
+      "time": "Thu, 24 Dec 2026"
+    },
+    {
+      "title": "Xuất nhập khẩu cán mốc 1.200 tỷ USD trước khi kết thúc năm 2026",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVRHQ0JwdnZ3ZWJSVmgxc1ZpUm53MmR3MEtkVGg4NFJ4VFlZLVBSUGdGQ2hFRlVteWNfTFZVdm9FSEFSeThoNXNtQjh0RllMZC1vQlBDTGFtb2o1VTl2QTFFTWtUbFdMODJmX2tVRTJqbi04d01YbHYzbXBXMHFJMF9rNk9Kc1lHcHJRaDlmQV9uVWFTRFY4TG5ydE1VMTN0?oc=5",
+      "source": "Báo Đồng Tháp",
+      "time": "Thu, 24 Dec 2026"
+    },
+    {
+      "title": "Hải quan khu vực I thu ngân sách đạt 45.934 tỷ đồng",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZzdTOTJhOHZYak1sMnZPcEwyd1VmUFhuOF8zWHM2akJZR085dmxhS21NQXV5MnJmZ2syaDc4MXkyb0pjUTJmTFJzQ2MzeEJvWVdKTExVUkVPWVJjQ0RyYmkydVBhMXR3cWVzdFBuNWlHYlBUcEZVZkZHaFhJX1lHSkgyamR2dTRZbFFSVk5FZjJCRFptZ01xWEdWbVNoQQ?oc=5",
+      "source": "Thời báo Tài chính Việt Nam",
+      "time": "Thu, 24 Dec 2026"
+    },
+    {
+      "title": "Hải quan khu vực I cần tăng cường chống buôn lậu, gian lận thương mại trong năm 2027",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN1FBekxhS0xpVG9ONGllM2VBdkV5bDNLWkgyUm5Da2RvNFJGcHB2dHF0LW1ob2tXMENLQlgzQnNMUF9UR28zc1NEd00tV3Y2QUx1eGVvRjlPNWotTDhGZ1ZyT09FVE5xNnlJRlNZVkg2MXd0SW1BN0VtOFUyZ1JDYXI3WnhobnVfSDJlQkVrRUZISnd6QndJS0FTZ1I0QS14Zy1EMk5ESTNadUdjUXhKelRnVzlTemFyZlVTckxBaTUzTUI5UkdkSGRR?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "time": "Thu, 24 Dec 2026"
+    }
+  ],
   "agri": [
     {
       "title": "Khơi thông dòng chảy nông sản Việt sang Trung Đông",
@@ -80,19 +105,33 @@
       "time": "Wed, 16 Sep 2026"
     },
     {
-      "title": "Doanh nghiệp logistics đón sóng lợi nhuận tăng",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHFBSnhkVkpha3hyTzlCd3hMTzR5QWVkenRuaXNENkFFdG4xM3hkLWNxamhaT1l4dW1Ic2htcHFjVGpyRHFLZTdkZ1VOQkxFQU5wR195WWI2RXhraDV4cjdQUjJUMUxxZldmcldacTFicm5WTVlWbDB0azNmc2V1VE9uZTJHQ2t6QWxCREFpbVdscThHMUwwaUdlbDdiaXd2?oc=5",
-      "source": "Thời báo Tài chính Việt Nam",
-      "time": "Sat, 03 Oct 2026"
+      "title": "Xuất khẩu TPHCM tăng, chi phí logistics vẫn là điểm nghẽn",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0ZxMFQySmFSM0kzM1p5d3c0SUFDSkFNaGhxMGRUakIzNnlkQ1VMYkh3Y0NVYl9Ic3ZYTmJXT21JRmoxWURFRllHTnFzU3FPOFRNdlJsMU5jMTdOc1dqRnNrbUVMaWVJUlBYVFBXczZzT3NHZ0l6NzlDUlJtT3FpeG5zUk1Zb0o1SXMzMlNrZHJIZl84S1BRTTVZVUU0N1E?oc=5",
+      "source": "Laodong.vn",
+      "time": "Mon, 21 Sep 2026"
     }
   ],
   "policies": [
+    {
+      "code": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Hàng hóa nhập khẩu dưới 1 triệu đồng được miễn thuế nhập khẩu từ tháng 3/2027",
+      "effective": "Tue, 22 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3JaaUV5Ny1YaDdOaDVtN0NwdWxyTWFUNGhKc29PYjV6N3FNbUg4czlPUGlxeG53V3RuMGdMZlROeUtwSGhmWmlYNlZBQ2pFWkRISVlteTh2alE5T2xfTEctVGRnVDdyYmJZSlRNa2lIbkVEUzRBeW51XzJLYmhPeXVYanZQUDQ3SmQ4SU8xaGI5TFZROW9TdFI5Q1h1TmxNbkczcDQyMXhvRnRuRlE?oc=5"
+    },
     {
       "code": "Thuonghieucongluan.com.vn",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Chuẩn hóa dữ liệu logistics, tăng cường giám sát hàng hóa xuất nhập khẩu",
       "effective": "Mon, 21 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHN6TWx5dEtEVEJibXJpTlJhTmVjUXNJWkdlUEVPS2hacEtJMWpLSUo0dGlRVXRHNEYta1JTaGNLajVJQzZwMkgtcHhvWlUtWWg1ZkZaSDR0cGVfeC03VEZJclNBYnlUVVhlLWJYdTR2VTJNWEkyS2NMc2xlR2RSYnVwQmRhZGttcUdOSGtNcjBWckxhczhIeUJITVFDRGgtak1Yd0pubzlCMW9QeDJjSnhCcmNCdXF2MEE?oc=5"
+    },
+    {
+      "code": "Vietnam.vn",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Gia Lai xử lý 2.500 hồ sơ C/O, chuẩn bị triển khai quy định mới",
+      "effective": "Thu, 24 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUDl4eDZkODBOX2o5WnQxd3NxYWo0U2gzSjRqVWp3QXhOQi1nNEZyQlowUW90S0t1OXBtN2s2bmtUdS1fZWFHY0huaW9kTkxOSU9JUHNSbzhuTER3cEphN1BETHYta0VkVE9CZnV4WlVVMnV5b2djdEVNaWtObFhrc3VCNXJCM1hwTE56Mk1n?oc=5"
     },
     {
       "code": "moit.gov.vn",
@@ -102,25 +141,11 @@
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQkhGQkFFeDQxalZFTHd3T3MxVDAyWHA1T0xvMDhVLXByamJrcUEwTmpmMEotUHVqTFlIbEZCemJyRXVlYjZpcXdvY0RGTnMxMmNTS1hYZTV6R3Fob1diZ1g3TTVKdFl1aERvU0duZEN1RndYN1hCMVlkZXFhTkdwc2FKclk1Nl9qTC1KMzdPOERVNzNlQk9VaFZNeXdLTGt3WHpLNU9ZSmRvdzNOLUNpSmsyNTRtSFNkUlhUZ1BiQmNGaWVOcUlvMnRXeXh5ZnU2UE1LSGJ3S3BMMFR0eGJEb1I3ZDB6Z0tBMHBHMkNPdkJLdktLV0E?oc=5"
     },
     {
-      "code": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Hàng hóa nhập khẩu dưới 1 triệu đồng được miễn thuế nhập khẩu từ tháng 3/2027",
-      "effective": "Sun, 06 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3JaaUV5Ny1YaDdOaDVtN0NwdWxyTWFUNGhKc29PYjV6N3FNbUg4czlPUGlxeG53V3RuMGdMZlROeUtwSGhmWmlYNlZBQ2pFWkRISVlteTh2alE5T2xfTEctVGRnVDdyYmJZSlRNa2lIbkVEUzRBeW51XzJLYmhPeXVYanZQUDQ3SmQ4SU8xaGI5TFZROW9TdFI5Q1h1TmxNbkczcDQyMXhvRnRuRlE?oc=5"
-    },
-    {
       "code": "Vietnam+ (VietnamPlus)",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Phân cấp cấp C/O: Tạo thuận lợi cho doanh nghiệp xuất nhập khẩu",
       "effective": "Fri, 11 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVWtsWXhaWFNEeVZsRFpDSHB0QUlCUE5nTW1POXBSMHltUlRvdkNBOVg4SXd1YVhfOEJfZm5qTTFyN1RKeEk5c1MwOC1mNkhhVmVZcXM0LUdCTFRpR3BzSXV6ejRGSV8wb3JiQ05fR2QyVDUtejRjN3BEbmM0cUtyR2hJSXFYcEhmdDFPQU1DYzN2N0pLeWdRZ2FWT3h3NXJld0lSSDFnYw?oc=5"
-    },
-    {
-      "code": "Tạp chí Điện tử Luật sư Việt Nam",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Các trường hợp hàng hóa xuất khẩu đã thông quan vẫn bị kiểm tra xuất xứ",
-      "effective": "Sat, 28 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdG9TMnBsNXR0RUo0VW9ncGE1N2pRNHl1R0VDMTFDcnRxdGprM2dRdWFzZjc3eHhBcVQ4enBSeHFQazlvc0k2Z25BSXV2djRLTm1TWEpLRllTU0ZQdUFWajlOSE40X2dORENmeGJZQmlreDg0Umlvb1BWTHRRZlVGRkpjWEM5RWsxMGVHQmJpR0R6ZTlYQkoxRGhBc3ZKLURMT0E?oc=5"
     }
   ]
 }

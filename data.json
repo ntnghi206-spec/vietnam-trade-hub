@@ -1,16 +1,16 @@
 {
-  "updated_at": "26/12/2026 • 01:40 GMT+7",
+  "updated_at": "26/12/2026 • 07:47 GMT+7",
   "rates": {
-    "usd_vnd": 25988,
-    "eur_vnd": 27816,
-    "cny_vnd": 3885
+    "usd_vnd": 25963,
+    "eur_vnd": 27780,
+    "cny_vnd": 3882
   },
   "policy_updated_at": "26/12/2026",
-  "policy_timestamp": 1798224020,
+  "policy_timestamp": 1798246068,
   "macro": [
     {
-      "title": "Hải quan cửa khẩu quốc tế Nậm Cắn: Phát hiện, xử lý 62 vụ vi phạm pháp luật hải quan",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYlhxZUVsVUFEbEFHOV9hOXJsOGtZc0luUnBUc2hldmRWWEc2NnVXalhOR1pFZ0hHbVpjb0MzcDlyMXNILVItd1N6N1JEWWJiQW1PR1ZNZjMyYmprSzJ3RXFiU1owb1dYd2NrWFBNTkh2anNpcVFjS21YcnZ6c2JJcUROXzRMLXNmOFdoYmMwMUZMLVFBREZhWHJEN2dWV2FpM0FjUmJLYnlnbi03dEVvZW5FMGVPeXRwdWNjcm9mbVZPZzFBUUtNSA?oc=5",
+      "title": "Hải quan Thái Nguyên: Nâng cao hiệu quả chống buôn lậu, gian lận thương mại trong năm 2027",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeXEyRTVGb0ZEMk5mc242ZnNvemFJYXV0T2JhX2t4NzhtWVFmUGI1LXZqa0ZzS19Mdm51aC1CbS03ZlgzbFJtNlA3QzZDMGZkb0RQWV9FVmg1SjdPTU9zNWgzWFBKRXRkZUoxNHRfZmpQQzNhMHBFeG10ZGY0ME5BbHFpR2NCd0NDOGFLaTdGVGJ4MEJZcEJzeHgwdnAydnN3NldGT3pteHJPbzNBNXNocG9qOHAyUUdYcUhUVF9CRjFyZnI4MlIyNnJPVF9TVVU3?oc=5",
       "source": "Thuonghieucongluan.com.vn",
       "time": "Fri, 25 Dec 2026"
     },
@@ -27,10 +27,10 @@
       "time": "Fri, 25 Dec 2026"
     },
     {
-      "title": "Hải quan khu vực XIX bứt phá thu ngân sách năm 2026 - Tạp chí Kinh tế",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNck1IR2FQVHFNdG8tUnZuc2Z3ei1sRE1tRE5MbS01dnVhcDU5bUFKSVpPWlVZV1JwOGlrZDV2UFVvNDMzaW9GVFBjdnZUNkRUVXJhMm84eFJVOE5aSWpUd1VENXBBTU1xaFYycGpNaG1FNU9xaVBGd1ZBeTByOWF5eHB3eUhGWjZqX1lLNGZscmo3YkN5RWYxS21UWVJzRm95dlF5aXpTa3hqbnc?oc=5",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "time": "Fri, 25 Dec 2026"
+      "title": "Xuất nhập khẩu cán mốc 1.200 tỷ USD trước khi kết thúc năm 2026",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLUtnVkg0ZmZDYXRGQlFQZFNoOXRDUHJtek05b0F1c1BCQmR5bjNYdE9SYTNCQ0FuUGZfa0FtQkFvRTI3T0lzbHA2V21LRzZlb0VvaXpmcmxYTWFoQ1VXTXptMTgwNUJCTGdGMmlROUNUdW9HRVllTDVsVHBTNEVRR2REcHY2WFhnVVB4STlhcUFEWEtwU19seFVUZ25kTU0?oc=5",
+      "source": "Báo Nhân Dân điện tử",
+      "time": "Thu, 24 Dec 2026"
     }
   ],
   "agri": [
@@ -113,6 +113,13 @@
   ],
   "policies": [
     {
+      "code": "Thuonghieucongluan.com.vn",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Tiêu chí xuất khẩu khoáng sản: Tránh tạo rào cản cho doanh nghiệp",
+      "effective": "Fri, 25 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb1d2TzQ1cjdoRm5VQUNnTU5xQlBqZVFSSldaQnd4Ym1OYzRNT1Rpc0pDc2N2ZVlHd0hQdzNRaEVpaEFxbjVQM053cnFJRWtNeW1VQU5PQkx1WUNLdEdXYjJyUzg3WDNlZ3BCdWxaSlFCbDAzNnhEMUtfOUhOU1VBR3VHT2lpaWM2d1pUSEl0Skc5S1R6UVUyeXJvLTNvYWxzblh6VVpWQm5FYzlDQlFyWA?oc=5"
+    },
+    {
       "code": "baochinhphu.vn",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Đề xuất hạn ngạch thuế quan nhập khẩu mặt hàng muối năm 2027",
@@ -136,16 +143,9 @@
     {
       "code": "Thuonghieucongluan.com.vn",
       "scope": "Quy định XNK & Hải quan",
-      "summary": "Chuẩn hóa dữ liệu logistics, tăng cường giám sát hàng hóa xuất nhập khẩu",
-      "effective": "Mon, 21 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHN6TWx5dEtEVEJibXJpTlJhTmVjUXNJWkdlUEVPS2hacEtJMWpLSUo0dGlRVXRHNEYta1JTaGNLajVJQzZwMkgtcHhvWlUtWWg1ZkZaSDR0cGVfeC03VEZJclNBYnlUVVhlLWJYdTR2VTJNWEkyS2NMc2xlR2RSYnVwQmRhZGttcUdOSGtNcjBWckxhczhIeUJITVFDRGgtak1Yd0pubzlCMW9QeDJjSnhCcmNCdXF2MEE?oc=5"
-    },
-    {
-      "code": "moit.gov.vn",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Cục Xuất nhập khẩu thông tin quy định mới của Trung Quốc đối với đăng ký doanh nghiệp xuất khẩu, ...",
-      "effective": "Thu, 12 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQkhGQkFFeDQxalZFTHd3T3MxVDAyWHA1T0xvMDhVLXByamJrcUEwTmpmMEotUHVqTFlIbEZCemJyRXVlYjZpcXdvY0RGTnMxMmNTS1hYZTV6R3Fob1diZ1g3TTVKdFl1aERvU0duZEN1RndYN1hCMVlkZXFhTkdwc2FKclk1Nl9qTC1KMzdPOERVNzNlQk9VaFZNeXdLTGt3WHpLNU9ZSmRvdzNOLUNpSmsyNTRtSFNkUlhUZ1BiQmNGaWVOcUlvMnRXeXh5ZnU2UE1LSGJ3S3BMMFR0eGJEb1I3ZDB6Z0tBMHBHMkNPdkJLdktLV0E?oc=5"
+      "summary": "Quy định mới về xuất xứ hàng hóa: Bảo đảm thông suốt thủ tục cấp C/O",
+      "effective": "Fri, 25 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVVpEWDNUNGpidzdOMy1HOU1acGhoX0l2QVQ5UWlqVEdFYl8wQjZWNDA2ZmV2ZlFVaS04ODNnX1FBaUVHWGxTV2FFRHlTYVlQRW16N2dGLTMyLVpQMklVaW5oWjBhTWVzZmM5d2FFZnJJd0VTeWlreFhzR3hIVFI2RExPaUtMQXJnUXRRN25JRDlPS1RwaWlyOXFxVHozMm1tOTNEZThMcTNhMU54M3NBN2Z4ejI?oc=5"
     }
   ]
 }

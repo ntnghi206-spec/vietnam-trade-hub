@@ -1,13 +1,19 @@
 {
-  "updated_at": "26/12/2026 • 13:46 GMT+7",
+  "updated_at": "26/12/2026 • 19:39 GMT+7",
   "rates": {
     "usd_vnd": 25963,
     "eur_vnd": 27780,
     "cny_vnd": 3882
   },
   "policy_updated_at": "26/12/2026",
-  "policy_timestamp": 1798267563,
+  "policy_timestamp": 1798288787,
   "macro": [
+    {
+      "title": "Xuất nhập khẩu Việt Nam vượt 1.200 tỷ USD năm 2026",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZGpZaDJ0OGhwWjJ6SFFiekhDZHVwQTJsOUwtUllOLUhxTmJOUzVIaFdiMDZUV3NteEU1MUlIb0JaZ1liYXB6RHVSckVzQ0VTOGhJOHNOQ1FsWE4yc0t2SUVxbjVHbE9pTGxCcXhPMlk1c1U4TWRnc2lmbU5ZQjh0emdHWkhEVlZ2?oc=5",
+      "source": "Báo Công an nhân dân",
+      "time": "Sat, 26 Dec 2026"
+    },
     {
       "title": "Kim ngạch đạt 136,7 tỷ USD, Chi cục Hải quan khu vực III thu ngân sách 97.031 tỷ đồng và triệt phá nhiều vụ buôn lậu lớn",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPa0VSUVBleHpSMWFpUVVwdk9NdlUxZHpRZUpTMmVrcmlvSUEtVkZaSk55cWltcTl3VEtGTE1ReDVPM28tLTVpYXZ3T0pPY3p1dWNDMjRVRE51Q081X3pEVHhteUJoYjdJX1Q4TjhPdE1BOGpBd1dmUjlpeThGRkc2TnhtU0tmRE1iNmUxTVBSX1NNanc3NDRhd2VndnotMnRRZmpXZ0NXNkpkWEVjUGdPTWNQeU9YV1RSbDR6Ri01MVltTXk2c05KclFfYnh6QXMyU3NqV1B2Y1V4OWs1MGFfRURqTmozclkxZnF0Uk5OcW5KYUFaeno5QVdn?oc=5",
@@ -15,25 +21,25 @@
       "time": "Sat, 26 Dec 2026"
     },
     {
-      "title": "Việt Nam xuất khẩu 8,1 triệu tấn gạo, riêng Philippines nhập gần 3,3 triệu tấn",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhpUzdHcjNzNXJSRktJR3p1NUdfRUtXVDFJdkxhZXNmaXlmSjQ3Z1Z3NThySE1jdGQ3QWRoLUcxVUl6cmRsMk96VGlXVVRIQWI1RlRBQWxNQjNURkxDd21iSWVsdGc1NkQ2ZmI3TlQyVXkxaTJER1RJZkR3RHFrVlhMM0s5V0JaNEhCYXl3RnA1dVgxTXphZHEzWFZLRkJxdWRJT2N1eC1wWHJS?oc=5",
-      "source": "Baodautu.vn",
-      "time": "Sat, 26 Dec 2026"
-    },
-    {
-      "title": "Hải quan Hà Nam thu ngân sách vượt chỉ tiêu phấn đấu",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3ZYWldJdFFTcGFCcURiZVhRaVI1b0Z0MEhKZmFHcFJqVHp0OElubkFsaDl0bGNjQmRzWWpXU2Q3eHM1cDJ0NFNfa2VzYVh4UGR5YzBhUDVLZk9PS0FmMWFlVHdPTjdKY2ZFN0VjOWxXM1I1ZDJ3VEdHakNzVkhncGZoUUNvN3VlWVJBY1luSEc4S2dXanBiSTBmRlJ1VWc?oc=5",
-      "source": "Thời báo Tài chính Việt Nam",
-      "time": "Fri, 25 Dec 2026"
-    },
-    {
       "title": "Xuất nhập khẩu qua Hải quan Thái Nguyên năm 2026 đạt hơn 62 tỷ USD - Tạp chí Kinh tế",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeGFpY3hOa2lMMXoybzM2Y0pvQ21uXzdndC1nVHFnc3AxeGxnMFh3dS1wR1E0M21wQlNwejZieXhyTnRNal9hcDJGVkJTRTZrbl96ci1FZlExT1MtMDU3Z3dpMkMwa2ZYTmd5LTNzTVdZQ0tPeWRWR19IRGFzRUE0SHRVaGs0TkJ0ckMtWG1kMURSczZXZjI1N0R4RUhPMEk0R1BiSGR4d2lZMHFVcTNNQW5lR19JQ2huNWxWdW5fSQ?oc=5",
       "source": "Tạp chí Kinh tế - Tài chính Online",
       "time": "Thu, 24 Dec 2026"
+    },
+    {
+      "title": "Việt Nam xuất khẩu 8,1 triệu tấn gạo, riêng Philippines nhập gần 3,3 triệu tấn",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhpUzdHcjNzNXJSRktJR3p1NUdfRUtXVDFJdkxhZXNmaXlmSjQ3Z1Z3NThySE1jdGQ3QWRoLUcxVUl6cmRsMk96VGlXVVRIQWI1RlRBQWxNQjNURkxDd21iSWVsdGc1NkQ2ZmI3TlQyVXkxaTJER1RJZkR3RHFrVlhMM0s5V0JaNEhCYXl3RnA1dVgxTXphZHEzWFZLRkJxdWRJT2N1eC1wWHJS?oc=5",
+      "source": "Baodautu.vn",
+      "time": "Sat, 26 Dec 2026"
     }
   ],
   "agri": [
+    {
+      "title": "Xuất khẩu nông sản hướng tới 80 tỷ USD: Tăng giá trị để bứt phá chuỗi cung ứng",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMlFoSE5WYXdqWHRxWnJqOTcycmNJeDdGQlZHamxBMW5KTVhVdXhCOUtjQVRGQklyM1RuZWxJcjBhZUtPYnEySlZTWXVhQXFzZEM1TFpFd190UlpLbVpHaGxGcXZ6UnRxVTNMVlNFRkZ6VnNBQk5rQWNscllIbGZUSUZDQi1FRkFVY2RKMVc2ZE5McWw5Z1NUOGpIM2N3aFdTYk9pdG1DaF9uRS1YdEN0SFhQSG9WLW0xUDMyN0xwVQ?oc=5",
+      "source": "Tạp chí Thương trường",
+      "time": "Sat, 26 Dec 2026"
+    },
     {
       "title": "Giá nông sản hôm nay 26/12: Cà phê chạm 75.000 đồng/kg, hồ tiêu tăng, gạo ổn định",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQklTajFYcUdBTWhBUUg5S2c0SldXOVIzZnJTb0ZCeTlsS1dEYkJiZHBJSzlLQWZQXzVWeG10RkxBN19XQlVETFdwajJLMVlXWDNBN1RvRWdUdFJrR3VIb2NnZ0xSc1BCanRXZk1USEpXc3FMZTJUTXJUbVR4YXdpYUpkUHJHcVZzakE1R1JsZXRFelJjNjYzbjFSYnJDa0o1QnVsN2FzRzFvRkNvVHJwSFlZWEp6R3ozTjBXaQ?oc=5",
@@ -47,16 +53,10 @@
       "time": "Tue, 22 Dec 2026"
     },
     {
-      "title": "Nâng sức cạnh tranh cho nông sản hữu cơ Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWmZBZG52X1c4dWFuLUNpenhaWXNiWGw1Y3BQUWJaeGxWa1kyVjJOQVRMWTdPcUNzVVctbWZNdGpHQk1vLVpRTGM4Z1gxUm5mMzRQdUlSM01wY3dNc1lId1ZsZGk3Ym1jM3p5LUJJQWZFcUJVYlNsYlJteUstRW1RRDdmODZOQzI3RHJqcFBXaVQydw?oc=5",
-      "source": "BÁO SÀI GÒN GIẢI PHÓNG",
-      "time": "Tue, 15 Dec 2026"
-    },
-    {
-      "title": "Nông sản hữu cơ Việt Nam: Đổi cách xúc tiến để mở rộng thị trường",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWVlDdXNaUXYtUkJaM012OF8ya25aTmFUMnlFb044Qm5xb2xyUnZmaUdJTzRYZl9SNnJ1Qng1MHRtWGFVOVJzazk3bm5iRjVwR1ZWYVNLZW1aaGtEYWZreUhUblFuSjB2U1FPUkdRbjlEbmpnMFdGMF9DZzhvOFB2MkMtVzdnTzdLdGF5MUxZXzBOM2Jac1NSeHpoY0FtZ2JEWlV3SlFtY3pBa0p4RFFFbA?oc=5",
-      "source": "thuonghieucongluan.com.vn",
-      "time": "Wed, 16 Dec 2026"
+      "title": "Xuất khẩu nông sản: Rau quả bứt tốc, cà phê và gạo giảm kim ngạch",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQk5SbVJ2ejRhX1hSbk1hQTFoUnhMRE9aTDdyRnBkMS1mcmNSajZuS3ZXbnNxZXpGcS1GVDJfZ3B3cVo1Q3M3TkRvTjR1dGhCRURnd2ZhOWd4TUtxWC1xU3BGVG9xWTBFNTBfR1FaR3RicjlfLXdXbE9JMHRFSDRlWkx3WlRwa2lOeEpaeFZqVmRRSEJGd0VSMUZHWjk?oc=5",
+      "source": "Báo Công Lý",
+      "time": "Mon, 16 Nov 2026"
     }
   ],
   "textile": [
@@ -79,10 +79,10 @@
       "time": "Mon, 03 Aug 2026"
     },
     {
-      "title": "Xuất khẩu dệt may năm 2026 sẽ cán đích 48 tỷ USD",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWkdSczl3TlFXNEhGVFlObkZOaS1uOWkzQ3VKa3NDUjZLWklJOHZ3T2FlLUR4bWFfWUhKTGYxMWFmQVJXXzJrZkUxcl9FWmc1NjZ2RDdUbnloSGdZUnJaXzNkTjM1Ylpzd3hYc2ZodmFvSFNzX0wwNmw2Wnl1YjZzZ0NrTXQ5RWRX?oc=5",
-      "source": "Baodautu.vn",
-      "time": "Mon, 30 Nov 2026"
+      "title": "Năm 2026, xuất khẩu dệt may 'về đích' với 48 tỷ USD",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93aXJiX09TMURxWEIzbFprTVZKNnNYaFBsTzBEblRhV2FyNFRlQzl0bkRsZ0F3dXlJeDAyWEQ5LVgyNkZGTjNZbmc0ZldMTUpBdmF0VjV1QnhybVlENndUcll3VFNvU1pVQXNpbW5rQU5VV1NXd1RUNmZOUQ?oc=5",
+      "source": "Vietnam.vn",
+      "time": "Wed, 23 Dec 2026"
     }
   ],
   "machinery": [
@@ -127,18 +127,18 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhpUzdHcjNzNXJSRktJR3p1NUdfRUtXVDFJdkxhZXNmaXlmSjQ3Z1Z3NThySE1jdGQ3QWRoLUcxVUl6cmRsMk96VGlXVVRIQWI1RlRBQWxNQjNURkxDd21iSWVsdGc1NkQ2ZmI3TlQyVXkxaTJER1RJZkR3RHFrVlhMM0s5V0JaNEhCYXl3RnA1dVgxTXphZHEzWFZLRkJxdWRJT2N1eC1wWHJS?oc=5"
     },
     {
-      "code": "baochinhphu.vn",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Đề xuất hạn ngạch thuế quan nhập khẩu mặt hàng muối năm 2027",
-      "effective": "Fri, 25 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUtHV29vVjVBeU5GX0lUZ2RuMEZqNTVVX3ItSmVKbHUxUWdGVkNlVlFXU0ZBMW5UeVFYY0VQN21UbV9faU1qYlNiX1FTZHdHeFI5WmJvS1lDak16akxETnlrYm9LUzNSakZOVERTQnlFaHMwejF6aUlmbmYtNVFCV0RYNk1UcGVZOXlESUotVWZlQjYwTUxHQ25oaFFZNkV3YVZ1LU16bmo?oc=5"
-    },
-    {
       "code": "moit.gov.vn",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Chính phủ ban hành Nghị định mới về xuất xứ hàng hóa, kịp thời tháo gỡ khó khăn cho doanh nghiệp",
       "effective": "Wed, 23 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcUlQS3lWc0NYR0Q4V2tHeC1Zb055LVNzUUhNN2tVRkFBeUljYTBLQ2Z0blVvbHFVeWlGMjk0SGd3TFN2X2pWZC10YmVua2pNd29MX01XcklMLS14cE9Ea1JoMEFpamhJSTY0anFYOUp1cWdXcHdXc3htRTVyaUxtbnp5RU9VeHl1eUhmYVY2SkVaN1l3ZjY1d2JIaUp4UWNoV08wVlZnVEVuYU9GVFRoYk44TDltMWdvXzJVYWpmTldlbVRfQjBB?oc=5"
+    },
+    {
+      "code": "baochinhphu.vn",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Đề xuất hạn ngạch thuế quan nhập khẩu mặt hàng muối năm 2027",
+      "effective": "Fri, 25 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUtHV29vVjVBeU5GX0lUZ2RuMEZqNTVVX3ItSmVKbHUxUWdGVkNlVlFXU0ZBMW5UeVFYY0VQN21UbV9faU1qYlNiX1FTZHdHeFI5WmJvS1lDak16akxETnlrYm9LUzNSakZOVERTQnlFaHMwejF6aUlmbmYtNVFCV0RYNk1UcGVZOXlESUotVWZlQjYwTUxHQ25oaFFZNkV3YVZ1LU16bmo?oc=5"
     },
     {
       "code": "Cổng thông tin điện tử tỉnh Hà Tĩnh",

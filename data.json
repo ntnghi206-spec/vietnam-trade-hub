@@ -1,50 +1,50 @@
 {
-  "updated_at": "28/12/2026 • 04:59 GMT+7",
+  "updated_at": "28/12/2026 • 12:34 GMT+7",
   "rates": {
-    "usd_vnd": 25961,
-    "eur_vnd": 27783,
-    "cny_vnd": 3880
+    "usd_vnd": 25920,
+    "eur_vnd": 27730,
+    "cny_vnd": 3877
   },
   "policy_updated_at": "28/12/2026",
-  "policy_timestamp": 1798408755,
+  "policy_timestamp": 1798436089,
   "macro": [
     {
-      "title": "INFOGRAPHIC: Xuất nhập khẩu sắp vượt mốc 600 tỷ USD - Tạp chí Kinh tế",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeGtqYUJOa2RpZUZielhPel95NGJyZHF3c2VkRXFtVHVQSmNzcFFIYjF5ZUZXM0tOZl9JZGpRR1dEN0Y5MmJ1NkhrS3Z5Rm5uZjk0d0pKM2ExVnZFWnZVR1FabXRENnB6RVVGX3I0SkY0NVM5T3JnbUZsaDJSX3E0bGZDVDJScE83LXhRYXdFZUJJZERGeS1BSE1zSEU5OW5lcU4yREg1Sl9IQQ?oc=5",
+      "title": "10 sự kiện nổi bật của Cục Hải quan năm 2026 - Báo Tin tức và Dân tộc",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS1JDOWNDRDhlN0dvUjZ4b0xHa3FfX0lFZ1ZBNE1pZExvZkc1QzFBemkzcUZKQUNhdXR4T2xhbzhyaF9fNlBkandYbUdEbUJ1S1VSbWxmVTZHRXhobk1HTTJPM0NYWFRjTHctMVg5ZkY2amNObHNKamlBYmRhLVR4YTg0TFNZSXd6dUE?oc=5",
+      "source": "Báo Tin tức và Dân tộc - TTXVN",
+      "time": "Mon, 28 Dec 2026"
+    },
+    {
+      "title": "Hải quan khu vực VII: Kim ngạch xuất nhập khẩu tăng 45%, thu ngân sách vượt xa chỉ tiêu",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMlBUMWJzbF8zak94VWlFWV9jYlRfYXRwWkE4NURTZlFfa0tYZWhla0U2aUZEbzl2Y1RJRF9jeWQ4VW5zb3hIU0JGaURzaDlKMGRhcTlSQS1ZU3FQd2llQ0VyM2kxNkROeHUzQUF0X25iR1prbUpjblRCMXpSZVJuOU8wMXJDcjhqNFJWeDlIdnZqenZJOEpURDBnVE1mY1U5dHlsSGxjeU5yemxhUWhKSndZQktOb3lWcnQ2am41UzMwWUl5MHNIdFdiOA?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "time": "Mon, 28 Dec 2026"
+    },
+    {
+      "title": "Hợp tác Hải quan APEC hướng tới thuận lợi hóa thương mại - Tạp chí Kinh tế",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbnAwNnB5Qms5QTVKYVV5clpGdWlNdldzbWt4ZTVCTE1PYXF1WjRGekxZZ05aUlpfVVVvMEdXSmMtamlxa0U3c3BTcHBXLVI3WlIxUWRBSy1UNmpuTzFHaTJ5d0s4eFlxbE9sbHFfNFlza2c1aWpUczR5NThKQmRLZXNHTXpIOTNyQzhjWHdfZHU1T3U5SmdSU0tYY1VTRlBkc24yLU15NmJSU3hvZWhLdHl3?oc=5",
       "source": "Tạp chí Kinh tế - Tài chính Online",
-      "time": "Sun, 27 Dec 2026"
+      "time": "Mon, 28 Dec 2026"
     },
     {
       "title": "Xuất nhập khẩu cán mốc 1.200 tỷ USD trước khi kết thúc năm 2026",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLUtnVkg0ZmZDYXRGQlFQZFNoOXRDUHJtek05b0F1c1BCQmR5bjNYdE9SYTNCQ0FuUGZfa0FtQkFvRTI3T0lzbHA2V21LRzZlb0VvaXpmcmxYTWFoQ1VXTXptMTgwNUJCTGdGMmlROUNUdW9HRVllTDVsVHBTNEVRR2REcHY2WFhnVVB4STlhcUFEWEtwU19seFVUZ25kTU0?oc=5",
       "source": "Báo Nhân Dân điện tử",
       "time": "Thu, 24 Dec 2026"
-    },
-    {
-      "title": "Hải quan hướng dẫn xử lý C/O cấp sau thời điểm xuất khẩu",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRV9jc3F2NHdNMHRUNjNreDR2T2FHTmhyN056SmdrRTJXbHhNMTJMNU8tZ1FGYTM0Umlta3ZVSUFtWWdMaHBYWDVGcEp2QnN4djE4MC1QNmE5a3NVemVKNEFpZUgwNTRFWjV6SXFkQnMyNXM1TlRyNDRTdTNGMDB3VTdla1k1dmtMQTlxLU9IUmhHaG9qX2RaOFp6OA?oc=5",
-      "source": "Báo Dân Việt",
-      "time": "Sun, 27 Dec 2026"
-    },
-    {
-      "title": "Hải quan khu vực XIX ghi dấu ấn trong chống thất thu và triệt phá chuyên án 126N",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYURacW9POV9qbjhnTVVQTFppYmk1bEl4NDlRZmxGdG1aZ0R3Y1NLWW1scEJuWF9rNHc1UXByMDFmN1pOV0l3UGVvV2JuUmdpcXMxaEdrRFE3cUtITzJLbENEaVJvMjhSSDVHYzg3emtaVTVHZ0tkbTNFdHI1cVdQMGwzMHU5Z29EUHRkaDd1X0o4V3ZicmNKc3V2SWZiTllIZXhzVjR4VnhZQWdUWFV2YUZoSldkSktCdTg3MU5yeS1DQmhITVE?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "time": "Sun, 27 Dec 2026"
     }
   ],
   "agri": [
-    {
-      "title": "Thị trường nông sản tuần qua: Giá gạo Việt Nam giảm, cà phê robusta tăng",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMnltcDNDNGcxbUhaU0Rjei0wVjBOOENDbjgxZlZTWEhjdjdwNzBFaHdtajRla3RFb1FjY3hOQ2hTUUtid2VrWmxkMlZMVE5uMVNHbExSMXh3VldfTFg5cUxibmk1S1ZBTmVDOWtVVjY3Z0Vla3ZIQ1FISFNBZmN4bEZPYV95TUd4Tk5DNjluY0F5RjJSTFpwM3VLNzQ2d25s?oc=5",
-      "source": "Bnews.vn",
-      "time": "Sun, 27 Dec 2026"
-    },
     {
       "title": "Giá nông sản hôm nay 26/12: Cà phê chạm 75.000 đồng/kg, hồ tiêu tăng, gạo ổn định",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQklTajFYcUdBTWhBUUg5S2c0SldXOVIzZnJTb0ZCeTlsS1dEYkJiZHBJSzlLQWZQXzVWeG10RkxBN19XQlVETFdwajJLMVlXWDNBN1RvRWdUdFJrR3VIb2NnZ0xSc1BCanRXZk1USEpXc3FMZTJUTXJUbVR4YXdpYUpkUHJHcVZzakE1R1JsZXRFelJjNjYzbjFSYnJDa0o1QnVsN2FzRzFvRkNvVHJwSFlZWEp6R3ozTjBXaQ?oc=5",
       "source": "Tạp chí Thương trường",
       "time": "Sat, 26 Dec 2026"
+    },
+    {
+      "title": "Thị trường nông sản tuần qua: Giá gạo Việt Nam giảm, cà phê robusta tăng",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMnltcDNDNGcxbUhaU0Rjei0wVjBOOENDbjgxZlZTWEhjdjdwNzBFaHdtajRla3RFb1FjY3hOQ2hTUUtid2VrWmxkMlZMVE5uMVNHbExSMXh3VldfTFg5cUxibmk1S1ZBTmVDOWtVVjY3Z0Vla3ZIQ1FISFNBZmN4bEZPYV95TUd4Tk5DNjluY0F5RjJSTFpwM3VLNzQ2d25s?oc=5",
+      "source": "Bnews.vn",
+      "time": "Sun, 27 Dec 2026"
     },
     {
       "title": "Hạt điều, hồ tiêu, cao su - chuyển đổi để giữ vị thế hàng đầu",
@@ -53,10 +53,10 @@
       "time": "Tue, 22 Dec 2026"
     },
     {
-      "title": "Xuất khẩu nông sản: Rau quả bứt tốc, cà phê và gạo giảm kim ngạch",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQk5SbVJ2ejRhX1hSbk1hQTFoUnhMRE9aTDdyRnBkMS1mcmNSajZuS3ZXbnNxZXpGcS1GVDJfZ3B3cVo1Q3M3TkRvTjR1dGhCRURnd2ZhOWd4TUtxWC1xU3BGVG9xWTBFNTBfR1FaR3RicjlfLXdXbE9JMHRFSDRlWkx3WlRwa2lOeEpaeFZqVmRRSEJGd0VSMUZHWjk?oc=5",
-      "source": "Báo Công Lý",
-      "time": "Mon, 16 Nov 2026"
+      "title": "Nâng sức cạnh tranh cho nông sản hữu cơ Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWmZBZG52X1c4dWFuLUNpenhaWXNiWGw1Y3BQUWJaeGxWa1kyVjJOQVRMWTdPcUNzVVctbWZNdGpHQk1vLVpRTGM4Z1gxUm5mMzRQdUlSM01wY3dNc1lId1ZsZGk3Ym1jM3p5LUJJQWZFcUJVYlNsYlJteUstRW1RRDdmODZOQzI3RHJqcFBXaVQydw?oc=5",
+      "source": "BÁO SÀI GÒN GIẢI PHÓNG",
+      "time": "Tue, 15 Dec 2026"
     }
   ],
   "textile": [
@@ -113,11 +113,25 @@
   ],
   "policies": [
     {
+      "code": "LuatVietnam",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Bản tin dành cho Kế toán tuần từ 21/12 - 27/12/2026",
+      "effective": "Mon, 28 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaTNUNm9kVkFNeGwwOEwxZmtFM045ZHhldUtKVjkwZnNNdE9YWTBYaWNxUktPM2l0Y0JHTVpUNHlKRHF2NXN5TUJpSmw4OUxrMG9KNFVlNnFxS3pmMHBHczVRdkdTckRJSzJnRUtKaEplbHZxSmFvRUJza0RrQ2xzRHBGdXdpX1pSWjRaSHVQR2tGajVwX1VXSUl1R3c5QjhoZ1ZXdGhNV1ZubGFteV9IVHd3?oc=5"
+    },
+    {
       "code": "baochinhphu.vn",
       "scope": "Quy định XNK & Hải quan",
       "summary": "Đề xuất hạn ngạch thuế quan nhập khẩu mặt hàng muối năm 2027",
       "effective": "Fri, 25 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUtHV29vVjVBeU5GX0lUZ2RuMEZqNTVVX3ItSmVKbHUxUWdGVkNlVlFXU0ZBMW5UeVFYY0VQN21UbV9faU1qYlNiX1FTZHdHeFI5WmJvS1lDak16akxETnlrYm9LUzNSakZOVERTQnlFaHMwejF6aUlmbmYtNVFCV0RYNk1UcGVZOXlESUotVWZlQjYwTUxHQ25oaFFZNkV3YVZ1LU16bmo?oc=5"
+    },
+    {
+      "code": "thuonghieucongluan.com.vn",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Tiêu chí xuất khẩu khoáng sản: Tránh tạo rào cản cho doanh nghiệp",
+      "effective": "Fri, 25 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb1d2TzQ1cjdoRm5VQUNnTU5xQlBqZVFSSldaQnd4Ym1OYzRNT1Rpc0pDc2N2ZVlHd0hQdzNRaEVpaEFxbjVQM053cnFJRWtNeW1VQU5PQkx1WUNLdEdXYjJyUzg3WDNlZ3BCdWxaSlFCbDAzNnhEMUtfOUhOU1VBR3VHT2lpaWM2d1pUSEl0Skc5S1R6UVUyeXJvLTNvYWxzblh6VVpWQm5FYzlDQlFyWA?oc=5"
     },
     {
       "code": "moit.gov.vn",
@@ -127,25 +141,11 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcUlQS3lWc0NYR0Q4V2tHeC1Zb055LVNzUUhNN2tVRkFBeUljYTBLQ2Z0blVvbHFVeWlGMjk0SGd3TFN2X2pWZC10YmVua2pNd29MX01XcklMLS14cE9Ea1JoMEFpamhJSTY0anFYOUp1cWdXcHdXc3htRTVyaUxtbnp5RU9VeHl1eUhmYVY2SkVaN1l3ZjY1d2JIaUp4UWNoV08wVlZnVEVuYU9GVFRoYk44TDltMWdvXzJVYWpmTldlbVRfQjBB?oc=5"
     },
     {
-      "code": "Thuonghieucongluan.com.vn",
+      "code": "PetroTimes",
       "scope": "Quy định XNK & Hải quan",
-      "summary": "Tiêu chí xuất khẩu khoáng sản: Tránh tạo rào cản cho doanh nghiệp",
-      "effective": "Fri, 25 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb1d2TzQ1cjdoRm5VQUNnTU5xQlBqZVFSSldaQnd4Ym1OYzRNT1Rpc0pDc2N2ZVlHd0hQdzNRaEVpaEFxbjVQM053cnFJRWtNeW1VQU5PQkx1WUNLdEdXYjJyUzg3WDNlZ3BCdWxaSlFCbDAzNnhEMUtfOUhOU1VBR3VHT2lpaWM2d1pUSEl0Skc5S1R6UVUyeXJvLTNvYWxzblh6VVpWQm5FYzlDQlFyWA?oc=5"
-    },
-    {
-      "code": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Hàng hóa nhập khẩu dưới 1 triệu đồng được miễn thuế nhập khẩu từ tháng 3/2027",
-      "effective": "Tue, 22 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3JaaUV5Ny1YaDdOaDVtN0NwdWxyTWFUNGhKc29PYjV6N3FNbUg4czlPUGlxeG53V3RuMGdMZlROeUtwSGhmWmlYNlZBQ2pFWkRISVlteTh2alE5T2xfTEctVGRnVDdyYmJZSlRNa2lIbkVEUzRBeW51XzJLYmhPeXVYanZQUDQ3SmQ4SU8xaGI5TFZROW9TdFI5Q1h1TmxNbkczcDQyMXhvRnRuRlE?oc=5"
-    },
-    {
-      "code": "Baodautu.vn",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Việt Nam xuất khẩu 8,1 triệu tấn gạo, riêng Philippines nhập gần 3,3 triệu tấn",
-      "effective": "Sat, 26 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhpUzdHcjNzNXJSRktJR3p1NUdfRUtXVDFJdkxhZXNmaXlmSjQ3Z1Z3NThySE1jdGQ3QWRoLUcxVUl6cmRsMk96VGlXVVRIQWI1RlRBQWxNQjNURkxDd21iSWVsdGc1NkQ2ZmI3TlQyVXkxaTJER1RJZkR3RHFrVlhMM0s5V0JaNEhCYXl3RnA1dVgxTXphZHEzWFZLRkJxdWRJT2N1eC1wWHJS?oc=5"
+      "summary": "Bộ Công Thương hướng dẫn khôi phục cấp C/O, ưu tiên xử lý hồ sơ các lô hàng đã xuất khẩu",
+      "effective": "Thu, 24 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdmNRNnFQRXJ5N3BsVWRiQkZUWW9vWTl3UTljNGlOeEpObHpCYjFVbWNSSUlXM3JMRmZlRjZKNVU4RW1BcDVHYW8tLUVvSWM2dXNqUHdTTmxhRVRmT1NkM2VnUFBvLTVxcTNTRGRUQjd1b2hyRi1QWXZuMUsycDhvaXZybV9jUDdoUUYtRjIxZHpPbnFRekFBRm9od05QWFR4el9NeGo0T0V5YVZid1NDU05VdmVkeUowTjJuU1d3?oc=5"
     }
   ]
 }

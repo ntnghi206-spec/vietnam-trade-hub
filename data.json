@@ -1,12 +1,12 @@
 {
-  "updated_at": "28/12/2026 • 22:57 GMT+7",
+  "updated_at": "29/12/2026 • 08:37 GMT+7",
   "rates": {
-    "usd_vnd": 25920,
-    "eur_vnd": 27730,
-    "cny_vnd": 3877
+    "usd_vnd": 25974,
+    "eur_vnd": 27737,
+    "cny_vnd": 3882
   },
-  "policy_updated_at": "28/12/2026",
-  "policy_timestamp": 1798473452,
+  "policy_updated_at": "29/12/2026",
+  "policy_timestamp": 1798508274,
   "macro": [
     {
       "title": "Kim ngạch xuất nhập khẩu qua Cửa khẩu Quốc tế Trà Lĩnh tăng 15% so với cùng kỳ",
@@ -15,15 +15,9 @@
       "time": "Mon, 28 Dec 2026"
     },
     {
-      "title": "10 sự kiện nổi bật của Cục Hải quan năm 2026 - Báo Tin tức và Dân tộc",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS1JDOWNDRDhlN0dvUjZ4b0xHa3FfX0lFZ1ZBNE1pZExvZkc1QzFBemkzcUZKQUNhdXR4T2xhbzhyaF9fNlBkandYbUdEbUJ1S1VSbWxmVTZHRXhobk1HTTJPM0NYWFRjTHctMVg5ZkY2amNObHNKamlBYmRhLVR4YTg0TFNZSXd6dUE?oc=5",
-      "source": "Báo Tin tức và Dân tộc - TTXVN",
-      "time": "Mon, 28 Dec 2026"
-    },
-    {
-      "title": "Hải quan khu vực XIII ước thu ngân sách hơn 5.095 tỷ đồng trong năm 2026",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONGVUcGZmTUlnV1ozRmJILV9jbXgzRWg2RUR0andHemFsU1RTNHh5SS1XcTItQzdGOXUtbWFWV0Ric1l0cUZ4WFl6blBfSjJkSTNpSzhnbUVfWDBsUU96d3lJaUozNkFqUklrX2VURXhSWUotT2V6WmM5d1dJMldmUi02bGotakFEbUhfVlJfYVFKU09memplM0ZCYzNQSEVJcXppYnVrdnpFY2Rjb1RYQkN6Zkprc1pRTHc?oc=5",
-      "source": "Thời báo Tài chính Việt Nam",
+      "title": "Xuất khẩu 2027: Dư địa tăng trưởng và áp lực tìm lại thế cân bằng",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTTgwVk1YTk9wcm9Uc01iblM5UUdjQU80NHpwLWlNUGNFSzdjbkEtcWZPWWlKQXhHYnhlYmFfV1ZBcm1IdUpHOVVEX3lTNkpmX0I2blJJaGN4Zkd4Qk1tdlhSM1A1azBLNG16dmdUcjV3MWdLaWsxS1lzbF9qYTd5bkJiY1R2TGp4YUVqZ1U4dUNjMm5sSUVSWFN1WU9nSHF4V1RObEFfcw?oc=5",
+      "source": "Nhịp sống kinh doanh",
       "time": "Mon, 28 Dec 2026"
     },
     {
@@ -31,6 +25,12 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLUtnVkg0ZmZDYXRGQlFQZFNoOXRDUHJtek05b0F1c1BCQmR5bjNYdE9SYTNCQ0FuUGZfa0FtQkFvRTI3T0lzbHA2V21LRzZlb0VvaXpmcmxYTWFoQ1VXTXptMTgwNUJCTGdGMmlROUNUdW9HRVllTDVsVHBTNEVRR2REcHY2WFhnVVB4STlhcUFEWEtwU19seFVUZ25kTU0?oc=5",
       "source": "Báo Nhân Dân điện tử",
       "time": "Thu, 24 Dec 2026"
+    },
+    {
+      "title": "10 sự kiện nổi bật của Cục Hải quan năm 2026 - Báo Tin tức và Dân tộc",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS1JDOWNDRDhlN0dvUjZ4b0xHa3FfX0lFZ1ZBNE1pZExvZkc1QzFBemkzcUZKQUNhdXR4T2xhbzhyaF9fNlBkandYbUdEbUJ1S1VSbWxmVTZHRXhobk1HTTJPM0NYWFRjTHctMVg5ZkY2amNObHNKamlBYmRhLVR4YTg0TFNZSXd6dUE?oc=5",
+      "source": "Báo Tin tức và Dân tộc - TTXVN",
+      "time": "Mon, 28 Dec 2026"
     }
   ],
   "agri": [
@@ -73,16 +73,16 @@
       "time": "Mon, 03 Aug 2026"
     },
     {
-      "title": "Dệt may Việt Nam xuất khẩu 48 tỷ USD, Vinatex lãi cao nhất lịch sử",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlg5Z0tIMmdCcVcwYmU3NFdwUDhiYUZ1aEZOQV80blQzOWlZclJiRHFfLUVsU2RtZ0dPbnM1Yy1Ld0xVcDNaVFE0QkpWZTJMZ1RlQ290cUd1YUFoOVJvRGZaYmw5MkdtaUJ4WVBwYVdieDJHNzAxeFZLQlJYbzhvMUx3LVlBTWE2Q1JmTnB0RGhGc2JNS0RTenNORmVPQl9lVGVEYXg1MUZDT0E?oc=5",
-      "source": "Sputnik Việt Nam",
-      "time": "Tue, 22 Dec 2026"
-    },
-    {
       "title": "Xuất khẩu dệt may 7 tháng đạt trên 27 tỷ USD, duy trì đà tăng trưởng",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWgySzBtM0liNE56RzUwN1FBQU1ydnRQdjJPWERFZGVuVEY3emotNHFVV1JfQXcxamJrbjZ3MmQyblRFQWRaa3FBZWpVMVhCZDE3STBwTElWVlBlVUZPb3Z1dG84ZjdRcFo5RFZ5NEl4RTdqRl9DTXZhM00xcmoxNEpuYk1RZDJDQmdtWVBEM29tN21ESUdfc3V1OFF3Z0l3R2VRb0pIejFNaElQOWdz?oc=5",
       "source": "Vietnam+ (VietnamPlus)",
       "time": "Sun, 09 Aug 2026"
+    },
+    {
+      "title": "Dệt may Việt Nam xuất khẩu 48 tỷ USD, Vinatex lãi cao nhất lịch sử",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlg5Z0tIMmdCcVcwYmU3NFdwUDhiYUZ1aEZOQV80blQzOWlZclJiRHFfLUVsU2RtZ0dPbnM1Yy1Ld0xVcDNaVFE0QkpWZTJMZ1RlQ290cUd1YUFoOVJvRGZaYmw5MkdtaUJ4WVBwYVdieDJHNzAxeFZLQlJYbzhvMUx3LVlBTWE2Q1JmTnB0RGhGc2JNS0RTenNORmVPQl9lVGVEYXg1MUZDT0E?oc=5",
+      "source": "Sputnik Việt Nam",
+      "time": "Tue, 22 Dec 2026"
     }
   ],
   "machinery": [
@@ -93,22 +93,22 @@
       "time": "Fri, 09 Oct 2026"
     },
     {
-      "title": "5 giải pháp đưa Cần Thơ thành trung tâm logistics miền Tây",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjltRnFobWRVbXVVb29UOUMtOFRwQi1JWko1OXF4WFloYTdVWUwwRGNXU1djMFQyNU5wYnFtelZqOTNxQUxhTDg5U0ktdUgxak00MDVLYVdEMUdENGV6ZHQ2cFhiV1JTeHI2UXVldHRmRHJGYWFhaEc0OF9GcEs5UFpzcXd0TndqZXFPWTAwSEtoS2I1dHY3MzZMaUZZdw?oc=5",
-      "source": "Tạp chí Công Thương",
-      "time": "Wed, 18 Nov 2026"
-    },
-    {
       "title": "Xuất nhập khẩu của TP. Hải Phòng tiếp tục đà tăng trưởng hai con số - Tạp chí Kinh tế",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeENFM1kzMVcyN0FzZXVvLTVCYWNoU0JhV0YxQnQyT1pUUXRuQXFCZkNZT3RNZ2w5UExyc0F0MDBWZ3lyS0V4TUM3d1RRU0E4MmtDdElDMWdEdEExcGdtczNUVDJuNjZqR0VBQWxPam12b3U1OGxNZGxsZ2VaYWt3LWFobzlLMV9DM1BXMzVyMnBuM0V1MTh1VjhyRkJYRVhqaWFzOWpILTRTUnJqSUFjRHJoLVpvTHdDdkd0TGdlQQ?oc=5",
       "source": "Tạp chí Kinh tế - Tài chính Online",
       "time": "Wed, 16 Sep 2026"
     },
     {
-      "title": "Xuất khẩu TPHCM tăng, chi phí logistics vẫn là điểm nghẽn",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0ZxMFQySmFSM0kzM1p5d3c0SUFDSkFNaGhxMGRUakIzNnlkQ1VMYkh3Y0NVYl9Ic3ZYTmJXT21JRmoxWURFRllHTnFzU3FPOFRNdlJsMU5jMTdOc1dqRnNrbUVMaWVJUlBYVFBXczZzT3NHZ0l6NzlDUlJtT3FpeG5zUk1Zb0o1SXMzMlNrZHJIZl84S1BRTTVZVUU0N1E?oc=5",
-      "source": "Laodong.vn",
-      "time": "Mon, 21 Sep 2026"
+      "title": "5 giải pháp đưa Cần Thơ thành trung tâm logistics miền Tây",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjltRnFobWRVbXVVb29UOUMtOFRwQi1JWko1OXF4WFloYTdVWUwwRGNXU1djMFQyNU5wYnFtelZqOTNxQUxhTDg5U0ktdUgxak00MDVLYVdEMUdENGV6ZHQ2cFhiV1JTeHI2UXVldHRmRHJGYWFhaEc0OF9GcEs5UFpzcXd0TndqZXFPWTAwSEtoS2I1dHY3MzZMaUZZdw?oc=5",
+      "source": "Tạp chí Công Thương",
+      "time": "Wed, 18 Nov 2026"
+    },
+    {
+      "title": "Định hình trụ cột logistics và dịch vụ cảng biển",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUU5mOHNKWk9kel9QbE16VHFjU0NVQkJUeFBCWTVDYmlJUkpVUlZWS2dyLWo5YU9RbGdFaWxjSnc2em1lYkdVdHBzNlIyc3kwSVdqWjF2aFd3QTIwd1htLUw2UUZxSC1Pbnd3cllyWXoxT1Bpd0R4MDJIT2lzUkZEMGtZTG9RNUwzVUE?oc=5",
+      "source": "Báo Thanh Hóa",
+      "time": "Sat, 25 Jul 2026"
     }
   ],
   "policies": [

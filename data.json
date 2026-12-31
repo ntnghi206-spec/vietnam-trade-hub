@@ -1,39 +1,51 @@
 {
-  "updated_at": "31/12/2026 • 06:37 GMT+7",
+  "updated_at": "31/12/2026 • 12:42 GMT+7",
   "rates": {
-    "usd_vnd": 25954,
-    "eur_vnd": 27644,
-    "cny_vnd": 3884
+    "usd_vnd": 25948,
+    "eur_vnd": 27513,
+    "cny_vnd": 3887
   },
   "policy_updated_at": "31/12/2026",
-  "policy_timestamp": 1798673859,
+  "policy_timestamp": 1798695733,
   "macro": [
     {
-      "title": "Hải quan cải cách toàn diện, hướng tới quản lý hiệu quả dòng hàng hóa hơn 1.400 tỷ USD",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZWprVDBlanFIYWJ3c2JpU0pFM1RPSnEtUGR6NkM5TEdEOEZGUXZLYXBjVmRhMUVDakVwaWFMcnNSeUdYMzVTWWVncmJNMzRpLWZ2QUlETlNkTTg2Sk9iS3V6OFVySHBHdnlCc3hqb3Y1cjZ5SWNITHB6UUREZW9wbW1GbmVRWFFJMjJMOW9pVG9BdXdOMVRlYjV4bWZQR3k2eDNuc1pXdVBLd2tuUFBjckNQam5fTnkyMG5fVUJQRVFqbmU5bFU4TTFLalJQdnPSAcsBQVVfeXFMT1ZOVDVWNllBekgxdzNiVWpFN0ZkNHlRNzdhNkEzbUJEdUNiS2h5dm5CX0t4dFZMSkZ3MzB3dmpYaEw1ZGxxcm44ZWlibXRiWGRQNm1fdnh5Rks5dW9HMEQyNmVHZDdpaVNQMDZzSnd5QXktVVFOYmVjSmtWNmw5dk56TmplUWRFSFk5V3ZndS1rQmhjb1R2RUl5b1RxdmNJSU05SFA5dHREVFlOd3NxZXFKekxaaGxmLUloUXJSTjdPZEJaUkdPQ2NCdUU?oc=5",
-      "source": "Tin nhanh chứng khoán",
-      "time": "Wed, 30 Dec 2026"
+      "title": "Ngành Hải quan đạt nhiều dấu ấn trong năm 2026",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ09oR0t1Y2w1U0FJbzgzakVjMVFYN0ZnSmhpUzdFZGtVUXZ6bURoMXhUYm1VMWFZckd6TDNqTndPRENqcTVuZUhqU0lhSC10TDYtcWIxQU51NjdMQi1JTmhWZTJjWnpNMVV0N3R6Xy1mQ0kzTU5ZdnpsWFdabjA2YnhKT1VUbXpwTXhnV3IzU3luQnM2aF9Zcy13YWpuckNHNlhz?oc=5",
+      "source": "Báo Dân trí",
+      "time": "Thu, 31 Dec 2026"
     },
     {
-      "title": "Xuất nhập khẩu Việt Nam - Trung Quốc lần đầu đạt 300 tỷ USD",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQWtvWUstRy1rNy1jckw2QnpyNVFObVcwUGNCNFF6VFNRbGVaN3ZBMUFiUTJma28zVjh4QVBNMy1yTld1MlZWRGV2bzJkWnZpcUJ6Y2J2QUdQSHRVbVBHWDFfdkIxZmNQYnQ5ZXJTWmpBU3pYZGhLVkVlcnF2bGtsWkJRMVNQN2xOYm1XS04tQ2NOdFJuOUE?oc=5",
-      "source": "Mekong ASEAN",
-      "time": "Wed, 30 Dec 2026"
+      "title": "Cục Xuất nhập khẩu tổ chức Hội nghị tổng kết năm 2026 và triển khai nhiệm vụ năm 2027",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSEY4aWtrY2dnbXFZWU95NVhhZmRRRU04aFhQekdDUUR2MlVrT2piM05PNmlCVXJQQ1RQTEpIWVZYcFNWRG9iYVNYWEFWd3kwakEyQkN6NXBuRnRHY3NHWmw0WXd6cGEyampyUXB3czdib0p3NnBkMU5WVC1ObGVObUhSY0IyaUZxU1BXVUNnZHVSMkV2UTJxYWIxWnlfbHhNMVZZN3Jtd2lXZUtZSlJWeWZSQXFRWFQ1d3c?oc=5",
+      "source": "moit.gov.vn",
+      "time": "Thu, 31 Dec 2026"
     },
     {
-      "title": "Hải quan khu vực XV xử lý gần 19 triệu lượt hành khách xuất nhập cảnh trong năm 2026",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU252MFo4UV9IRUdXU3VVNU56ZndqRjVzWHpuczZGZ3VKRjBIZmc4dmsyVFFCZmZfY0RpVzRvWlI1V0ZFZzFVSUJETEI3cnlLZkpHS0ZobmtvREhGUWFhRFhQbjAtbVNMUUlGdDZkMS1GOEtkR3N6Z0NZaExqVHZOSkJJcXViQTNzUnQ2bll0bURES0h1MlVTUFNSSEdGdHZWZlM2eTFoZjA0V2FUT0ZabGpfUTBvSDhMT2JmS3BoQjhDNWczRVR1ZENR?oc=5",
-      "source": "Thời báo Tài chính Việt Nam",
-      "time": "Tue, 29 Dec 2026"
-    },
-    {
-      "title": "Ngành Hải quan vượt dự toán thu ngân sách và đẩy mạnh chuyển đổi số trong năm 2027",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUWJTa3VLaXFrSG9ieHZCV3ZrVGdOYzh1MUNHenpqeVI3czg5Njc3QWJMT3l1NnV2Qjdid1lKNmRaYmNsdmFmaUVfUXB3enJMeXJ4TzM4S1ZqMWF2czZSVk9pamxjc3d1cEt6LS15YnVmeEFXbXl4dDFUVVBiREhsTTFUSmlpZDQtSG9IMTZyelp4MGl2MWtFNmh5YW5WZ1pLbGp3aHNQbjl5cGRGMXNXUnBYcTVhUnA2dUhncVYxU2ZMWWxkR2c4Sw?oc=5",
+      "title": "Hải quan khu vực XVI sẵn sàng vận hành mô hình thông quan tập trung trong năm 2027",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdWxqdkxMeExqNDFmRUE2QTFTbUZBVFV0TkNvcVFhM3dPalhnYzdoNWx0M3pVMTByQXBSNnQyUkFRNEJlYjNiMG1YVlNMTGdqa2ZFUzFXTG1CWTVtNVhwTjFwWVBKQWxGOUd2OXZUTE1EeTdjYk9QQVExcF9oejdmZGxoOFlvRXZ0eEF3WTVhNFpmS2pwUW9zOUd6b2N2YnlpYkF3MmoyZ25BMU5YREVCR2J6d3JWYktFaVd3SURuTmpSRXpvYzlXYQ?oc=5",
       "source": "Thuonghieucongluan.com.vn",
-      "time": "Wed, 30 Dec 2026"
+      "time": "Thu, 31 Dec 2026"
+    },
+    {
+      "title": "Kiểm định Hải quan nâng hiệu quả quản lý mã số, chống thất thu thuế",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlBTZGtHMHNZMlhYUUdyeENMYkhfR1RzQnV2akd2YVN1d3pLUlRoRmpuZFhjLUlMTEJtT1JSR2w3eWlmNmRTZEQySDNHdko2MFV3RzhNX0drVG12UU1EZmJsMkdRWWFmcWc5N25NWDl4SkpheS1ualVWQmRZeUt6NUNyZEFWR1hjYnU5WVFlWnNobFllLWhFQ0UxbHNZTnpxY0lPRXNpT3BnYjk3eTBvQzZ3?oc=5",
+      "source": "Thời báo Tài chính Việt Nam",
+      "time": "Thu, 31 Dec 2026"
     }
   ],
   "agri": [
+    {
+      "title": "Giá nông sản hôm nay 31/12: Hồ tiêu tăng mạnh, cà phê quay đầu giảm, gạo xuất khẩu tăng nhẹ",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1dJWmVremZ6QXRwZWZka0RTWXJHLTFJLTRSVDNjU2JWSUJMZ19JamZwOFZNVmpiVUJ6c3h6YjV4SHprTFU0eXA4aEh6TE1IQ2g1bzdKSVBDbjZHUGVsUHZiZVlaSmwzN3I1V1c5YUk0d0RYNlowRTRZdlVDYWNwY2VlUVo5LXpNYXI2SHBMWDF6RUZGblBTWkcxRGlMSVAxOXRLaDd3R0p4aHVJcXZndE9KdTc2ZjUzYm00WWFJR20yaTZWZXdvRHNfWEM?oc=5",
+      "source": "Tạp chí Thương trường",
+      "time": "Thu, 31 Dec 2026"
+    },
+    {
+      "title": "Bản tin thị trường hàng hóa ngày 31/12/2026: Hồ tiêu tăng mạnh, cà phê và vàng giảm",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa3RhQXpBY2dZX3VnMVBCcERsTTBsUU51TkVUeW41T19PNURQemZ2aFl3OXZsXzFGYzhnd0VQR0Izb3ZfTjA2YS1aa3hXRDVfS2gyZG9haWg2SXo5UDh1MlpUdWZxMTI5LU13OEZLWnBtaWJrLTBJcFNRVnBHQmpqZHgtSEtHQl90Zy0zNWZrUDZ5RFFqU0hqN0M4d3R0QVl6UVBEa1M1eHhmSkcyd0FWRmZOTWo2dHJMLXYzOERIQ2hPSUVk?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "time": "Thu, 31 Dec 2026"
+    },
     {
       "title": "Nông sản Việt phải làm chủ chuỗi giá trị",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeTVtS0hwaEwwdG1VdjYzeERwZDN6aWdCN0h4eXVlNzBhN29PSWppUExiNG5aRFVoOXF6YXVNMkp2S2NFWFZFSks4azBwck14QnYzRUtxRi03V1hVZ3lBWHNCTEt0OEgxUEFzWVVGcXhkT3VaeVRnVzNleDlxWmZXWWE4NFdNTU5ET0RFZDh3?oc=5",
@@ -41,22 +53,10 @@
       "time": "Wed, 30 Dec 2026"
     },
     {
-      "title": "Giá nông sản hôm nay 30/12: Cà phê giảm, hồ tiêu tăng, lúa gạo đi xuống",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdnR5X1FHS1Q0eVdhdTdEYi1UajRsR0VDdm5qaWJxdG5vMjVHSW5yM042U0VnQVVhTHJZRlI1VHV3b1cxVGU5WTVkM0V6YVBabldOV2g0bnFfaEFGakc3Smlual9UUDRSM29CTkhZeThWR3h5Y2pxOGFQSnRNZDFHOVphRFdwZC15aUJsZ0hoSGJDTXNJOGducVBnTS1zOGN5eHhzRzZzRVBrWGtPMmIxTm1n?oc=5",
-      "source": "Tạp chí Thương trường",
-      "time": "Wed, 30 Dec 2026"
-    },
-    {
-      "title": "Thị trường nông sản tuần qua: Giá gạo Việt Nam giảm, cà phê robusta tăng",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMnltcDNDNGcxbUhaU0Rjei0wVjBOOENDbjgxZlZTWEhjdjdwNzBFaHdtajRla3RFb1FjY3hOQ2hTUUtid2VrWmxkMlZMVE5uMVNHbExSMXh3VldfTFg5cUxibmk1S1ZBTmVDOWtVVjY3Z0Vla3ZIQ1FISFNBZmN4bEZPYV95TUd4Tk5DNjluY0F5RjJSTFpwM3VLNzQ2d25s?oc=5",
-      "source": "Bnews.vn",
-      "time": "Sun, 27 Dec 2026"
-    },
-    {
-      "title": "Khơi thông dòng chảy nông sản Việt sang Trung Đông",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNazRldVJlRjh1YTNLcExZaVlzYlRFdlQyOU0tRHVZU21QVDcwUG5QZVNWUDdEeTdHdFdPN1VjU2hCMlhNalpBMXJueWlqNkhsY1gtV1I0MFM0U2hLUUdhZldVTTZJRkQ1dHpmMkdCbWdjWW9aZXVQQUZMbnJJZmVQVWgxRWhRX1RJUGpUemoxNU1oV01RVldvWmpn?oc=5",
-      "source": "Báo Nông nghiệp và Môi trường",
-      "time": "Sat, 19 Dec 2026"
+      "title": "Xuất khẩu nông sản: Rau quả bứt tốc, cà phê và gạo giảm kim ngạch",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQk5SbVJ2ejRhX1hSbk1hQTFoUnhMRE9aTDdyRnBkMS1mcmNSajZuS3ZXbnNxZXpGcS1GVDJfZ3B3cVo1Q3M3TkRvTjR1dGhCRURnd2ZhOWd4TUtxWC1xU3BGVG9xWTBFNTBfR1FaR3RicjlfLXdXbE9JMHRFSDRlWkx3WlRwa2lOeEpaeFZqVmRRSEJGd0VSMUZHWjk?oc=5",
+      "source": "Báo Công Lý",
+      "time": "Mon, 16 Nov 2026"
     }
   ],
   "textile": [
@@ -113,11 +113,25 @@
   ],
   "policies": [
     {
+      "code": "moit.gov.vn",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Cục Xuất nhập khẩu tổ chức Hội nghị tổng kết năm 2026 và triển khai nhiệm vụ năm 2027",
+      "effective": "Thu, 31 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSEY4aWtrY2dnbXFZWU95NVhhZmRRRU04aFhQekdDUUR2MlVrT2piM05PNmlCVXJQQ1RQTEpIWVZYcFNWRG9iYVNYWEFWd3kwakEyQkN6NXBuRnRHY3NHWmw0WXd6cGEyampyUXB3czdib0p3NnBkMU5WVC1ObGVObUhSY0IyaUZxU1BXVUNnZHVSMkV2UTJxYWIxWnlfbHhNMVZZN3Jtd2lXZUtZSlJWeWZSQXFRWFQ1d3c?oc=5"
+    },
+    {
+      "code": "Tạp chí Thương trường",
+      "scope": "Quy định XNK & Hải quan",
+      "summary": "Bộ Công Thương đề xuất tự động duyệt C/O luồng Xanh",
+      "effective": "Thu, 31 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS0NTWnprWVdBeW5YNTBrd001Mk5XQjNVNXdiVzVKc1ExV0dmZVZoTlBBSnVGQnA5YlIzcFZiemlMNEtMTkRUdlp1TEo0RllVWnZiNXFNdmJacjM4Z3k2OUNOOVNPd19rWl96SXJyOGNaMjhJUlU5YWM3QVE4Q3p2WVhEdElZd3pCeXVLZHU3ZVAyS2ZuMllrVEhERQ?oc=5"
+    },
+    {
       "code": "LuatVietnam",
       "scope": "Quy định XNK & Hải quan",
-      "summary": "Bản tin dành cho Kế toán tuần từ 21/12 - 27/12/2026",
-      "effective": "Mon, 28 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaTNUNm9kVkFNeGwwOEwxZmtFM045ZHhldUtKVjkwZnNNdE9YWTBYaWNxUktPM2l0Y0JHTVpUNHlKRHF2NXN5TUJpSmw4OUxrMG9KNFVlNnFxS3pmMHBHczVRdkdTckRJSzJnRUtKaEplbHZxSmFvRUJza0RrQ2xzRHBGdXdpX1pSWjRaSHVQR2tGajVwX1VXSUl1R3c5QjhoZ1ZXdGhNV1ZubGFteV9IVHd3?oc=5"
+      "summary": "Quyết định 3492/QĐ-BCT 2026 công bố thủ tục hành chính xuất nhập khẩu thuộc quản lý Bộ Công Thương",
+      "effective": "Fri, 25 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYmF1b0pDTnpXa19TVHlWOGNwNVhHcjdZbGJEYUhkZkNQZ1ZEaE9mQ2VZRWZEdUctb05tcm9UVHM2dTZ2MDc0QXVTMU0xbmN1dzdvUnY3NHZUNkhDN0N6R3htU1ZNWGt4cHN3Yi1WUFBVLTVjSFdfWTVQYUtWMDNJajF0a3JzdG8wc0xZWTR0ZUtsQXhfX1lfVFZDaWx6c0FrUUdOVWZIcXZpQVF3V2pUS2xqVGNldDI4X3dSZmNPeEFudjlMNllSNmYxSmNyMVJhbkJIczBEWm5acVZid2JSOGJsRklLQQ?oc=5"
     },
     {
       "code": "baochinhphu.vn",
@@ -132,20 +146,6 @@
       "summary": "Bộ Công Thương phổ biến quy định mới về xuất xứ hàng hóa, tháo gỡ vướng mắc trong cấp C/O tại Phú Thọ",
       "effective": "Fri, 25 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRTJCeGpZc3hIdHhyRXN2Yk5CUGY1aXR0enl5ektWZGZQNy1aazNucTM0el9EOVJzOTlobTZQWDFwQmhnSndOTmEwbjliTk42WkZNNFBlZG80LTlrRlpibFd4VmpTZ2YxN1doMUtHOFN1YkdRdnZCRF9sVC1nNkpPN0JVcXBEV2pBc2hYNmhEOVRRQUtqQ2RJQmNaTk9vTjVEaVdJbkM5VDNhcTJBZ1ZqSEl2ZlphVUp5M2ZsOTVpS0I0dGJNbFpWT1QxaGFNWVk?oc=5"
-    },
-    {
-      "code": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Hàng hóa nhập khẩu dưới 1 triệu đồng được miễn thuế nhập khẩu từ tháng 3/2027",
-      "effective": "Tue, 22 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3JaaUV5Ny1YaDdOaDVtN0NwdWxyTWFUNGhKc29PYjV6N3FNbUg4czlPUGlxeG53V3RuMGdMZlROeUtwSGhmWmlYNlZBQ2pFWkRISVlteTh2alE5T2xfTEctVGRnVDdyYmJZSlRNa2lIbkVEUzRBeW51XzJLYmhPeXVYanZQUDQ3SmQ4SU8xaGI5TFZROW9TdFI5Q1h1TmxNbkczcDQyMXhvRnRuRlE?oc=5"
-    },
-    {
-      "code": "Thuonghieucongluan.com.vn",
-      "scope": "Quy định XNK & Hải quan",
-      "summary": "Chính phủ yêu cầu xử lý vướng mắc cấp C/O trước ngày 12/12",
-      "effective": "Thu, 10 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTXlyeDFvR0FiLVRHUWh2NXFCZUl1c28wdzI1X0F5MUlyOUdzeGZILXhxZmJsYzIwOThIdktKUDI3VnVKVGloQk9KREpBMUlReGRBa0x2SGtVSEI3R1hlTFFEdEY2a2s3WWJhVEc1WWQ5Qi1Tbk51VVhYcHVZanpDUW5LR2dWQm1adk01M1BmaTBOV1JzOWJWaExhaVNWQ1BRNzcxWmJscWg?oc=5"
     }
   ]
 }

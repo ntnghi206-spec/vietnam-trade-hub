@@ -1,45 +1,39 @@
 {
-  "updated_at": "01/01/2027 • 06:18 GMT+7",
+  "updated_at": "01/01/2027 • 13:00 GMT+7",
   "rates": {
-    "usd_vnd": 25948,
-    "eur_vnd": 27513,
-    "cny_vnd": 3887
+    "usd_vnd": 26007,
+    "eur_vnd": 27495,
+    "cny_vnd": 3895
   },
   "policy_updated_at": "01/01/2027",
-  "policy_timestamp": 1798759109,
+  "policy_timestamp": 1798783229,
   "macro": [
     {
-      "title": "Xuất nhập khẩu vượt 1.200 tỷ USD: Doanh nghiệp phải quản trị từ dữ liệu",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQnQwRjBjbmFXZFJhTDBkeWh5ZlctNVZoUDdMM1lCcFBBTWJrUHFlN3hjX0tFbXRUTkxjQmxJSDVXNVgwMVJHekg2aFREVTRGWE9SSEZwanRUNTdFZFNuV1U5X3A4UHA2NXA0X2lobHUwWlpIblBzd1lvLUoxZ2JGcXVYdmduOWpYT1hlWnlXa3BtVHJyTC1NbmVPbzdPNTc2RXpBbTZva2VQMVAzSzVHaXRNSkFzblE3?oc=5",
-      "source": "thuonghieucongluan.com.vn",
-      "time": "Thu, 31 Dec 2026"
+      "title": "Quảng Ninh: Hải quan thu ngân sách từ xuất nhập khẩu đạt hơn 19.297 tỷ đồng trong năm 2026",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUFRjMV9tdEdiMkNEZmVlLXFCMmM3Sk05SG5tLVlOOFVXSFRMM2w5WWtRcEVpcUd0VDVURFJ4Q3p3akZDQXk3VXltcmJfU3cydVcxa0VENjBUaDEzZlhHclo3ZldKYnc2bklYSkdNRFVrQkU0RFRCTHZiQV93ZUE2TEpfZWpvRmJpREJCX08tcDRMbEhrbVdCV1hFS2JvUDFjXy1WTThpZWJ1ZUdKVXMtSU5UUU9qRnV1UC1RWEpQU29zbUQtMk1iTE1SaVNjRjZN?oc=5",
+      "source": "Thời báo Tài chính Việt Nam",
+      "time": "Fri, 01 Jan 2027"
+    },
+    {
+      "title": "Ngành Hải quan làm sạch dữ liệu cho gần 95.000 doanh nghiệp trong năm 2026",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeW4wU2NER09TWWoxQnJ5a3hQZ0xBNFRYMm1talkyaTktTjVqaXE4TjJUX1haQ3ZQcmFpeG9OaTlZMWplMEpWQ3gxQWJyT2FCME80YTd1c09pSWpqclUyVmRhcmwyaGt3TWdnZUpkSUZDWUh2em04dDlCcGZ0WWxKWVd3dUZONENpUFEzalVzclRGeThuTHBSVTE0ZUVxQnpJbkFUWnU5MVNzc3BrTHhkYjZLbjgwRU5yWDE5a05R?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "time": "Fri, 01 Jan 2027"
+    },
+    {
+      "title": "Hải quan cải cách toàn diện, hướng tới quản lý hiệu quả dòng hàng hóa hơn 1.400 tỷ USD",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZWprVDBlanFIYWJ3c2JpU0pFM1RPSnEtUGR6NkM5TEdEOEZGUXZLYXBjVmRhMUVDakVwaWFMcnNSeUdYMzVTWWVncmJNMzRpLWZ2QUlETlNkTTg2Sk9iS3V6OFVySHBHdnlCc3hqb3Y1cjZ5SWNITHB6UUREZW9wbW1GbmVRWFFJMjJMOW9pVG9BdXdOMVRlYjV4bWZQR3k2eDNuc1pXdVBLd2tuUFBjckNQam5fTnkyMG5fVUJQRVFqbmU5bFU4TTFLalJQdnPSAcsBQVVfeXFMT1ZOVDVWNllBekgxdzNiVWpFN0ZkNHlRNzdhNkEzbUJEdUNiS2h5dm5CX0t4dFZMSkZ3MzB3dmpYaEw1ZGxxcm44ZWlibXRiWGRQNm1fdnh5Rks5dW9HMEQyNmVHZDdpaVNQMDZzSnd5QXktVVFOYmVjSmtWNmw5dk56TmplUWRFSFk5V3ZndS1rQmhjb1R2RUl5b1RxdmNJSU05SFA5dHREVFlOd3NxZXFKekxaaGxmLUloUXJSTjdPZEJaUkdPQ2NCdUU?oc=5",
+      "source": "Tin nhanh chứng khoán",
+      "time": "Wed, 30 Dec 2026"
     },
     {
       "title": "Xuất nhập khẩu vượt 1.260 tỷ USD, ngành Hải quan tăng tốc cải cách để đón dòng hàng mới",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZHNBUEttSktiUVJ4THNUQ2l5Z1ZmYlpkRzZGYmdvYm4tcWhTQW5ISXJUVEFCREM0WnhQWUh1bjhOQzI5NDNBcmFXcWdDTUs1ZGx6cnNJVlJRcTlSb0JwTGh4ZGloRHduUEdNenhnSHR6SWxfRmNnMnlfQlJlbUFxSDFjZTE0MDhmTlA5VnhIMmdReEgzVk9yYkZ6dllhLVJpbXFOZEJyWU9VVk5aZU12YzdlLVVxQlpyZE5WRW9wMEJuUkUzMHdWZ2J3?oc=5",
       "source": "Tạp chí Thương trường",
       "time": "Thu, 31 Dec 2026"
-    },
-    {
-      "title": "Ngành Hải quan đạt nhiều dấu ấn trong năm 2026",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ09oR0t1Y2w1U0FJbzgzakVjMVFYN0ZnSmhpUzdFZGtVUXZ6bURoMXhUYm1VMWFZckd6TDNqTndPRENqcTVuZUhqU0lhSC10TDYtcWIxQU51NjdMQi1JTmhWZTJjWnpNMVV0N3R6Xy1mQ0kzTU5ZdnpsWFdabjA2YnhKT1VUbXpwTXhnV3IzU3luQnM2aF9Zcy13YWpuckNHNlhz?oc=5",
-      "source": "Báo Dân trí",
-      "time": "Thu, 31 Dec 2026"
-    },
-    {
-      "title": "Cục Xuất nhập khẩu tổ chức Hội nghị tổng kết năm 2026 và triển khai nhiệm vụ năm 2027",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSEY4aWtrY2dnbXFZWU95NVhhZmRRRU04aFhQekdDUUR2MlVrT2piM05PNmlCVXJQQ1RQTEpIWVZYcFNWRG9iYVNYWEFWd3kwakEyQkN6NXBuRnRHY3NHWmw0WXd6cGEyampyUXB3czdib0p3NnBkMU5WVC1ObGVObUhSY0IyaUZxU1BXVUNnZHVSMkV2UTJxYWIxWnlfbHhNMVZZN3Jtd2lXZUtZSlJWeWZSQXFRWFQ1d3c?oc=5",
-      "source": "moit.gov.vn",
-      "time": "Thu, 31 Dec 2026"
     }
   ],
   "agri": [
-    {
-      "title": "Bản tin thị trường hàng hóa ngày 31/12/2026: Hồ tiêu tăng mạnh, cà phê và vàng giảm",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa3RhQXpBY2dZX3VnMVBCcERsTTBsUU51TkVUeW41T19PNURQemZ2aFl3OXZsXzFGYzhnd0VQR0Izb3ZfTjA2YS1aa3hXRDVfS2gyZG9haWg2SXo5UDh1MlpUdWZxMTI5LU13OEZLWnBtaWJrLTBJcFNRVnBHQmpqZHgtSEtHQl90Zy0zNWZrUDZ5RFFqU0hqN0M4d3R0QVl6UVBEa1M1eHhmSkcyd0FWRmZOTWo2dHJMLXYzOERIQ2hPSUVk?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "time": "Thu, 31 Dec 2026"
-    },
     {
       "title": "Giá nông sản hôm nay 30/12: Cà phê giảm, hồ tiêu tăng, lúa gạo đi xuống",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdnR5X1FHS1Q0eVdhdTdEYi1UajRsR0VDdm5qaWJxdG5vMjVHSW5yM042U0VnQVVhTHJZRlI1VHV3b1cxVGU5WTVkM0V6YVBabldOV2g0bnFfaEFGakc3Smlual9UUDRSM29CTkhZeThWR3h5Y2pxOGFQSnRNZDFHOVphRFdwZC15aUJsZ0hoSGJDTXNJOGducVBnTS1zOGN5eHhzRzZzRVBrWGtPMmIxTm1n?oc=5",
@@ -51,6 +45,12 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeTVtS0hwaEwwdG1VdjYzeERwZDN6aWdCN0h4eXVlNzBhN29PSWppUExiNG5aRFVoOXF6YXVNMkp2S2NFWFZFSks4azBwck14QnYzRUtxRi03V1hVZ3lBWHNCTEt0OEgxUEFzWVVGcXhkT3VaeVRnVzNleDlxWmZXWWE4NFdNTU5ET0RFZDh3?oc=5",
       "source": "Dak Lak 24h",
       "time": "Wed, 30 Dec 2026"
+    },
+    {
+      "title": "Bản tin thị trường hàng hóa ngày 31/12/2026: Hồ tiêu tăng mạnh, cà phê và vàng giảm",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa3RhQXpBY2dZX3VnMVBCcERsTTBsUU51TkVUeW41T19PNURQemZ2aFl3OXZsXzFGYzhnd0VQR0Izb3ZfTjA2YS1aa3hXRDVfS2gyZG9haWg2SXo5UDh1MlpUdWZxMTI5LU13OEZLWnBtaWJrLTBJcFNRVnBHQmpqZHgtSEtHQl90Zy0zNWZrUDZ5RFFqU0hqN0M4d3R0QVl6UVBEa1M1eHhmSkcyd0FWRmZOTWo2dHJMLXYzOERIQ2hPSUVk?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "time": "Thu, 31 Dec 2026"
     },
     {
       "title": "Xuất khẩu nông sản: Rau quả bứt tốc, cà phê và gạo giảm kim ngạch",
@@ -67,6 +67,12 @@
       "time": "Mon, 03 Aug 2026"
     },
     {
+      "title": "Xuất khẩu dệt may 2026 duy trì tăng trưởng, cán mốc 48 tỷ USD",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSFpmUFptaGF2ZHRZd1EzUVp3clBGcFAxaDFJaDFNYTROWHNUM215THBBZDlJaWdtaE5Rb2lQMjQ3aklpdUpJQjFWWXozbnd0TzVRczV1YUF5SHhNNE9sb3lxd1o3MHkzLUpvelpHTDE1Vm5GVHBFLWVPdmJXM0tqSWwyYTFlR0E5Q3hQTUpWM0RWbHhya3dBV1pzZw?oc=5",
+      "source": "Báo Kinh Tế Đô Thị",
+      "time": "Fri, 25 Dec 2026"
+    },
+    {
       "title": "Xuất khẩu dệt may 7 tháng đạt trên 27 tỷ USD, duy trì đà tăng trưởng",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWgySzBtM0liNE56RzUwN1FBQU1ydnRQdjJPWERFZGVuVEY3emotNHFVV1JfQXcxamJrbjZ3MmQyblRFQWRaa3FBZWpVMVhCZDE3STBwTElWVlBlVUZPb3Z1dG84ZjdRcFo5RFZ5NEl4RTdqRl9DTXZhM00xcmoxNEpuYk1RZDJDQmdtWVBEM29tN21ESUdfc3V1OFF3Z0l3R2VRb0pIejFNaElQOWdz?oc=5",
       "source": "Vietnam+ (VietnamPlus)",
@@ -77,12 +83,6 @@
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oYXluMWVqZDk4QVdhNEdKdmlib29fbDJNLU5pQ2tGUDFzN2NaT2QyOXlkY3BtYWltamU2c2NOSlNLdkpuVGZHS2plQXU5bm9Md3NKNk9zeFBuQmgxb2RCNUxHWE5qY1J5NWl1MTdEWU9oUUd5Ym1v?oc=5",
       "source": "Innovative Hub",
       "time": "Mon, 24 Aug 2026"
-    },
-    {
-      "title": "Xuất khẩu may mặc tăng chậm, xơ sợi dẫn dắt tăng trưởng ngành dệt may",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkJHTGo3Y2RDcWI1VlJDT1NnYnRaSnJTM3NyRnppS3d3Q2NFcHlyOHRQbkNJRkl6RVhMX0xrQkdRaGNvaGt0X0p6Z25jQ2E3Yk1hQ3dwWDVyYy0xZzRqX1ZBSXdpQmJFWnRET2VDcTdRNVhfVEFnWmhpaEhRVTRXZXEzYUFKeEViMDlqVWZJUHUxOHB0NHFlRVZlQ2RxLVFtSHdZb1ZvWUY5S0UtdzlYRGNwaw?oc=5",
-      "source": "Tạp chí Thương trường",
-      "time": "Tue, 17 Nov 2026"
     }
   ],
   "machinery": [
@@ -91,6 +91,12 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CZTVLdDNYT1U5YmZwYXQ2T2E3MUZkVnJ4STNKWk5qZ3RYMy1fM1lBQXZlVTk4Z1R1U0FRaEtpM0N3bXd1cHhCYjJBams0VWlZNHd5Vl9sX0hUYndUa3R5R3BhZWZzZXct?oc=5",
       "source": "Báo Nhân Dân điện tử",
       "time": "Fri, 09 Oct 2026"
+    },
+    {
+      "title": "Khai thác hiệu quả tuyến vận tải container quốc tế Nam Ninh - Cần Thơ",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa20xa28wOThxY195dXRUejdWMVNTbHFRM2RNSnM4V0JheVJ4Zk9WRURReUNXc3doMndxWUthXzJqYUV2UjZxYmJsTVlOQ3J4bGI2Wk8tSldfNTRid0thRDZUWGsyeHFZa01ySHVCTlprVXcta2prMXJucUZtQmJDNmVObVNjTUs4VzhDSDZkVWxaYWlV?oc=5",
+      "source": "Vietnam.vn",
+      "time": "Tue, 29 Dec 2026"
     },
     {
       "title": "5 giải pháp đưa Cần Thơ thành trung tâm logistics miền Tây",
@@ -103,12 +109,6 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeENFM1kzMVcyN0FzZXVvLTVCYWNoU0JhV0YxQnQyT1pUUXRuQXFCZkNZT3RNZ2w5UExyc0F0MDBWZ3lyS0V4TUM3d1RRU0E4MmtDdElDMWdEdEExcGdtczNUVDJuNjZqR0VBQWxPam12b3U1OGxNZGxsZ2VaYWt3LWFobzlLMV9DM1BXMzVyMnBuM0V1MTh1VjhyRkJYRVhqaWFzOWpILTRTUnJqSUFjRHJoLVpvTHdDdkd0TGdlQQ?oc=5",
       "source": "Tạp chí Kinh tế - Tài chính Online",
       "time": "Wed, 16 Sep 2026"
-    },
-    {
-      "title": "Định hình trụ cột logistics và dịch vụ cảng biển",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUU5mOHNKWk9kel9QbE16VHFjU0NVQkJUeFBCWTVDYmlJUkpVUlZWS2dyLWo5YU9RbGdFaWxjSnc2em1lYkdVdHBzNlIyc3kwSVdqWjF2aFd3QTIwd1htLUw2UUZxSC1Pbnd3cllyWXoxT1Bpd0R4MDJIT2lzUkZEMGtZTG9RNUwzVUE?oc=5",
-      "source": "Báo Thanh Hóa",
-      "time": "Sat, 25 Jul 2026"
     }
   ],
   "policies": [
